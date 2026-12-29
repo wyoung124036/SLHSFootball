@@ -1,0 +1,1716 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>South Lakes Seahawks Football Archive | 1979–2026</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Source+Serif+4:ital,wght@0,400;0,600;1,400&display=swap">
+<style>
+ :root {
+ --bg: #F3F5FA;
+ --ink: #0F1B33;
+ --mute: #4F5B73;
+ --line: #C9D2E6;
+ --w: #0B8A3E;
+ --w-bg: #DCFCE7;
+ --l: #A5392B;
+ --l-bg: #FEE2E2;
+ --card: #FFFFFF;
+ --card-alt: #F8FAFC;
+ --blue: #1F4BBF;
+ --blue-dark: #13338A;
+ --gold: #D97706;
+ --yt: #DC2626;
+ box-sizing: border-box;
+ padding-top: env(safe-area-inset-top, 0px);
+ padding-bottom: env(safe-area-inset-bottom, 0px);
+ }
+ @media (prefers-color-scheme: dark) {
+ :root:not([data-theme="light"]) {
+ --bg: #0B1220;
+ --ink: #E8EDF7;
+ --mute: #9AA8C2;
+ --line: #24304A;
+ --w: #3DC46A;
+ --w-bg: rgba(61, 196, 106, 0.16);
+ --l: #E0735F;
+ --l-bg: rgba(224, 115, 95, 0.16);
+ --card: #121B2E;
+ --card-alt: #18233B;
+ --blue: #6C93F5;
+ --blue-dark: #4B74E0;
+ color-scheme: dark;
+ }
+ }
+ :root[data-theme="dark"] {
+ --bg: #0B1220;
+ --ink: #E8EDF7;
+ --mute: #9AA8C2;
+ --line: #24304A;
+ --w: #3DC46A;
+ --w-bg: rgba(61, 196, 106, 0.16);
+ --l: #E0735F;
+ --l-bg: rgba(224, 115, 95, 0.16);
+ --card: #121B2E;
+ --card-alt: #18233B;
+ --blue: #6C93F5;
+ --blue-dark: #4B74E0;
+ color-scheme: dark;
+ }
+ * { box-sizing: border-box; }
+ html { scroll-padding-top: 4.5rem; }
+ body {
+ margin: 0;
+ background: var(--bg);
+ color: var(--ink);
+ font: 400 1.03rem/1.62 "Source Serif 4", Georgia, serif;
+ }
+ main {
+ max-width: 64rem;
+ margin: 0 auto;
+ padding: 1.5rem 1.25rem 4rem;
+ }
+ h1, h2, h3, .num, .g b, .kpi b, .tab-btn, .game-num, .res-badge, .opp-name {
+ font-family: "Barlow Condensed", "Arial Narrow", Impact, sans-serif;
+ letter-spacing: 0.015em;
+ }
+ h1 {
+ font-size: clamp(2.3rem, 6vw, 3.4rem);
+ line-height: 1.02;
+ margin: 0 0 0.45rem;
+ color: var(--blue);
+ }
+ h1::after {
+ content: "";
+ display: block;
+ height: 5px;
+ width: 5.5rem;
+ background: linear-gradient(90deg, var(--blue), var(--w));
+ margin-top: 0.55rem;
+ border-radius: 3px;
+ }
+ @supports (-webkit-background-clip: text) or (background-clip: text) {
+ h1 {
+ width: fit-content;
+ background: linear-gradient(90deg, var(--blue), var(--w));
+ -webkit-background-clip: text;
+ background-clip: text;
+ -webkit-text-fill-color: transparent;
+ }
+ }
+ h2 {
+ font-size: 1.65rem;
+ margin: 2.2rem 0 0.65rem;
+ border-bottom: 2px solid var(--blue);
+ padding-bottom: 0.25rem;
+ color: var(--ink);
+ }
+ p { margin: 0.55rem 0; }
+ .mute { color: var(--mute); font-size: 0.92rem; }
+ .lede { font-size: 1.16rem; line-height: 1.55; }
+
+ nav.top {
+ position: sticky;
+ top: 0.5rem;
+ z-index: 60;
+ display: flex;
+ flex-wrap: wrap;
+ gap: 0.6rem 1rem;
+ align-items: center;
+ justify-content: space-between;
+ background: linear-gradient(100deg, #1F4BBF, #098138);
+ color: #fff;
+ padding: 0.65rem 1rem;
+ border-radius: 0.5rem;
+ margin-bottom: 1.5rem;
+ box-shadow: 0 4px 14px rgba(15, 27, 51, 0.18);
+ }
+ nav.top a.brand {
+ display: flex;
+ align-items: center;
+ gap: 0.65rem;
+ font: 700 1.35rem "Barlow Condensed", "Arial Narrow", sans-serif;
+ color: #fff;
+ text-decoration: none;
+ }
+ nav.top a.brand img,
+ nav.top a.brand svg.brand-logo {
+ width: 2.75rem;
+ height: 2.75rem;
+ border-radius: 50%;
+ flex-shrink: 0;
+ box-shadow: 0 2px 6px rgba(0, 0, 0, 0.25);
+ }
+ .nav-controls {
+ display: flex;
+ flex-wrap: wrap;
+ gap: 0.5rem;
+ align-items: center;
+ }
+ nav.top label {
+ color: #fff;
+ font-weight: 600;
+ font-size: 0.92rem;
+ display: inline-flex;
+ align-items: center;
+ gap: 0.4rem;
+ }
+ select, input[type="search"] {
+ font: inherit;
+ font-size: 0.92rem;
+ background: var(--card);
+ color: var(--ink);
+ border: 1px solid var(--line);
+ border-radius: 0.35rem;
+ padding: 0.35rem 0.65rem;
+ }
+ .theme-btn {
+ background: rgba(255,255,255,0.18);
+ color: #fff;
+ border: 1px solid rgba(255,255,255,0.35);
+ border-radius: 0.35rem;
+ padding: 0.32rem 0.6rem;
+ font-size: 0.85rem;
+ font-weight: 600;
+ cursor: pointer;
+ }
+ .theme-btn:hover { background: rgba(255,255,255,0.28); }
+ .ver-pill {
+ background: rgba(0,0,0,0.22);
+ color: #fff;
+ border: 1px solid rgba(255,255,255,0.28);
+ border-radius: 999px;
+ padding: 0.18rem 0.55rem;
+ font-family: "Barlow Condensed", sans-serif;
+ font-size: 0.82rem;
+ font-weight: 700;
+ letter-spacing: 0.04em;
+ }
+
+ .chips { display: flex; flex-wrap: wrap; gap: 0.4rem; margin: 0.85rem 0; }
+ .chip {
+ font: 600 0.9rem "Source Serif 4", Georgia, serif;
+ background: var(--card);
+ color: var(--ink);
+ border: 1px solid var(--line);
+ border-radius: 0.35rem;
+ padding: 0.35rem 0.72rem;
+ cursor: pointer;
+ transition: all 0.14s;
+ }
+ .chip:hover { border-color: var(--blue); }
+ .chip[aria-pressed="true"] {
+ background: var(--blue);
+ color: #fff;
+ border-color: var(--blue);
+ }
+ .kpis {
+ display: grid;
+ grid-template-columns: repeat(auto-fit, minmax(9.5rem, 1fr));
+ gap: 0.65rem;
+ margin: 1rem 0;
+ }
+ .kpi {
+ background: var(--card);
+ border: 1px solid var(--line);
+ border-top: 5px solid var(--w);
+ border-radius: 0.35rem;
+ padding: 0.65rem 0.75rem;
+ }
+ .kpi.blue-top { border-top-color: var(--blue); }
+ .kpi b {
+ display: block;
+ font-size: 1.85rem;
+ line-height: 1.08;
+ color: var(--blue);
+ }
+ .kpi span { font-size: 0.84rem; color: var(--mute); }
+
+ .strip {
+ display: grid;
+ grid-template-columns: repeat(auto-fit, minmax(6.2rem, 1fr));
+ gap: 0.45rem;
+ margin: 1.25rem 0;
+ }
+ .g {
+ display: block;
+ background: var(--card);
+ border: 1px solid var(--line);
+ border-top: 5px solid var(--c);
+ border-radius: 0.35rem;
+ padding: 0.45rem 0.55rem;
+ color: inherit;
+ text-decoration: none;
+ line-height: 1.22;
+ transition: transform 0.12s;
+ }
+ .g:hover { transform: translateY(-2px); border-color: var(--blue); }
+ .g.w { --c: var(--w); }
+ .g.l { --c: var(--l); }
+ .g.t { --c: var(--mute); }
+ .g b { display: block; font-size: 1.55rem; color: var(--c); }
+ .g span { display: block; font-size: 0.84rem; font-weight: 600; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+ .g i { display: block; font-size: 0.75rem; color: var(--mute); font-style: normal; }
+ .g u { display: block; height: 4px; background: var(--c); margin-top: 0.38rem; text-decoration: none; border-radius: 2px; }
+
+ .scroll { overflow-x: auto; }
+ table { border-collapse: collapse; width: 100%; font-size: 0.93rem; background: var(--card); border: 1px solid var(--line); }
+ th {
+ color: var(--blue);
+ background: var(--card-alt);
+ font-family: "Barlow Condensed", "Arial Narrow", sans-serif;
+ font-size: 1.02rem;
+ letter-spacing: 0.02em;
+ }
+ th, td { text-align: left; padding: 0.48rem 0.65rem; border-bottom: 1px solid var(--line); vertical-align: top; }
+ tr.go { cursor: pointer; }
+ tr.go:hover { background: var(--card-alt); }
+ td a { color: var(--blue); font-weight: 600; text-decoration: none; }
+ td a:hover { text-decoration: underline; }
+ .W { color: var(--w); font-weight: 700; }
+ .L { color: var(--l); font-weight: 700; }
+ .T { color: var(--mute); font-weight: 700; }
+ .badge-rich {
+ display: inline-block;
+ background: var(--w-bg);
+ color: var(--w);
+ font-family: "Barlow Condensed", sans-serif;
+ font-size: 0.82rem;
+ font-weight: 700;
+ padding: 0.12rem 0.45rem;
+ border-radius: 4px;
+ margin-left: 0.35rem;
+ }
+
+ .sub-tabs {
+ display: flex;
+ flex-wrap: wrap;
+ justify-content: space-between;
+ align-items: center;
+ gap: 0.6rem;
+ background: var(--card);
+ border: 1px solid var(--line);
+ border-radius: 0.45rem;
+ padding: 0.55rem 0.75rem;
+ margin: 1.25rem 0;
+ }
+ .sub-tab-group { display: flex; flex-wrap: wrap; gap: 0.35rem; }
+ .tab-btn {
+ border: 1px solid transparent;
+ background: transparent;
+ color: var(--mute);
+ font-size: 1.05rem;
+ font-weight: 700;
+ padding: 0.4rem 0.8rem;
+ border-radius: 0.35rem;
+ cursor: pointer;
+ }
+ .tab-btn:hover { color: var(--blue); background: var(--card-alt); }
+ .tab-btn.active { background: var(--blue); color: #fff; }
+
+ .story-banner-grid {
+ display: grid;
+ grid-template-columns: repeat(auto-fit, minmax(17.5rem, 1fr));
+ gap: 0.85rem;
+ margin-bottom: 1.4rem;
+ }
+ .story-card {
+ background: var(--card);
+ border: 1px solid var(--line);
+ border-left: 5px solid var(--blue);
+ border-radius: 0.45rem;
+ padding: 0.95rem 1.05rem;
+ }
+ .story-card.pre { border-left-color: var(--w); }
+ .story-card.post { border-left-color: var(--gold); }
+ .story-tag {
+ display: inline-block;
+ font-family: "Barlow Condensed", sans-serif;
+ font-size: 0.82rem;
+ font-weight: 700;
+ text-transform: uppercase;
+ letter-spacing: 0.04em;
+ padding: 0.12rem 0.5rem;
+ border-radius: 4px;
+ background: var(--card-alt);
+ color: var(--blue);
+ border: 1px solid var(--line);
+ margin-bottom: 0.35rem;
+ }
+ .story-card h3 { font-size: 1.22rem; margin: 0 0 0.25rem; color: var(--ink); line-height: 1.2; }
+ .quote-box {
+ background: var(--card-alt);
+ border-left: 3px solid var(--w);
+ padding: 0.5rem 0.7rem;
+ font-style: italic;
+ font-size: 0.9rem;
+ margin-top: 0.5rem;
+ }
+ .source-chip { font-size: 0.8rem; color: var(--mute); margin-top: 0.55rem; padding-top: 0.35rem; border-top: 1px solid var(--line); }
+
+ .game-card {
+ background: var(--card);
+ border: 1px solid var(--line);
+ border-radius: 0.5rem;
+ margin-bottom: 0.95rem;
+ overflow: hidden;
+ }
+ .game-card.has-video { border-left: 5px solid var(--w); }
+ .game-card.hl { outline: 3px solid var(--w); outline-offset: 2px; }
+ .game-header {
+ padding: 0.85rem 1.05rem;
+ display: flex;
+ flex-wrap: wrap;
+ justify-content: space-between;
+ align-items: center;
+ gap: 0.65rem;
+ cursor: pointer;
+ }
+ .game-header:hover { background: var(--card-alt); }
+ .game-title-block { display: flex; align-items: center; gap: 0.7rem; flex-wrap: wrap; }
+ .game-num {
+ background: var(--blue);
+ color: #fff;
+ font-weight: 700;
+ font-size: 0.92rem;
+ padding: 0.22rem 0.55rem;
+ border-radius: 4px;
+ }
+ .res-badge { font-weight: 700; font-size: 1rem; padding: 0.2rem 0.6rem; border-radius: 4px; }
+ .res-W { background: var(--w-bg); color: var(--w); }
+ .res-L { background: var(--l-bg); color: var(--l); }
+ .opp-name { font-size: 1.3rem; font-weight: 700; color: var(--ink); line-height: 1.1; }
+ .game-submeta { font-size: 0.84rem; color: var(--mute); }
+
+ .media-bar { display: flex; flex-wrap: wrap; gap: 0.45rem; align-items: center; }
+ .btn-yt {
+ display: inline-flex;
+ align-items: center;
+ gap: 0.35rem;
+ background: var(--yt);
+ color: #fff;
+ text-decoration: none;
+ font-family: "Barlow Condensed", sans-serif;
+ font-weight: 700;
+ font-size: 0.96rem;
+ padding: 0.36rem 0.78rem;
+ border-radius: 5px;
+ }
+ .btn-yt:hover { background: #B91C1C; }
+ .badge-pending {
+ display: inline-flex;
+ align-items: center;
+ gap: 0.3rem;
+ background: var(--card-alt);
+ color: var(--mute);
+ border: 1px solid var(--line);
+ font-size: 0.8rem;
+ padding: 0.3rem 0.65rem;
+ border-radius: 5px;
+ }
+ .game-body {
+ display: none;
+ border-top: 1px solid var(--line);
+ padding: 1.1rem;
+ background: var(--card-alt);
+ }
+ .game-card.open .game-body { display: block; }
+
+ .box { --sl: var(--blue); --ro: #7A8594; margin: 0.85rem 0; }
+ .ls th+th, .ls td+td { text-align: center; }
+ .stats {
+ display: grid;
+ grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr));
+ gap: 0.75rem 1.4rem;
+ background: var(--card);
+ border: 1px solid var(--line);
+ border-radius: 0.45rem;
+ padding: 0.85rem 1rem;
+ margin: 0.85rem 0;
+ }
+ .stat .nm {
+ font-family: "Barlow Condensed", sans-serif;
+ font-size: 0.98rem;
+ font-weight: 700;
+ color: var(--mute);
+ text-transform: uppercase;
+ }
+ .bar {
+ display: grid;
+ grid-template-columns: 5.5rem 1fr 2.4rem;
+ align-items: center;
+ gap: 0.45rem;
+ font-size: 0.86rem;
+ margin: 0.18rem 0;
+ }
+ .bar i { display: block; height: 0.85rem; min-width: 3px; background: var(--c); border-radius: 2px; }
+ .bar.s { --c: var(--sl); }
+ .bar.r { --c: var(--ro); }
+ .bar b { text-align: right; font-weight: 700; }
+
+ .detail-grid {
+ display: grid;
+ grid-template-columns: repeat(auto-fit, minmax(18rem, 1fr));
+ gap: 0.9rem;
+ margin-top: 0.85rem;
+ }
+ .panel {
+ background: var(--card);
+ border: 1px solid var(--line);
+ border-radius: 0.45rem;
+ padding: 0.95rem;
+ }
+ .panel h4 {
+ font-family: "Barlow Condensed", sans-serif;
+ font-size: 1.15rem;
+ text-transform: uppercase;
+ color: var(--blue);
+ border-bottom: 1px solid var(--line);
+ padding-bottom: 0.3rem;
+ margin: 0 0 0.65rem;
+ }
+ .scoring-item {
+ padding: 0.4rem 0;
+ border-bottom: 1px dashed var(--line);
+ font-size: 0.88rem;
+ display: flex;
+ justify-content: space-between;
+ gap: 0.5rem;
+ }
+ .scoring-item:last-child { border-bottom: none; }
+ .team-sl { font-weight: 700; color: var(--w); }
+ .team-opp { font-weight: 700; color: var(--l); }
+ .rival-box {
+ margin-top: 0.75rem;
+ background: var(--card-alt);
+ border: 1px solid var(--line);
+ border-left: 4px solid var(--gold);
+ border-radius: 0.35rem;
+ padding: 0.75rem 0.9rem;
+ }
+ .rival-box h5 {
+ font-family: "Barlow Condensed", sans-serif;
+ color: var(--gold);
+ font-size: 1rem;
+ text-transform: uppercase;
+ margin: 0 0 0.25rem;
+ }
+ .tag-pill {
+ display: inline-block;
+ padding: 0.12rem 0.45rem;
+ border-radius: 4px;
+ font-family: "Barlow Condensed", sans-serif;
+ font-size: 0.82rem;
+ font-weight: 700;
+ }
+ .tag-Touchdown { background: var(--w-bg); color: var(--w); }
+ .tag-Turnover, .tag-Blocked { background: rgba(217, 119, 6, 0.16); color: var(--gold); }
+ .tag-Sack, .tag-Big { background: rgba(31, 75, 191, 0.15); color: var(--blue); }
+
+ footer {
+ margin-top: 3rem;
+ padding-top: 1.25rem;
+ border-top: 1px solid var(--line);
+ color: var(--mute);
+ font-size: 0.85rem;
+ text-align: center;
+ }
+
+ /* Program Overview History & Traditions */
+ .overview-history {
+ background: var(--card);
+ border: 1px solid var(--line);
+ border-radius: 0.5rem;
+ padding: 1.15rem 1.25rem;
+ margin: 1.15rem 0 1.5rem;
+ }
+ .mantra-banner {
+ margin: 0 0 1.1rem;
+ padding: 0.85rem 1.1rem;
+ background: var(--card-alt);
+ border-left: 5px solid var(--blue);
+ border-right: 1px solid var(--line);
+ border-top: 1px solid var(--line);
+ border-bottom: 1px solid var(--line);
+ border-radius: 0 0.4rem 0.4rem 0;
+ }
+ .mantra-banner p {
+ margin: 0;
+ font-family: "Barlow Condensed", "Arial Narrow", sans-serif;
+ font-size: 1.45rem;
+ font-weight: 800;
+ color: var(--blue);
+ letter-spacing: 0.02em;
+ }
+ .mantra-banner footer {
+ margin-top: 0.35rem;
+ padding-top: 0;
+ border-top: none;
+ text-align: left;
+ font-style: italic;
+ font-size: 0.86rem;
+ color: var(--mute);
+ }
+ .overview-history h3 {
+ font-size: 1.22rem;
+ margin: 1.1rem 0 0.3rem;
+ color: var(--blue);
+ }
+ .overview-history ul {
+ margin: 0.4rem 0 0.65rem 1.25rem;
+ padding: 0;
+ }
+ .overview-history li {
+ margin-bottom: 0.35rem;
+ }
+
+ /* Collapsible History Sections */
+ details.history-acc {
+ margin: 0.65rem 0;
+ border: 1px solid var(--line);
+ border-radius: 0.45rem;
+ background: var(--card-alt);
+ overflow: hidden;
+ }
+ details.history-acc[open] {
+ background: var(--card);
+ }
+ details.history-acc > summary {
+ cursor: pointer;
+ list-style: none;
+ padding: 0.65rem 0.95rem;
+ font-family: "Barlow Condensed", "Arial Narrow", sans-serif;
+ font-size: 1.2rem;
+ font-weight: 700;
+ color: var(--blue);
+ display: flex;
+ align-items: center;
+ justify-content: space-between;
+ user-select: none;
+ background: var(--card-alt);
+ }
+ details.history-acc > summary::-webkit-details-marker {
+ display: none;
+ }
+ details.history-acc > summary::after {
+ content: "+";
+ font-size: 1.35rem;
+ line-height: 1;
+ font-weight: 700;
+ color: var(--mute);
+ transition: transform 0.15s ease;
+ }
+ details.history-acc[open] > summary::after {
+ content: "−";
+ color: var(--blue);
+ }
+ details.history-acc > summary:hover {
+ filter: brightness(0.97);
+ }
+ .history-acc-body {
+ padding: 0.65rem 1rem 0.85rem;
+ border-top: 1px solid var(--line);
+ }
+ .history-acc-body p:first-child,
+ .history-acc-body ul:first-child {
+ margin-top: 0.25rem;
+ }
+
+ /* Collapsible Decade Sections (Season Directory & Rivalry Tracker) */
+ details.decade-acc {
+ margin: 0.6rem 0;
+ border: 1px solid var(--line);
+ border-radius: 0.45rem;
+ background: var(--card-alt);
+ overflow: hidden;
+ }
+ details.decade-acc[open] {
+ background: var(--card);
+ }
+ details.decade-acc > summary {
+ cursor: pointer;
+ list-style: none;
+ padding: 0.6rem 0.95rem;
+ font-family: "Barlow Condensed", "Arial Narrow", sans-serif;
+ font-size: 1.18rem;
+ font-weight: 700;
+ color: var(--blue);
+ display: flex;
+ align-items: center;
+ justify-content: space-between;
+ gap: 0.75rem;
+ user-select: none;
+ background: var(--card-alt);
+ }
+ details.decade-acc > summary::-webkit-details-marker {
+ display: none;
+ }
+ details.decade-acc > summary .dec-left {
+ display: flex;
+ flex-wrap: wrap;
+ align-items: baseline;
+ gap: 0.35rem 0.6rem;
+ }
+ details.decade-acc > summary .dec-note {
+ font-family: "Source Serif 4", Georgia, serif;
+ font-size: 0.8rem;
+ font-weight: 400;
+ font-style: italic;
+ color: var(--mute);
+ }
+ details.decade-acc > summary .dec-meta {
+ font-family: "Source Serif 4", Georgia, serif;
+ font-size: 0.84rem;
+ font-weight: 600;
+ color: var(--mute);
+ margin-left: auto;
+ white-space: nowrap;
+ }
+ details.decade-acc > summary::after {
+ content: "+";
+ font-size: 1.3rem;
+ line-height: 1;
+ font-weight: 700;
+ color: var(--mute);
+ flex-shrink: 0;
+ }
+ details.decade-acc[open] > summary::after {
+ content: "−";
+ color: var(--blue);
+ }
+ details.decade-acc > summary:hover {
+ filter: brightness(0.97);
+ }
+ details.decade-acc > .dec-body {
+ border-top: 1px solid var(--line);
+ padding: 0;
+ }
+ details.decade-acc > .dec-body table {
+ border: none;
+ border-radius: 0;
+ }
+ .dec-caveat {
+ margin: 0;
+ padding: 0.45rem 0.85rem;
+ font-size: 0.82rem;
+ font-style: italic;
+ color: var(--mute);
+ background: var(--card-alt);
+ border-bottom: 1px solid var(--line);
+ }
+
+ details.add-press-acc { margin-top: 0.75rem; border: 1px solid var(--line); border-radius: 0.4rem; background: var(--card-alt); overflow: hidden; }
+ details.add-press-acc > summary { cursor: pointer; list-style: none; padding: 0.45rem 0.75rem; font-family: "Barlow Condensed", sans-serif; font-size: 0.98rem; font-weight: 700; color: var(--blue); display: flex; align-items: center; justify-content: space-between; user-select: none; }
+ details.add-press-acc > summary::-webkit-details-marker { display: none; }
+ details.add-press-acc > summary::after { content: "+"; font-size: 1.15rem; color: var(--mute); }
+ details.add-press-acc[open] > summary::after { content: "−"; color: var(--blue); }
+ details.add-press-acc > .add-press-body { padding: 0.55rem 0.75rem; border-top: 1px solid var(--line); background: var(--card); }
+</style>
+
+</head>
+<body>
+<main>
+<nav class="top">
+ <a href="#overview" class="brand">
+ <!-- Embedded South Lakes Seahawks Crest SVG -->
+ <svg class="brand-logo" viewBox="0 0 512 512" width="44" height="44" role="img" aria-label="South Lakes Seahawks Crest" xmlns="http://www.w3.org/2000/svg">
+ <circle cx="256" cy="256" r="244" fill="#FFFFFF" stroke="#003594" stroke-width="24"/>
+ <path d="M 76 254 C 76 175, 134 114, 214 102 L 302 102 C 334 102, 354 128, 376 135 C 420 146, 444 185, 444 242 C 444 275, 435 304, 421 317 C 414 323, 408 315, 408 302 L 408 262 C 378 260, 344 254, 304 254 Z" fill="#003594"/>
+ <path d="M 140 183 L 304 143 C 292 158, 283 166, 282 178 C 280 198, 260 206, 244 198 C 231 191, 232 174, 240 165 Z" fill="#FFFFFF"/>
+ <circle cx="264" cy="179" r="17" fill="#006A38"/>
+ <path d="M 284 238 L 352 199 L 360 207 L 298 242 Z" fill="#FFFFFF"/>
+ <path d="M 332 243 L 400 204 L 408 212 L 346 247 Z" fill="#FFFFFF"/>
+ <path d="M 94 278 L 222 278 L 266 312 L 266 446 C 166 434, 98 368, 94 278 Z" fill="#006A38"/>
+ <path d="M 118 298 L 136 298 L 136 355 C 127 340, 121 320, 118 298 Z" fill="#FFFFFF"/>
+ <path d="M 157 298 L 176 298 L 176 396 C 169 390, 162 383, 157 376 Z" fill="#FFFFFF"/>
+ <path d="M 197 298 L 216 298 L 216 420 L 197 411 Z" fill="#FFFFFF"/>
+ <path d="M 237 312 L 252 323 L 252 431 L 237 427 Z" fill="#FFFFFF"/>
+ </svg>
+ South Lakes Football Archive, 1979–2026
+ </a>
+ <div class="nav-controls">
+ <label>Season <select id="yr" aria-label="Choose a season"></select></label>
+ <button class="theme-btn" id="themeToggle" onclick="toggleTheme()" title="Toggle Light / Dark Theme">Theme</button>
+ <span class="ver-pill" id="verBadge">v1.7.37-split</span>
+ </div>
+ </nav>
+
+<section id="v-overview">
+ <h1>Program overview</h1>
+ <p class="lede">South Lakes High School, Reston, Virginia. Explore 48 campaigns (510 games) by coaching era, track historic rivalries, or jump into any season—including the 1979–1981 and 1983–1989 full archives with quarter box scores, newspaper narratives, scoring logs, rosters, and YouTube game film.</p>
+ 
+<section id="program-overview-history" class="overview-history" aria-label="Program History and Traditions">
+ <blockquote class="mantra-banner">
+ <p>&ldquo;Poise, Gentlemen, Champions Don't Choke!!&rdquo;</p>
+ <footer>Pre-game locker room tradition at South Lakes, brought from Annandale High School by Coach Tom Secules &mdash; <em>Sources: Coach Bob Graumann; Firsthand account</em></footer>
+ </blockquote>
+
+ <details class="history-acc">
+ <summary>Early Traditions</summary>
+ <div class="history-acc-body">
+ <ul>
+ <li><strong>&ldquo;Poise, Gentlemen, Champions Don't Choke!!&rdquo;</strong> Brought from the Annandale program under Bob Hardage and spoken in the locker room before games. <em>(Sources: Coach Bob Graumann; Firsthand account)</em></li>
+ <li><strong>Shined Helmets &amp; Black Shoes:</strong> Brought from the Annandale program; players shined their helmets and black cleats before games. <em>(Sources: Coach Bob Graumann; Firsthand account)</em></li>
+ <li><strong>The Original Seahawk Decal:</strong> Designed by Tom Secules for the football helmets and later adopted school-wide for South Lakes apparel. <em>(Source: Coach Bob Graumann)</em></li>
+ </ul>
+ <p>These traditions continued through the Graumann era until coaching changes under Callahan ended them. <em>(Source: Coach Bob Graumann)</em></p>
+ </div>
+ </details>
+
+ <details class="history-acc">
+ <summary>Annandale Roots (1966&ndash;1978)</summary>
+ <div class="history-acc-body">
+ <p>When <strong>Bob Hardage</strong> succeeded <strong>Ed Henry</strong> as head football coach at <strong>Annandale High School</strong> in 1966, he added his former <strong>College of William &amp; Mary</strong> teammate <strong>Tom Secules</strong> to the coaching staff. Both had competed for the starting quarterback job at William &amp; Mary, where Secules won the role and earned four varsity letters. Prior to coaching in Fairfax County, Secules served in the <strong>U.S. Marine Corps</strong> (reaching the rank of Major), was drafted as a quarterback by the <strong>Green Bay Packers</strong> before choosing teaching and coaching, and spent three years as an assistant football and track coach at <strong>Warwick High School</strong> in Newport News. <em>(Sources: Northern Virginia Sun, Aug. 10 &amp; Aug. 20, 1966; The Springfield Independent, Sept. 17, 1970 &amp; Mar. 30, 1978; Coach Bob Graumann)</em></p>
+ <p>Secules spent <strong>12 years</strong> (1966&ndash;1978) on Hardage's Annandale staff coaching the defensive backfield, secondary, offensive line, backs, ends, and special teams, while also serving nine years as head track coach. Across those 12 seasons together, Hardage and Secules recorded <strong>104 wins, 23 losses, and 3 ties</strong> (104-23-3). <em>(Sources: Northern Virginia Sun, Aug. 20, 1966; The Springfield Independent, Sept. 17, 1970 &amp; Mar. 30, 1978; The Washington Post, Mar. 30, 1978)</em></p>
+ </div>
+ </details>
+
+ <details class="history-acc">
+ <summary>Founding South Lakes Football: Tom Secules Era (1978&ndash;1985)</summary>
+ <div class="history-acc-body">
+ <p>On <strong>March 30, 1978</strong>, South Lakes High School principal <strong>John Broaddus</strong> selected Tom Secules from <strong>more than 40 applicants</strong> to lead the football program at the new Reston school opening in the fall of <strong>1978</strong>. Athletic Director <strong>Carl Zaleski</strong> highlighted Annandale's winning track record when Secules was hired, noting that early gridiron success could help shape how the new school viewed itself. <em>(Sources: The Springfield Independent, Mar. 30, 1978; The Washington Post, Mar. 30, 1978)</em></p>
+ <p>In its opening <strong>1978&ndash;79</strong> school year, South Lakes enrolled up to 10th grade and did not field a varsity football team; when varsity games began in <strong>1979</strong>, the school still did not have a senior class. Secules brought <strong>Bobby Comerford</strong> aboard as Defensive Coordinator&mdash;a former Annandale defensive back who had played under Secules and coached alongside him on the Annandale staff from <strong>1974 to 1977</strong>&mdash;alongside <strong>Mike Brogan</strong> on the offensive line and <strong>Bob Graumann</strong> on the defensive line. <em>(Sources: The Washington Post, Mar. 30, 1978; The Connection, July 9, 1986 &amp; Apr. 12, 1989; Coach Bob Graumann)</em></p>
+ <p>Across <strong>seven varsity seasons</strong>, Secules compiled a <strong>41-16-1</strong> record at South Lakes, winning back-to-back <strong>Great Falls District championships in 1983 and 1984</strong> and reaching the Northern Region finals in both years. In <strong>July 1986</strong>, Secules stepped down to become Director of Student Activities at <strong>Chantilly High School</strong>. <em>(Source: The Connection, July 9, 1986)</em></p>
+ </div>
+ </details>
+
+ <details class="history-acc">
+ <summary>Comerford &amp; Graumann Eras (1986&ndash;1995)</summary>
+ <div class="history-acc-body">
+ <ul>
+ <li><strong>Bobby Comerford (1986&ndash;1988):</strong> Appointed head coach on <strong>July 1, 1986</strong>, Comerford posted a <strong>17-13</strong> mark over three seasons, going <strong>7-3</strong> in 1987 and <strong>6-4</strong> in 1988 to share the Great Falls District title with Marshall. After the 1988 season, he stepped down for family reasons and took a one-year leave of absence. <em>(Sources: The Connection, July 9, 1986 &amp; Apr. 12, 1989, p. 19)</em></li>
+ <li><strong>Bob Graumann (1989&ndash;1995):</strong> A South Lakes assistant since the school opened in <strong>1978</strong> (following freshman and JV coaching stints at Robinson High School), Graumann coached the defensive line under Secules and served as defensive coordinator under Comerford before becoming head coach in <strong>April 1989</strong>. Returning assistants <strong>Keith Naquin, Gordon Leib, Sam Baird, and Rob Supcoe</strong> joined his staff as the program maintained its emphasis on defense. <em>(Source: The Connection, Apr. 12, 1989, p. 22)</em></li>
+ </ul>
+ </div>
+ </details>
+ </section>
+
+ <div class="chips" id="eras" role="group" aria-label="Coaching era"></div>
+ <div class="kpis" id="kpis"></div>
+
+ <h2>Season directory</h2>
+ <p class="mute">Click any season row to open its full schedule and game log. Seasons tagged <strong>Full Archive</strong> include quarter box scores, press recaps, scoring logs, rosters, and/or YouTube playlists.</p>
+ <div id="dir"></div>
+
+ <h2>Rivalry tracker</h2>
+ <p class="mute">Select a Northern Virginia rival to view all-time series splits and jump straight to individual games.</p>
+ <div class="chips" id="rtabs" role="group" aria-label="Rivalry"></div>
+ <div id="rbody"></div>
+ </section>
+
+  <section id="v-rich" hidden></section>
+  <section id="v-season" hidden></section>
+
+<footer id="archiveFooter">
+ South Lakes High School Seahawks Football Digital Archive &bull; Reston, Virginia &bull; Version <strong>v1.7.37-split</strong> (Updated 2026-12-27; 1983 &amp; 1984 Split Seasons Wired) &bull; Powered by Master Google Sheets (<code>SLHS_Master_Box_Scores</code> &amp; <code>SLHS_Master_Program_and_Video</code>) &amp; NotebookLM Press Archives.
+ </footer>
+</main>
+
+<script src="data_core.js"></script>
+<script>
+  window.ARCHIVE = window.ARCHIVE || { meta: { richSeasons: ["1983", "1984", "1985", "1986", "1987"] }, yby: [], richSeasons: {} };
+  window.ARCHIVE.richSeasons = window.ARCHIVE.richSeasons || {};
+  window.registerSeasonArchive = function(year, payload) {
+    window.ARCHIVE.richSeasons[String(year)] = payload;
+  };
+</script>
+<script src="data/1983.js"></script>
+<script src="data/1984.js"></script>
+<script src="data/1985.js"></script>
+<script src="data/1986.js"></script>
+<script src="data/1987.js"></script>
+<script>
+
+const ARCHIVE = window.ARCHIVE || { meta: { version: "v1.7.37-split", richSeasons: ["1983", "1984", "1985", "1986", "1987"] }, yby: [], richSeasons: {} };
+ARCHIVE.meta = ARCHIVE.meta || {};
+ARCHIVE.yby = Array.isArray(ARCHIVE.yby) ? ARCHIVE.yby : [];
+ARCHIVE.richSeasons = ARCHIVE.richSeasons || {};
+const GM = ARCHIVE.yby.map(r => ({
+ y: r[0], d: r[1], o: r[2], u: r[3], t: r[4], r: r[5],
+ w: r[6], loc: r[7], f: r[8], c: r[9], ot: r[10], n: r[11]
+}));
+const cnt = {};
+GM.forEach(g => { cnt[g.y] = (cnt[g.y] || 0) + 1; g.i = cnt[g.y]; });
+
+const $ = id => document.getElementById(id);
+const YRS = [...new Set(GM.map(g => g.y))];
+const yg = y => GM.filter(g => g.y === y);
+const isPo = g => /playoff/i.test(g.n);
+const fmt = n => n.toLocaleString("en-US");
+const sg = n => (n >= 0 ? "+" : "") + n;
+const tile = (b, l, cls = "") => `<div class="kpi ${cls}"><b>${b}</b><span>${l}</span></div>`;
+
+const st = a => {
+ const s = { w: 0, l: 0, t: 0, pf: 0, pa: 0, sh: 0, n: a.length };
+ a.forEach(g => {
+ if (g.r === "W") s.w++;
+ else if (g.r === "L") s.l++;
+ else s.t++;
+ s.pf += g.u;
+ s.pa += g.t;
+ if (g.t === 0 && g.r === "W") s.sh++;
+ });
+ return s;
+};
+const rec = s => s.w + "–" + s.l + (s.t ? "–" + s.t : "");
+
+const ERAS = [
+ ["All Eras (1979–2026)", null],
+ ["1980s Decade (1979–89)", g => +g.y.slice(0,4) >= 1979 && +g.y.slice(0,4) <= 1989],
+ ["Tom Secules (1979–85)", g => g.c === "Tom Secules"],
+ ["Bob Comerford (1986–88)", g => g.c === "Bob Comerford"],
+ ["Bob Graumann (1989–95)", g => g.c === "Bob Graumann"],
+ ["Callahan / Randolph (1996–01)", g => ["Neil Callahan","Dennis Randolph"].includes(g.c)],
+ ["Trabucco / Ellenberger / Hill (2002–10)", g => ["Joe Trabucco","John Ellenberger","Andy Hill"].includes(g.c)],
+ ["Wooten / Taylor / Healy (2011–18)", g => ["Marvin Wooten","Trey Taylor","Kevin Healy"].includes(g.c)],
+ ["Jason Hescock (2019–26)", g => g.c === "Jason Hescock"]
+];
+
+const RIVALS = {
+ herndon: ["Herndon", ["Herndon"]],
+ madison: ["James Madison", ["James Madison"]],
+ langley: ["Langley", ["Langley"]],
+ marshall: ["George Marshall", ["George Marshall"]],
+ robinson: ["James Robinson", ["James Robinson"]],
+ wl: ["Washington-Liberty / Lee", ["Washington - Lee", "Washington - Liberty"]]
+};
+
+let eraIdx = 0;
+let activeRival = "herndon";
+let richSubTab = "schedule";
+let richAllOpen = false;
+
+function toggleTheme() {
+ const cur = document.documentElement.getAttribute("data-theme");
+ const next = cur === "dark" ? "light" : "dark";
+ document.documentElement.setAttribute("data-theme", next);
+}
+
+function getDecadeKey(y) {
+ const yr = parseInt(String(y).slice(0, 4), 10);
+ if (yr === 1979) return "1980s";
+ return `${Math.floor(yr / 10) * 10}s`;
+}
+function getDecadeLabel(dec, has1979) {
+ if (dec === "1980s" && has1979) return `1980s <span class="dec-note">(incl. 1979 inaugural season)</span>`;
+ return dec;
+}
+function groupByDecade(items, getYear) {
+ const map = new Map();
+ items.forEach(item => {
+ const y = getYear(item);
+ const dec = getDecadeKey(y);
+ if (!map.has(dec)) map.set(dec, []);
+ map.get(dec).push(item);
+ });
+ return [...map.entries()].sort((a, b) => a[0].localeCompare(b[0]));
+}
+
+function renderRivalry() {
+ $("rtabs").innerHTML = Object.keys(RIVALS).map(k =>
+ `<button class="chip" aria-pressed="${k === activeRival}" data-r="${k}">${RIVALS[k][0]}</button>`
+ ).join("");
+ const opps = RIVALS[activeRival][1];
+ const a = GM.filter(g => opps.includes(g.o));
+ const s = st(a);
+ const sp = w => {
+ const z = st(a.filter(g => g.w === w));
+ return z.n ? `${rec(z)} (${z.pf}–${z.pa})` : null;
+ };
+ const tiles = [
+ [rec(s), `All-time series (${a.length} games)`],
+ [`${fmt(s.pf)}–${fmt(s.pa)} (${sg(s.pf - s.pa)})`, "Points for–against"],
+ [sp("Home"), "At Reston (Home)"],
+ [sp("Away"), "On the road (Away)"],
+ [sp("Neutral"), "Neutral site"],
+ [s.sh, "South Lakes shutouts"]
+ ].filter(x => x[0] !== null);
+
+ const rGroups = groupByDecade(a, g => g.y);
+ $("rbody").innerHTML = `
+ <div class="kpis">${tiles.map(x => tile(x[0], x[1])).join("")}</div>
+ ${rGroups.map(([dec, games]) => {
+ const ds = st(games);
+ const has1979 = games.some(g => String(g.y).startsWith("1979"));
+ return `<details class="decade-acc">
+ <summary>
+ <span class="dec-left">${getDecadeLabel(dec, has1979)}</span>
+ <span class="dec-meta">${rec(ds)} &bull; ${games.length} ${games.length === 1 ? "game" : "games"}</span>
+ </summary>
+ <div class="dec-body">
+ ${dec === "1980s" && has1979 ? '<p class="dec-caveat">Includes 1979 (South Lakes’ inaugural varsity season prior to Group AAA entry in 1980).</p>' : ''}
+ <div class="scroll">
+ <table>
+ <thead><tr><th>Season</th><th>Date</th><th>Result</th><th>Where</th><th>Venue</th><th>Coach</th></tr></thead>
+ <tbody>
+ ${games.map(g => {
+ const isRich = !!ARCHIVE.richSeasons[g.y];
+ return `<tr class="go" data-h="s${g.y}-g${g.i}">
+ <td><a href="#s${g.y}-g${g.i}">${g.y}</a>${isRich ? '<span class="badge-rich">Box &amp; Recap</span>' : ''}</td>
+ <td>${g.d}</td>
+ <td class="${g.r}">${g.r} ${g.u}–${g.t}${g.ot ? " (" + g.ot + ")" : ""}</td>
+ <td>${g.w}</td>
+ <td>${[g.f, g.loc].filter(Boolean).join(", ")}</td>
+ <td>${g.c}</td>
+ </tr>`;
+ }).join("")}
+ </tbody>
+ </table>
+ </div>
+ </div>
+ </details>`;
+ }).join("")}
+ `;
+}
+
+function renderOverview() {
+ const E = ERAS[eraIdx];
+ const filteredGames = E[1] ? GM.filter(E[1]) : GM;
+ const ys = [...new Set(filteredGames.map(g => g.y))];
+ const s = st(filteredGames);
+ const pl = ys.filter(y => yg(y).some(isPo)).length;
+ const winPct = s.n ? ((s.w + 0.5 * s.t) / s.n).toFixed(3).replace(/^0/, "") : ".000";
+
+ $("eras").innerHTML = ERAS.map((e, i) =>
+ `<button class="chip" aria-pressed="${i === eraIdx}" data-e="${i}">${e[0]}</button>`
+ ).join("");
+
+ $("kpis").innerHTML = [
+ [rec(s), `Overall record (${winPct})`],
+ [`${fmt(s.pf)}–${fmt(s.pa)}`, `Points (${sg(s.pf - s.pa)})`],
+ [s.sh, "Shutout wins"],
+ [pl, "Playoff seasons"],
+ [ys.length, "Campaigns"]
+ ].map((k, idx) => tile(k[0], k[1], idx === 0 ? "blue-top" : "")).join("");
+
+ const dGroups = groupByDecade(ys, y => y);
+ $("dir").innerHTML = dGroups.map(([dec, decYs]) => {
+ const decGames = decYs.flatMap(y => yg(y));
+ const ds = st(decGames);
+ const has1979 = decYs.some(y => String(y).startsWith("1979"));
+ return `<details class="decade-acc">
+ <summary>
+ <span class="dec-left">${getDecadeLabel(dec, has1979)}</span>
+ <span class="dec-meta">${rec(ds)} &bull; ${decYs.length} ${decYs.length === 1 ? "season" : "seasons"}</span>
+ </summary>
+ <div class="dec-body">
+ ${dec === "1980s" && has1979 ? '<p class="dec-caveat">Includes 1979 (South Lakes’ inaugural varsity season prior to Group AAA entry in 1980).</p>' : ''}
+ <div class="scroll">
+ <table>
+ <thead><tr><th>Season</th><th>Head Coach</th><th>Record</th><th>Points</th><th>Shutouts</th><th>Playoffs</th></tr></thead>
+ <tbody>
+ ${decYs.map(y => {
+ const a = yg(y);
+ const q = st(a);
+ const isRich = !!ARCHIVE.richSeasons[y];
+ const label = y === "2021-S" ? "2021 (Spring)" : y;
+ const badgeText = y === "1987" ? "Full Archive + Video" : "Full Archive";
+ return `<tr class="go" data-h="s${y}">
+ <td><a href="#s${y}">${label}</a>${isRich ? `<span class="badge-rich">${badgeText}</span>` : ''}</td>
+ <td>${a[0].c}</td>
+ <td style="font-weight:700;">${rec(q)}</td>
+ <td>${q.pf}–${q.pa}</td>
+ <td>${q.sh}</td>
+ <td>${a.some(isPo) ? "Yes" : "—"}</td>
+ </tr>`;
+ }).join("")}
+ </tbody>
+ </table>
+ </div>
+ </div>
+ </details>`;
+ }).join("");
+ renderRivalry();
+}
+
+function normalizeRichSeasonData(y, raw) {
+  if (!raw || !Array.isArray(raw.games)) return raw;
+  const narratives = Array.isArray(raw.narratives) ? raw.narratives.slice() : [];
+  const games = raw.games.map(g => {
+    const b = g.box_score || {};
+    const ts = g.team_stats || {};
+    const sl_q = Array.isArray(g.sl_q) ? g.sl_q : (Array.isArray(b.sl_q) ? b.sl_q : [0,0,0,0]);
+    const opp_q = Array.isArray(g.opp_q) ? g.opp_q : (Array.isArray(b.opp_q) ? b.opp_q : [0,0,0,0]);
+
+    const parseCompAtt = (val) => {
+      if (!val || val === "NR") return { comp: "NR", att: "NR", pct: "NR" };
+      const m = String(val).match(/^([^-]+)-([^\s(]+)(?:\s*\(([^)]+)\))?/);
+      return m ? { comp: m[1], att: m[2], pct: m[3] || "NR" } : { comp: val, att: "NR", pct: "NR" };
+    };
+    const parsePair = (val) => {
+ 	if (!val || val === "NR") return ["NR", "NR"];
+  	const s = String(val).trim();
+ 	const paren = s.match(/^([^\s(]+)\s*\(([^)]+)\)$/);
+ 	if (paren) return [paren[1].trim(), paren[2].trim()];
+ 	const dash = s.match(/^([^-]+)-(.+)$/);
+  	if (dash) return [dash[1].trim(), dash[2].trim()];
+  	return [s, "NR"];
+	};
+
+    const slCA = parseCompAtt(b.sl_comp_att);
+    const oppCA = parseCompAtt(b.opp_comp_att);
+    const slP = parsePair(b.sl_punts);
+    const oppP = parsePair(b.opp_punts);
+    const slPen = parsePair(b.sl_pen);
+    const oppPen = parsePair(b.opp_pen);
+
+    const sl_stats = g.sl_stats || {
+      fd: Array.isArray(ts.first_downs) ? ts.first_downs[0] : "NR",
+      rush: Array.isArray(ts.rushing_yds) ? ts.rushing_yds[0] : "NR",
+      pass: Array.isArray(ts.passing_yds) ? ts.passing_yds[0] : "NR",
+      tot: Array.isArray(ts.total_yds) ? ts.total_yds[0] : "NR",
+      comp: slCA.comp, att: slCA.att, pct: slCA.pct,
+      int_def: b.sl_ints_def ?? "NR",
+      fum_lost: b.sl_fum_lost ?? "NR",
+      punts: slP[0], punt_avg: slP[1],
+      pen: slPen[0], pen_yds: slPen[1]
+    };
+    const opp_stats = g.opp_stats || {
+      fd: Array.isArray(ts.first_downs) ? ts.first_downs[1] : "NR",
+      rush: Array.isArray(ts.rushing_yds) ? ts.rushing_yds[1] : "NR",
+      pass: Array.isArray(ts.passing_yds) ? ts.passing_yds[1] : "NR",
+      tot: Array.isArray(ts.total_yds) ? ts.total_yds[1] : "NR",
+      comp: oppCA.comp, att: oppCA.att, pct: oppCA.pct,
+      int_def: b.opp_ints_def ?? "NR",
+      fum_lost: b.opp_fum_lost ?? "NR",
+      punts: oppP[0], punt_avg: oppP[1],
+      pen: oppPen[0], pen_yds: oppPen[1]
+    };
+
+    const videos = Array.isArray(g.videos) ? g.videos : (
+      (g.playlist_url || g.video_url)
+        ? [{ level: "Game Playlist", quarter: "ALL", title: `Full Game Playlist (${g.opponent})`, url: g.playlist_url || g.video_url }]
+        : []
+    );
+
+    if (!Array.isArray(raw.narratives) && g.recaps) {
+      const levText = Array.isArray(g.leverage_plays)
+        ? g.leverage_plays.map(lp => `${lp.q}: ${lp.text}`).join("\n")
+        : "";
+      if (g.recaps.reston_times) {
+        const rt = g.recaps.reston_times;
+        narratives.push({
+          season: y, game_id: g.game_id, subject: g.opponent, type: "Game Recap",
+          headline: rt.headline || "", source_date: "The Reston Times",
+          context: rt.stakes || "", recap: rt.body || "",
+          quotes: rt.quote ? `"${rt.quote}"${rt.quote_attr ? " — " + rt.quote_attr : ""}` : "",
+          citation: rt.citation || "", key_leverage_plays: levText
+        });
+      }
+      if (g.recaps.connection) {
+        const cn = g.recaps.connection;
+        narratives.push({
+          season: y, game_id: g.game_id, subject: g.opponent, type: "Game Recap",
+          headline: cn.headline || "", source_date: "The Connection",
+          context: cn.stakes || "", recap: cn.body || "",
+          quotes: cn.quote ? `"${cn.quote}"${cn.quote_attr ? " — " + cn.quote_attr : ""}` : "",
+          citation: cn.citation || ""
+        });
+      }
+      if (g.rival_scouting) {
+        const rs = g.rival_scouting;
+        narratives.push({
+          season: y, game_id: g.game_id, subject: g.opponent, type: "Rival Scouting",
+          headline: rs.headline || rs.title || "Rival Scouting", source_date: "The Connection",
+          context: "", recap: rs.body || "",
+          quotes: rs.quote ? `"${rs.quote}"${rs.quote_attr ? " — " + rs.quote_attr : ""}` : "",
+          citation: rs.citation || ""
+        });
+      }
+    }
+
+    return Object.assign({}, g, {
+      sl_q, opp_q, sl_stats, opp_stats, videos,
+      box_notes: g.box_notes || g.reconciliation_note || ""
+    });
+  });
+
+  const defaultBanners = {
+    "1987": [
+      {
+        game_id: "1987-PRE", type: "Season Preview",
+        headline: "SL Life a 2-Way Street: Full-Time Players May Key Seahawk Fortunes",
+        context: "Coming off back-to-back 0-4 starts in 1985 and 1986, South Lakes enters 1987 relying on nine senior defensive starters and two-way linemen like Shawn Holmes, Coates, and center Karsten Kinzer, led by QB Justin Anderson, TB Erik Terhaar, flanker Jason Costner, and TEs Lou Galway and Dan Troger.",
+        recap: "Double tight-end offense and veteran senior defense aim to stabilize the Seahawks from Week 1.",
+        quotes: "\"We felt [before the season] that we had the potential to do all right [defensively]. We have a lot of experienced kids.\" — Coach Bob Comerford",
+        citation: "The Connection (Sept. 9, 1987) [NP-1987-0909-P19, NP-1987-0909-P20]"
+      },
+      {
+        game_id: "1987-MID", type: "Feature / Defense",
+        headline: "Miserly Senior Defense Powers Seahawks' 4-1 Surge",
+        context: "Midseason spotlight on Defensive Coordinator Bob Graumann's unit after snapping two straight 0-4 season starts.",
+        recap: "Anchored by nine senior starters including LBs Jeff Hicklin and Jon Ruff, DB Ed Muniak, and two-way linemen Shawn Holmes and Coates, South Lakes emerged as one of the Northern Region's stingiest defenses.",
+        quotes: "\"It's the cohesiveness of his unit that has made it so successful.\" — Defensive Coordinator Bob Graumann",
+        citation: "The Connection (Oct. 14, 1987) [NP-1987-1014-P29]"
+      },
+      {
+        game_id: "1987-POST", type: "Regional Standings",
+        headline: "Life After Death: VHSL Power Points Give Seahawks Playoff Path",
+        context: "Under the revamped VHSL Division V / Division VI enrollment split, Great Falls District champion Marshall went to Division V, leaving Division VI playoff berths open via power points (12 pts per win + 1 pt per defeated opponent's wins).",
+        recap: "Entering Week 10 at 7-2 (having allowed just 67 points in 9 games, second in the 26-team region only to T.C. Williams' 42), South Lakes would clinch a regional playoff berth against T.C. Williams with a win over archrival Herndon—or advance via tiebreakers even with a loss if Woodson won and Lake Braddock lost.",
+        quotes: "\"There's life after death for the South Lakes football team.\" — Frank Carulli, The Connection",
+        citation: "The Connection (Nov. 11, 1987) [NP-1987-1111-P35, NP-1987-1111-P36]"
+      }
+    ],
+    "1986": [
+      {
+        game_id: "1986-PRE", type: "Season Preview",
+        headline: "Young Seahawks Hope to Fly High",
+        context: "First-year coach Bobby Comerford succeeds Tom Secules (41–16–1) with six returning starters on defense (Peterson, Holmes, Coates, Galway, Young, Stephenson) and junior QB Brad Holden stepping up from JV.",
+        recap: "Comerford establishes new offensive schemes with young skill talent while relying on experienced defensive front. The Reston Times adds Comerford's 'no changes' opening-practice profile and preseason Great Falls outlook.",
+        quotes: "Coach Bobby Comerford: \"We have good size on the lines and experienced linebackers. If our offense develops, we'll compete.\"",
+        citation: "The Connection (Sept. 3, 1986) [NP-1986-0903-P25 ; NP-1986-0903-P26 ; NP-1986-0813-B1 ; NP-1986-0813-B3 ; NP-1986-0903-B1]"
+      },
+      {
+        game_id: "1986-POST", type: "Postseason Honors",
+        headline: "Seahawks, Hornets place one on first team; All-District & Area Leaders",
+        context: "Postseason All-Great Falls District honors and final 1986 rushing leaders following South Lakes' 4-6 (4-3 district) season.",
+        recap: "All-Great Falls District selections: Shawn Holmes (1st Team DL, 53 tackles), Jon Ruff (2nd Team LB, 105 tackles), William Coates (2nd Team DL, 81 tackles), Jeff Peterson (2nd Team LB, 49 tackles). Season rushing leaders: Ed Muniak 64-241 (1 TD), Erik Terhaar 74-201, Jon Ruff 38-168.",
+        quotes: "",
+        citation: "The Reston Times (Nov. 19, 1986) [NP-1986-1119-B1 ; NP-1986-1119-B2 ; NP-1986-1119-B3]"
+      }
+    ]
+  };
+  return Object.assign({}, raw, {
+    games,
+    narratives,
+    season_banners: Array.isArray(raw.season_banners) ? raw.season_banners : (defaultBanners[String(y)] || []),
+    scoring_log: Array.isArray(raw.scoring_log) ? raw.scoring_log : [],
+    player_leaders: Array.isArray(raw.player_leaders) ? raw.player_leaders : [],
+    roster: Array.isArray(raw.roster) ? raw.roster : [],
+    video_highlights: Array.isArray(raw.video_highlights) ? raw.video_highlights : []
+  });
+}
+
+function renderRichSeason(y, targetGameNum) {
+ const data = normalizeRichSeasonData(y, ARCHIVE.richSeasons[y]);
+ ARCHIVE.richSeasons[y] = data;
+ const ybyList = yg(y);
+ const s = st(ybyList);
+ const coach = ybyList[0] ? ybyList[0].c : "Tom Secules";
+ const pf = data.games.reduce((acc, g) => acc + g.sl_final, 0);
+ const pa = data.games.reduce((acc, g) => acc + g.opp_final, 0);
+ const liveCount = data.games.filter(g => g.videos && g.videos.length > 0).length;
+ const knownGames = data.games.filter(g => typeof g.sl_stats.tot === "number" && g.sl_stats.tot > 0);
+ const totOff = knownGames.reduce((acc, g) => acc + (Number(g.sl_stats.tot) || 0), 0);
+ const totTakeaways = data.games.reduce((acc, g) => acc + (Number(g.sl_stats.int_def) || 0) + (Number(g.opp_stats.fum_lost) || 0), 0);
+
+ const stripHtml = data.games.map((g, idx) => {
+ const w = g.result === "W";
+ const margin = Math.max(Math.round(Math.abs(g.sl_final - g.opp_final) / 38 * 100), 8);
+ const shortOpp = g.opponent.replace(" (now Washington-Liberty)", "");
+ return `<a class="g ${w ? "w" : "l"}" href="#s${y}-g${idx + 1}">
+ <b>${g.sl_final}–${g.opp_final}</b>
+ <span>${shortOpp}</span>
+ <i>${g.date.replace(", " + y, "")}${g.videos.length ? " ▶" : ""}</i>
+ <u style="width:${margin}%"></u>
+ </a>`;
+ }).join("");
+
+ const hasHighlights = data.video_highlights && data.video_highlights.length > 0;
+ const hasRoster = data.roster && data.roster.length > 0;
+ const pressLabel = y === "1979" ? "<em>The Reston Times</em>" : (y === "1980" ? "<em>The Reston Times</em> &amp; <em>The Springfield Independent</em>" : (y === "1983" ? "<em>The Reston Times</em>, <em>The Connection</em> &amp; <em>The Springfield Independent</em>" : (y === "1985" ? "<em>The Reston Times</em> &amp; <em>The Connection</em>" : "<em>The Connection</em> &amp; <em>The Washington Post</em>")));
+
+ $("v-rich").innerHTML = `
+ <h1>${y} South Lakes Football</h1>
+ <p class="lede">Reston, Virginia. Head coach <strong>${coach}</strong>. The Seahawks finished <strong>${rec(s)}</strong>, scoring ${pf} points and allowing ${pa} with ${s.sh} shutout${s.sh === 1 ? "" : "s"}.</p>
+ <p class="mute">Integrated archive combining reconciled newspaper box scores (${pressLabel}), indexed press clippings, and game film logs.</p>
+
+ <div class="strip" aria-label="${y} season results">${stripHtml}</div>
+
+ <div class="kpis">
+ ${tile(rec(s), "Overall Record", "blue-top")}
+ ${tile(`${pf}–${pa}`, `${(pf/data.games.length).toFixed(1)} PPG vs. ${(pa/data.games.length).toFixed(1)} Allowed`)}
+ ${tile(knownGames.length > 0 ? fmt(totOff) : "NR", knownGames.length > 0 ? `Reported Offense Yds (${knownGames.length} games)` : "Offense Yds (Pending Box)")}
+ ${tile(totTakeaways > 0 ? totTakeaways : "NR", totTakeaways > 0 ? "Recorded Takeaways" : "Takeaways (Pending Box)")}
+ ${tile(`${liveCount} / ${data.games.length}`, "Live YouTube Playlists")}
+ </div>
+
+ <div class="sub-tabs">
+ <div class="sub-tab-group">
+ <button class="tab-btn ${richSubTab === 'schedule' ? 'active' : ''}" onclick="setRichTab('schedule', '${y}')">Schedule, Film &amp; Recaps</button>
+ <button class="tab-btn ${richSubTab === 'scoring' ? 'active' : ''}" onclick="setRichTab('scoring', '${y}')">Scoring Leaders &amp; Log</button>
+ ${hasHighlights ? `<button class="tab-btn ${richSubTab === 'highlights' ? 'active' : ''}" onclick="setRichTab('highlights', '${y}')">Key Film Plays</button>` : ""}
+ ${hasRoster ? `<button class="tab-btn ${richSubTab === 'roster' ? 'active' : ''}" onclick="setRichTab('roster', '${y}')">Varsity Roster (${data.roster.length})</button>` : ""}
+ </div>
+ <div style="display:flex; gap:0.45rem; align-items:center;">
+ <select id="richVideoFilter" onchange="renderRichBody('${y}')">
+ <option value="all">All ${data.games.length} Games</option>
+ ${liveCount > 0 ? `<option value="live">Live YouTube Only (${liveCount})</option>` : ""}
+ <option value="wins">Wins Only (${s.w})</option>
+ </select>
+ <button class="chip" onclick="toggleRichExpand()">Expand / Collapse All</button>
+ </div>
+ </div>
+
+ <div id="rich-body"></div>
+ `;
+
+ renderRichBody(y, targetGameNum);
+}
+
+function setRichTab(tab, y) {
+ richSubTab = tab;
+ renderRichSeason(y);
+}
+
+function toggleRichExpand() {
+ richAllOpen = !richAllOpen;
+ document.querySelectorAll("#v-rich .game-card").forEach(c => c.classList.toggle("open", richAllOpen));
+}
+
+function renderRichBody(y, targetGameNum) {
+ const data = ARCHIVE.richSeasons[y];
+ const host = $("rich-body");
+ const liveCount = data.games.filter(g => g.videos && g.videos.length > 0).length;
+
+ if (richSubTab === "schedule") {
+ const vfEl = $("richVideoFilter");
+ const vf = vfEl ? vfEl.value : "all";
+ const seasonWide = data.narratives.filter(n => [`${y}-PRE`, `${y}-MID`, `${y}-POST`].includes(n.game_id));
+ const bannerSource = seasonWide.length ? seasonWide : (Array.isArray(data.season_banners) ? data.season_banners : []);
+ const banners = bannerSource.map(n => {
+ const cls = n.game_id.endsWith("PRE") ? "pre" : (n.game_id.endsWith("POST") ? "post" : "");
+ return `<div class="story-card ${cls}">
+ <span class="story-tag">${n.type} &bull; ${n.game_id}</span>
+ <h3>${n.headline}</h3>
+ <div style="font-size:0.9rem; margin-top:0.35rem;">${n.context} ${n.recap}</div>
+ ${n.quotes ? `<div class="quote-box">${n.quotes}</div>` : ""}
+ <div class="source-chip"><strong>Source / Citation:</strong> ${n.citation || n.source_date}</div>
+ </div>`;
+ }).join("");
+
+ const filteredGames = data.games.filter(g => {
+ if (vf === "live") return g.videos && g.videos.length > 0;
+ if (vf === "wins") return g.result === "W";
+ return true;
+ });
+
+ const cards = filteredGames.map((g, idx) => {
+ const hasVideo = g.videos && g.videos.length > 0;
+ const isTarget = targetGameNum && g.game_num === targetGameNum;
+ const shouldOpen = hasVideo || isTarget || richAllOpen || (idx === 0 && liveCount === 0);
+ const recaps = data.narratives.filter(n => n.game_id === g.game_id && n.type === "Game Recap");
+ const srcOf = n => `${n.source_date || ""} ${n.citation || ""} ${n.subject || ""}`;
+ const isPureExtra = n => /springfield\s+independent/i.test(srcOf(n)) && !/reston\s+times|\bthe\s+times\b|connection/i.test(srcOf(n));
+ const isTimes = n => !isPureExtra(n) && /reston\s+times|\bthe\s+times\b/i.test(srcOf(n));
+ const isConn = n => !isPureExtra(n) && !isTimes(n) && /connection/i.test(srcOf(n));
+ const timesRecaps = recaps.filter(isTimes);
+ const connRecaps = recaps.filter(isConn);
+ const otherRecaps = recaps.filter(n => !isTimes(n) && !isConn(n));
+ const orderedPrimary = [];
+ const overflowRecaps = [];
+ if (timesRecaps.length) {
+ orderedPrimary.push(timesRecaps[0]);
+ overflowRecaps.push(...timesRecaps.slice(1));
+ }
+ if (connRecaps.length) {
+ orderedPrimary.push(connRecaps[0]);
+ overflowRecaps.push(...connRecaps.slice(1));
+ }
+ if (orderedPrimary.length === 0 && otherRecaps.length) {
+ orderedPrimary.push(otherRecaps[0]);
+ overflowRecaps.push(...otherRecaps.slice(1));
+ } else {
+ overflowRecaps.push(...otherRecaps);
+ }
+ const hasDualSpine = timesRecaps.length > 0 && connRecaps.length > 0;
+ const getPaperLabel = (n, forceSlot) => {
+ const s = `${n.source_date || ""} ${n.citation || ""}`;
+ if (forceSlot === "times") return /reston\s+times/i.test(s) ? "The Reston Times" : "The Times";
+ if (forceSlot === "conn") return "The Connection";
+ const papers = [];
+ if (/reston\s+times/i.test(s)) papers.push("The Reston Times");
+ else if (/\bthe\s+times\b/i.test(s)) papers.push("The Times");
+ if (/connection/i.test(s)) papers.push("The Connection");
+ if (/springfield\s+independent/i.test(s)) papers.push("The Springfield Independent");
+ if (/washington\s+post/i.test(s)) papers.push("The Washington Post");
+ return papers.join(" & ");
+ };
+ const renderRecapPanel = (n, i) => {
+ const forceSlot = hasDualSpine ? (i === 0 ? "times" : (i === 1 ? "conn" : null)) : null;
+ const paper = getPaperLabel(n, forceSlot);
+ return `
+ <div class="panel">
+ <h4>${paper ? `Game Recap — ${paper}` : "Game Recap"}</h4>
+ <div style="font-weight:700; font-size:1.05rem; margin-bottom:0.35rem;">${n.headline}</div>
+ <p style="font-size:0.9rem;"><strong>Stakes:</strong> ${n.context}</p>
+ <p style="font-size:0.9rem;"><strong>Recap:</strong> ${n.recap}</p>
+ ${n.quotes ? `<div class="quote-box">${n.quotes}</div>` : ""}
+ <div class="source-chip"><strong>Source / Citation:</strong> ${n.citation || n.source_date}</div>
+ </div>`;
+ };
+ const primaryRecapPanelsHtml = orderedPrimary.map((n, i) => renderRecapPanel(n, i)).join("");
+ const additionalPressHtml = overflowRecaps.length ? `
+ <details class="add-press-acc">
+ <summary>Additional Press (${overflowRecaps.length})</summary>
+ <div class="add-press-body">
+ ${overflowRecaps.map(n => {
+ const paper = getPaperLabel(n, null);
+ return `
+ <div style="padding:0.55rem 0; border-bottom:1px dashed var(--line);">
+ <div style="font-family:'Barlow Condensed',sans-serif; font-weight:700; font-size:0.95rem; text-transform:uppercase; color:var(--blue); margin-bottom:0.2rem;">${paper ? `Game Recap — ${paper}` : "Game Recap"}</div>
+ <div style="font-weight:700; font-size:1rem; margin-bottom:0.25rem;">${n.headline}</div>
+ ${n.context ? `<p style="font-size:0.88rem;"><strong>Stakes:</strong> ${n.context}</p>` : ""}
+ <p style="font-size:0.88rem;"><strong>Recap:</strong> ${n.recap}</p>
+ ${n.quotes ? `<div class="quote-box">${n.quotes}</div>` : ""}
+ <div class="source-chip"><strong>Source / Citation:</strong> ${n.citation || n.source_date}</div>
+ </div>`;
+ }).join("")}
+ </div>
+ </details>` : "";
+ const rivals = data.narratives.filter(n => n.game_id === g.game_id && n.type === "Rival Scouting");
+ const scores = data.scoring_log.filter(s => s.game_id === g.game_id);
+
+ const mediaHtml = hasVideo
+ ? g.videos.map(v => `<a class="btn-yt" href="${v.url}" target="_blank" rel="noopener noreferrer" onclick="event.stopPropagation()">&#9654; ${v.title}</a>`).join("")
+ : `<span class="badge-pending">${g.video_status.includes("Channel 8") ? "&#128250;" : "&#127902;"} ${g.video_status}</span>`;
+
+ const maxFd = Math.max(g.sl_stats.fd === "NR" ? 0 : Number(g.sl_stats.fd) || 0, g.opp_stats.fd === "NR" ? 0 : Number(g.opp_stats.fd) || 0, 1);
+ const maxRush = Math.max(Math.abs(g.sl_stats.rush === "NR" ? 0 : Number(g.sl_stats.rush) || 0), Math.abs(g.opp_stats.rush === "NR" ? 0 : Number(g.opp_stats.rush) || 0), 1);
+ const maxPass = Math.max(Math.abs(g.sl_stats.pass === "NR" ? 0 : Number(g.sl_stats.pass) || 0), Math.abs(g.opp_stats.pass === "NR" ? 0 : Number(g.opp_stats.pass) || 0), 1);
+ const maxTot = Math.max(g.sl_stats.tot === "NR" ? 0 : Number(g.sl_stats.tot) || 0, g.opp_stats.tot === "NR" ? 0 : Number(g.opp_stats.tot) || 0, 1);
+ const shortOpp = g.opponent.replace(" (now Washington-Liberty)", "");
+
+ const compDisplay = sObj => (sObj.pct === "NR" || sObj.comp === "NR") ? "NR" : `${sObj.comp}-${sObj.att} (${sObj.pct})`;
+ const puntDisplay = sObj => (sObj.punts === "NR" || sObj.punt_avg === "NR") ? "NR" : `${sObj.punts} (${sObj.punt_avg})`;
+ const penDisplay = sObj => (sObj.pen === "NR" || sObj.pen_yds === "NR") ? "NR" : `${sObj.pen}-${sObj.pen_yds}`;
+
+ return `
+ <div class="game-card ${hasVideo ? "has-video" : ""} ${shouldOpen ? "open" : ""} ${isTarget ? "hl" : ""}" id="s${y}-g${g.game_num}">
+ <div class="game-header" onclick="document.getElementById('s${y}-g${g.game_num}').classList.toggle('open')">
+ <div class="game-title-block">
+ <span class="game-num">${g.game_id}</span>
+ <span class="res-badge res-${g.result}">${g.result} ${g.sl_final}–${g.opp_final}</span>
+ <div>
+ <div class="opp-name">${g.where === "Home" ? "vs." : "at"} ${g.opponent}</div>
+ <div class="game-submeta">${g.date} &bull; ${g.where} &bull; ${g.location}</div>
+ </div>
+ </div>
+ <div class="media-bar">
+ ${mediaHtml}
+ <span style="font-size:0.82rem; font-weight:700; color:var(--blue);">&#9662; Box &amp; Story</span>
+ </div>
+ </div>
+
+ <div class="game-body">
+ <div class="box">
+ <div class="scroll">
+ <table class="ls">
+ <thead>
+ <tr><th>Team</th><th>Q1</th><th>Q2</th><th>Q3</th><th>Q4</th><th>Final</th><th>Comp–Att</th><th>INTs Def</th><th>Fum Lost</th><th>Punts (Avg)</th><th>Pen–Yds</th></tr>
+ </thead>
+ <tbody>
+ <tr style="font-weight:700;">
+ <td>South Lakes</td>
+ <td>${g.sl_q[0]}</td><td>${g.sl_q[1]}</td><td>${g.sl_q[2]}</td><td>${g.sl_q[3]}</td>
+ <td><strong>${g.sl_final}</strong></td>
+ <td>${compDisplay(g.sl_stats)}</td>
+ <td>${g.sl_stats.int_def}</td><td>${g.sl_stats.fum_lost}</td>
+ <td>${puntDisplay(g.sl_stats)}</td>
+ <td>${penDisplay(g.sl_stats)}</td>
+ </tr>
+ <tr>
+ <td>${shortOpp}</td>
+ <td>${g.opp_q[0]}</td><td>${g.opp_q[1]}</td><td>${g.opp_q[2]}</td><td>${g.opp_q[3]}</td>
+ <td><strong>${g.opp_final}</strong></td>
+ <td>${compDisplay(g.opp_stats)}</td>
+ <td>${g.opp_stats.int_def}</td><td>${g.opp_stats.fum_lost}</td>
+ <td>${puntDisplay(g.opp_stats)}</td>
+ <td>${penDisplay(g.opp_stats)}</td>
+ </tr>
+ </tbody>
+ </table>
+ </div>
+
+ ${(g.sl_stats.tot !== "NR" && Number(g.sl_stats.tot) > 0) || (g.opp_stats.tot !== "NR" && Number(g.opp_stats.tot) > 0) || (g.sl_stats.rush !== "NR" && Number(g.sl_stats.rush) > 0) || (g.opp_stats.rush !== "NR" && Number(g.opp_stats.rush) > 0) ? `
+ <div class="stats">
+ <div class="stat">
+ <div class="nm">First Downs</div>
+ <div class="bar s"><span>South Lakes</span><i style="width:${Math.round(Math.max(g.sl_stats.fd === "NR" ? 0 : Number(g.sl_stats.fd) || 0,0)/maxFd*100)}%"></i><b>${g.sl_stats.fd}</b></div>
+ <div class="bar r"><span>${shortOpp}</span><i style="width:${Math.round(Math.max(g.opp_stats.fd === "NR" ? 0 : Number(g.opp_stats.fd) || 0,0)/maxFd*100)}%"></i><b>${g.opp_stats.fd}</b></div>
+ </div>
+ <div class="stat">
+ <div class="nm">Rushing Yards</div>
+ <div class="bar s"><span>South Lakes</span><i style="width:${Math.round(Math.max(g.sl_stats.rush === "NR" ? 0 : Number(g.sl_stats.rush) || 0,0)/maxRush*100)}%"></i><b>${g.sl_stats.rush}</b></div>
+ <div class="bar r"><span>${shortOpp}</span><i style="width:${Math.round(Math.max(g.opp_stats.rush === "NR" ? 0 : Number(g.opp_stats.rush) || 0,0)/maxRush*100)}%"></i><b>${g.opp_stats.rush}</b></div>
+ </div>
+ <div class="stat">
+ <div class="nm">Passing Yards</div>
+ <div class="bar s"><span>South Lakes</span><i style="width:${Math.round(Math.max(g.sl_stats.pass === "NR" ? 0 : Number(g.sl_stats.pass) || 0,0)/maxPass*100)}%"></i><b>${g.sl_stats.pass}</b></div>
+ <div class="bar r"><span>${shortOpp}</span><i style="width:${Math.round(Math.max(g.opp_stats.pass === "NR" ? 0 : Number(g.opp_stats.pass) || 0,0)/maxPass*100)}%"></i><b>${g.opp_stats.pass}</b></div>
+ </div>
+ <div class="stat">
+ <div class="nm">Total Yards</div>
+ <div class="bar s"><span>South Lakes</span><i style="width:${Math.round(Math.max(g.sl_stats.tot === "NR" ? 0 : Number(g.sl_stats.tot) || 0,0)/maxTot*100)}%"></i><b>${g.sl_stats.tot}</b></div>
+ <div class="bar r"><span>${shortOpp}</span><i style="width:${Math.round(Math.max(g.opp_stats.tot === "NR" ? 0 : Number(g.opp_stats.tot) || 0,0)/maxTot*100)}%"></i><b>${g.opp_stats.tot}</b></div>
+ </div>
+ </div>` : ""}
+ </div>
+
+ ${g.box_notes ? `<p class="mute"><strong>Reconciliation Note:</strong> ${g.box_notes}</p>` : ""}
+
+ <div class="detail-grid">
+ ${primaryRecapPanelsHtml}
+
+ <div class="panel">
+ <h4>Scoring Summary</h4>
+ ${scores.length > 0 ? scores.map(s => `
+ <div class="scoring-item">
+ <div><span class="${s.team === 'South Lakes' ? 'team-sl' : 'team-opp'}">[${s.q || '—'}]</span> ${s.text}</div>
+ <div style="display:inline-flex; align-items:center; gap:0.4rem; flex-shrink:0;">
+ ${s.clip_url && /^https?:\/\//i.test(String(s.clip_url).trim()) ? `<a class="btn-yt" style="padding:0.12rem 0.45rem; font-size:0.78rem; line-height:1.1; white-space:nowrap;" href="${String(s.clip_url).trim()}" target="_blank" rel="noopener noreferrer" onclick="event.stopPropagation()">&#9654; Clip</a>` : ""}
+ <strong>+${s.pts}</strong>
+ </div>
+ </div>
+ `).join("") : `<div class="mute">No scoring plays recorded for South Lakes in this game.</div>`}
+ ${Array.isArray(g.leverage_plays) && g.leverage_plays.length ? `
+ <div style="font-size:0.87rem; margin:0.75rem 0 0.25rem; padding:0.55rem 0.7rem; background:var(--card-alt); border-left:3px solid var(--blue); border-radius:4px;">
+   <div style="font-family:'Barlow Condensed',sans-serif; font-weight:700; font-size:0.95rem; text-transform:uppercase; color:var(--blue); margin-bottom:0.25rem;">Key Leverage Plays</div>
+   ${g.leverage_plays.map(lp => {
+     const q = typeof lp === "string" ? "" : (lp.q || "");
+     const txt = typeof lp === "string" ? lp : (lp.text || "");
+     const clipUrl = typeof lp === "object" && lp && lp.clip_url && /^https?:\/\//i.test(String(lp.clip_url).trim()) ? String(lp.clip_url).trim() : "";
+     const clipBtn = clipUrl ? ` <a class="btn-yt" title="${(lp.clip_label || "Clip").replace(/"/g, "&quot;")}" style="padding:0.1rem 0.42rem; font-size:0.76rem; line-height:1.15; white-space:nowrap; flex-shrink:0;" href="${clipUrl}" target="_blank" rel="noopener noreferrer" onclick="event.stopPropagation()">&#9654; Clip</a>` : "";
+     return `<div style="display:grid; grid-template-columns:${q ? "2.6rem" : "0"} minmax(0,1fr) auto; gap:0.35rem 0.5rem; align-items:start; margin:0.32rem 0;">
+       ${q ? `<span style="font-family:'Barlow Condensed',sans-serif; font-weight:700; font-size:0.86rem; color:var(--blue); white-space:nowrap;">${q}:</span>` : `<span></span>`}
+       <span style="min-width:0;">${txt}</span>
+       ${clipBtn}
+     </div>`;
+   }).join("")}
+ </div>` : ""}
+ ${rivals.map(r => `
+ <div class="rival-box">
+ <h5>Rival Scouting &bull; ${r.headline}</h5>
+ <p style="font-size:0.88rem;">${r.context} ${r.recap}</p>
+ ${r.quotes ? `<div style="font-style:italic; font-size:0.85rem; margin-top:0.3rem;">${r.quotes}</div>` : ""}
+ <div class="source-chip"><strong>Source / Citation:</strong> ${r.citation || r.source_date}</div>
+ </div>
+ `).join("")}
+ </div>
+ </div>
+ ${additionalPressHtml}
+ </div>
+ </div>
+ `;
+ }).join("");
+
+ host.innerHTML = `<div class="story-banner-grid">${banners}</div>${cards}`;
+ } else if (richSubTab === "scoring") {
+ host.innerHTML = `
+ <div class="panel" style="margin-bottom:1.25rem;">
+ <h4>${y} Individual Scoring &amp; Passing TD Leaders</h4>
+ <div class="scroll">
+ <table>
+ <thead><tr><th>Player</th><th>Rush TD</th><th>Rec TD</th><th>Pass TD</th><th>Def/ST TD</th><th>Total TD</th><th>FG</th><th>PAT</th><th>Points</th></tr></thead>
+ <tbody>
+ ${data.player_leaders.map(p => `<tr>
+ <td style="font-weight:700;">${p.player}</td>
+ <td>${p.rush_td}</td><td>${p.rec_td}</td><td>${p.pass_td}</td><td>${p.def_td}</td>
+ <td><strong>${p.tot_td}</strong></td><td>${p.fg}</td><td>${p.pat}</td>
+ <td style="font-weight:700; color:var(--blue);">${p.pts}</td>
+ </tr>`).join("")}
+ </tbody>
+ </table>
+ </div>
+ <p class="mute" style="margin-top:0.55rem;"><strong>Note:</strong> Passing TDs are shown for context and are <strong>not</strong> included in a passer&rsquo;s <strong>Points</strong> total (scoring credit goes to the receiver/team; a QB&rsquo;s Points reflect only their own rushing/defensive scores, kicks, or conversions).</p>
+ </div>
+ <div class="panel">
+ <h4>Chronological Scoring Log (${data.scoring_log.length} Plays)</h4>
+ <div class="scroll">
+ <table>
+ <thead><tr><th>#</th><th>Game</th><th>Qtr</th><th>Team</th><th>Type</th><th>Scorer</th><th>Yds</th><th>Pts</th><th>Original Box Score Text</th></tr></thead>
+ <tbody>
+ ${data.scoring_log.map(s => `<tr>
+ <td>${s.play}</td><td><strong>${s.game_id}</strong></td><td>${s.q || '—'}</td>
+ <td class="${s.team === 'South Lakes' ? 'team-sl' : 'team-opp'}">${s.team}</td>
+ <td>${s.type}</td><td>${s.scorer}${s.passer ? ' (from ' + s.passer + ')' : ''}</td>
+ <td>${s.yds || '—'}</td><td><strong>${s.pts}</strong></td><td class="mute">${s.text}${s.clip_url && /^https?:\/\//i.test(String(s.clip_url).trim()) ? ` <a class="btn-yt" style="padding:0.12rem 0.45rem; font-size:0.78rem; line-height:1.1; white-space:nowrap; margin-left:0.35rem;" href="${String(s.clip_url).trim()}" target="_blank" rel="noopener noreferrer">&#9654; Clip</a>` : ""}</td>
+ </tr>`).join("")}
+ </tbody>
+ </table>
+ </div>
+ </div>
+ `;
+ } else if (richSubTab === "highlights") {
+ const gameIds = [...new Set(data.video_highlights.map(h => h.game_id))];
+ host.innerHTML = `
+ <div class="panel">
+ <div style="display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:0.5rem; margin-bottom:0.75rem;">
+ <h4 style="border:none; margin:0; padding:0;">Featured Plays from Broadcast Film Log</h4>
+ <select id="hlFilter" onchange="filterRichHighlights('${y}')">
+ <option value="all">All Filmed Games</option>
+ ${gameIds.map(gid => `<option value="${gid}">${gid}</option>`).join("")}
+ </select>
+ </div>
+ <div class="scroll">
+ <table id="hlTable">
+ <thead><tr><th>Game</th><th>Qtr</th><th>Clip</th><th>Tag</th><th>Play Type</th><th>Players</th><th>Result</th><th>Film Notes</th></tr></thead>
+ <tbody></tbody>
+ </table>
+ </div>
+ </div>
+ `;
+ filterRichHighlights(y);
+ } else if (richSubTab === "roster") {
+ host.innerHTML = `
+ <div class="panel">
+ <div style="display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:0.5rem; margin-bottom:0.75rem;">
+ <h4 style="border:none; margin:0; padding:0;">${y} South Lakes Varsity Roster (${data.roster.length} Players)</h4>
+ <input type="search" id="rosterQuery" placeholder="Search #, name, or position..." oninput="filterRichRoster('${y}')">
+ </div>
+ <div class="scroll">
+ <table id="rosterTable">
+ <thead><tr><th>#</th><th>Player</th><th>Pos</th><th>Height</th><th>Weight</th><th>Class</th></tr></thead>
+ <tbody></tbody>
+ </table>
+ </div>
+ </div>
+ `;
+ filterRichRoster(y);
+ }
+}
+
+function filterRichHighlights(y) {
+ const data = ARCHIVE.richSeasons[y];
+ const gf = $("hlFilter").value;
+ const rows = data.video_highlights.filter(h => gf === "all" || h.game_id === gf);
+ $("hlTable").querySelector("tbody").innerHTML = rows.map(h => {
+ const cls = "tag-" + h.tag.split(" ")[0];
+ return `<tr>
+ <td><strong>${h.game_id}</strong></td><td>${h.q}</td><td>#${h.clip}</td>
+ <td><span class="tag-pill ${cls}">${h.tag}</span></td>
+ <td style="font-weight:600;">${h.play_type}</td><td>${h.players}</td>
+ <td><strong>${h.result}</strong></td><td class="mute">${h.notes}</td>
+ </tr>`;
+ }).join("");
+}
+
+function filterRichRoster(y) {
+ const data = ARCHIVE.richSeasons[y];
+ const q = $("rosterQuery").value.toLowerCase().trim();
+ const rows = data.roster.filter(r => !q || `${r.num} ${r.first} ${r.last} ${r.pos} ${r.cls}`.toLowerCase().includes(q));
+ $("rosterTable").querySelector("tbody").innerHTML = rows.map(r => `<tr>
+ <td><strong>${r.num === "—" ? "—" : "#" + r.num}</strong></td><td style="font-weight:600;">${r.first} ${r.last}</td>
+ <td>${r.pos || "—"}</td><td>${r.ht || "—"}</td><td>${r.wt ? r.wt + " lbs" : "—"}</td>
+ <td>${r.cls === 12 ? "Senior (12)" : (r.cls === 11 ? "Junior (11)" : (r.cls === 10 ? "Sophomore (10)" : (r.cls === 9 ? "Freshman (9)" : (r.cls || "—"))))}</td>
+ </tr>`).join("");
+}
+
+function renderStandardSeason(y) {
+ const a = yg(y);
+ const s = st(a);
+ const p = a.filter(isPo);
+ const W = [...a].filter(g => g.r === "W").sort((x, z) => (z.u - z.t) - (x.u - x.t))[0];
+ const L = [...a].filter(g => g.r === "L").sort((x, z) => (z.t - z.u) - (x.t - x.u))[0];
+ const label = y === "2021-S" ? "2021 Spring" : y;
+
+ const stripHtml = a.map(g => {
+ const c = g.r === "W" ? "w" : (g.r === "L" ? "l" : "t");
+ const m = Math.max(Math.round(Math.abs(g.u - g.t) / 50 * 100), 8);
+ return `<a class="g ${c}" href="#s${y}-g${g.i}">
+ <b>${g.u}–${g.t}</b>
+ <span>${g.o}</span>
+ <i>${g.d.replace(", " + y.slice(0,4), "")}</i>
+ <u style="width:${m}%"></u>
+ </a>`;
+ }).join("");
+
+ $("v-season").innerHTML = `
+ <h1>${label} South Lakes Football</h1>
+ <p class="lede">Reston, Virginia. Head coach <strong>${a[0].c}</strong>. The Seahawks went <strong>${rec(s)}</strong>, scoring ${s.pf} points and allowing ${s.pa}, with ${s.sh} shutout${s.sh === 1 ? "" : "s"}.</p>
+ <div class="strip">${stripHtml}</div>
+
+ <h2>Season summary</h2>
+ <p>${W ? `Biggest win: ${W.u}–${W.t} over ${W.o}. ` : ""}${L ? `Toughest loss: ${L.u}–${L.t} to ${L.o}. ` : ""}${p.length ? `Playoff games: ${p.map(g => `${g.r} ${g.u}–${g.t} vs. ${g.o}`).join("; ")}. ` : "No playoff games recorded this season."}</p>
+
+ <h2>Game log</h2>
+ <div class="scroll">
+ <table>
+ <thead><tr><th>Date</th><th>Opponent</th><th>Result</th><th>Where</th><th>Venue</th><th>Notes</th></tr></thead>
+ <tbody>
+ ${a.map(g => `<tr id="s${y}-g${g.i}">
+ <td>${g.d}</td>
+ <td style="font-weight:600;">${g.o}</td>
+ <td class="${g.r}">${g.r} ${g.u}–${g.t}${g.ot ? " (" + g.ot + ")" : ""}</td>
+ <td>${g.w}</td>
+ <td>${[g.f, g.loc].filter(Boolean).join(", ")}</td>
+ <td class="mute">${g.n}</td>
+ </tr>`).join("")}
+ </tbody>
+ </table>
+ </div>
+ <p class="mute" style="margin-top:0.85rem;">Source: <code>SLHS_Master_Program_and_Video</code> (<code>SLHS YbY Records</code>). Detailed box scores, newspaper clippings, and YouTube playlists will appear here automatically once added to the master sheets.</p>
+ `;
+}
+
+function route() {
+ const h = location.hash.slice(1) || "overview";
+ const m = h.match(/^s(\d{4}(?:-S)?)(?:-g(\d+))?$/);
+ const y = m ? m[1] : "";
+ const gNum = m && m[2] ? +m[2] : null;
+ const ok = YRS.includes(y);
+ const isRich = ok && !!(ARCHIVE.richSeasons[y] && Array.isArray(ARCHIVE.richSeasons[y].games) && ARCHIVE.richSeasons[y].games.length);
+
+ if (RIVALS[h]) activeRival = h;
+
+ $("v-overview").hidden = ok;
+ $("v-rich").hidden = !isRich;
+ $("v-season").hidden = !(ok && !isRich);
+ $("yr").value = ok ? y : "";
+
+ if (!ok) {
+ renderOverview();
+ window.scrollTo(0, 0);
+ return;
+ }
+
+ if (isRich) {
+ richSubTab = "schedule";
+ renderRichSeason(y, gNum);
+ } else {
+ renderStandardSeason(y);
+ }
+
+ const targetEl = gNum && $(`s${y}-g${gNum}`);
+ if (targetEl) {
+ targetEl.classList.add("hl");
+ targetEl.scrollIntoView({ behavior: "smooth", block: "center" });
+ } else {
+ window.scrollTo(0, 0);
+ }
+}
+
+$("yr").innerHTML = '<option value="">Program overview (1979–2026)</option>' +
+ YRS.map(y => {
+ const label = y === "2021-S" ? "2021 (Spring)" : y;
+ const tag = ARCHIVE.richSeasons[y] ? " ★ Full Archive" : "";
+ return `<option value="${y}">${label}${tag}</option>`;
+ }).join("");
+
+$("yr").onchange = e => {
+ location.hash = e.target.value ? "s" + e.target.value : "overview";
+};
+
+document.addEventListener("click", e => {
+ const c = e.target.closest(".chip");
+ const r = e.target.closest("tr.go");
+ if (c && c.dataset.e !== undefined) {
+ eraIdx = +c.dataset.e;
+ renderOverview();
+ } else if (c && c.dataset.r) {
+ activeRival = c.dataset.r;
+ renderRivalry();
+ } else if (r && !e.target.closest("a")) {
+ location.hash = r.dataset.h;
+ }
+});
+
+window.addEventListener("hashchange", route);
+route();
+
+</script>
+</body>
+</html>	
