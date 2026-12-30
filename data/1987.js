@@ -81,17 +81,45 @@ window.registerSeasonArchive && window.registerSeasonArchive("1987", {
       },
       "leverage_plays": [
         {
-          "key": "1987-G01-LP1",
+          "key": "1987-G01-LP1a",
           "q": "Q1",
-          "label": "Morris FR & Tipped 34-Yd Pass",
-          "text": "Galvin Morris recovered a DePoy fumble at the Woodson 35 on Woodson's first play threat, and Justin Anderson's tipped 34-yd pass to Dan Troger set up Erik Terhaar's 1-yd TD run (6-0, PAT wide).",
+          "label": "Morris Fumble Recovery",
+          "text": "Galvin Morris recovered a DePoy fumble at the Woodson 35 on Woodson's first play threat.",
           "source_id": "NP-1987-0916-B3"
         },
         {
-          "key": "1987-G01-LP2",
-          "q": "Q2\u2013Q4",
-          "label": "5 Takeaways & 74 Total Yds Allowed",
-          "text": "The SLHS defense dominated, forcing 5 turnovers (3 INTs, 2 FRs) and limiting Woodson to 74 total yds (38 per Reston Times; 0 pass yds) to make the lone Q1 score stand up in a 6-0 shutout.",
+          "key": "1987-G01-LP1b",
+          "q": "Q1",
+          "label": "Tipped 34-Yd Pass to Troger",
+          "text": "Justin Anderson's tipped 34-yd pass to Dan Troger set up Erik Terhaar's 1-yd TD run.",
+          "source_id": "NP-1987-0916-B3"
+        },
+	{
+          "key": "1987-G01-LP1f",
+          "q": "Q3",
+          "label": "Partial FG Block",
+          "text": "Partially blocked Shane Crandall's 32-yard field goal attempt at the South Lakes 16-yard line (touchback).",
+          "source_id": "RESTIM 1987_17.PDF"
+        },
+        {
+          "key": "1987-G01-LP1c",
+          "q": "Q1–Q4",
+          "label": "Dan Troger 4 Sacks & 2 Forced Fumbles",
+          "text": "Dan Troger dropped James DePoy four times and forced two fumbles.",
+          "source_id": "NP-1987-0916-B3"
+        },
+        {
+          "key": "1987-G01-LP1d",
+          "q": "Q1–Q4",
+          "label": "SL Defense Takeaways (3 INTs & 2nd FR)",
+          "text": "Held DePoy to 0-for-12 passing with 3 INTs and 5 total turnovers forced (beyond Galvin Morris's Q1 recovery).",
+          "source_id": "NP-1987-0916-B3; NP-1987-0916-P31"
+        },
+        {
+          "key": "1987-G01-LP1e",
+          "q": "Q1\u2013Q4",
+          "label": "Helmich 32-Yd Rush",
+          "text": "Key Harry Helmich 32-yard burst during his 17-carry, 78-yard outing.",
           "source_id": "NP-1987-0916-B3"
         }
       ]
@@ -177,21 +205,19 @@ window.registerSeasonArchive && window.registerSeasonArchive("1987", {
       "leverage_plays": [
         {
           "key": "1987-G02-LP1",
-          "q": "Defense",
-          "label": "2 Rushing Yds Allowed to Chantilly",
-          "text": "SLHS held Chantilly to 78 total yds (just 2 rushing yds, 76 passing yds).",
-          "source_id": "NP-1987-0923-B1"
-        },
-        {
-          "key": "1987-G02-LP2",
           "q": "Q3",
           "label": "Holmes Fumble Recovery",
           "text": "Shawn Holmes forced/recovered a fumble to fuel the 14-pt Q3 surge (including Muniak's 65-yd TD run omitted in print, verified on film).",
-          "clip_url": "https://youtu.be/bmZP61-T1HY",
-          "clip_label": "Holmes Fumble Recovery",
           "source_id": "NP-1987-0923-B1",
           "clip_url": "https://youtu.be/bmZP61-T1HY",
           "clip_label": "Holmes Fumble Recovery"
+        },
+        {
+          "key": "1987-G02-LP1b",
+          "q": "Q4",
+          "label": "J.P. Lurkin 14-Yd Sack",
+          "text": "Recorded a 14-yard sack on Chantilly's final drive.",
+          "source_id": "NP-1987-0923-B1"
         }
       ]
     },
@@ -275,11 +301,32 @@ window.registerSeasonArchive && window.registerSeasonArchive("1987", {
       },
       "leverage_plays": [
         {
-          "key": "1987-G03-LP1",
+          "key": "1987-G03-LP1a",
           "q": "Q1",
-          "label": "High Punt Snap Safety & Galway Fumble",
-          "text": "Joe Swarm's 2-yd TD run put Marshall up 6-0; later in Q1, a SLHS drive stalled at own 14 and a high punt snap sailed over Steve Tuller's head out of the end zone for a safety (8-0). On SLHS' lone 1H drive with good field position (own 35), Anderson's pass to Lou Galway ended in a fumble recovered by Marshall at the 44.",
+          "label": "High Punt Snap Safety",
+          "text": "A SLHS drive stalled at own 14 and a high punt snap sailed over Steve Tuller's head out of the end zone for a safety (8-0).",
           "source_id": "NP-1987-0930-B1"
+        },
+        {
+          "key": "1987-G03-LP1b",
+          "q": "Q1",
+          "label": "Galway Fumble at 44",
+          "text": "On SLHS' lone 1H drive with good field position (own 35), Anderson's pass to Lou Galway ended in a fumble recovered by Marshall at the 44.",
+          "source_id": "NP-1987-0930-B1"
+        },
+	{
+          "key": "1987-G03-LP1d",
+          "q": "Q3",
+          "label": "Q3 Drive Catches (Troger, Muniak, Galway)",
+          "text": "On South Lakes' lone TD drive, Dan Troger caught consecutive 12-yard passes, Ed Muniak caught a 23-yard pass, and Lou Galway caught a 24-yard pass from Justin Anderson.",
+          "source_id": "RESTIM 1987_22.PDF"
+        },
+        {
+          "key": "1987-G03-LP1c",
+          "q": "Q4",
+          "label": "Jeff Hicklin Q4 Interception",
+          "text": "Intercepted Lonnie Goldberg at the 30 with six minutes left trailing 18-7.",
+          "source_id": "NP-1987-0930-P24"
         }
       ]
     },
@@ -368,28 +415,40 @@ window.registerSeasonArchive && window.registerSeasonArchive("1987", {
           "label": "Ruff Interception Setup",
           "text": "Jon Ruff's interception set up Erik Terhaar's 6-yd TD run (7-0).",
           "source_id": "NP-1987-1007-P27",
-	  "clip_url": "https://youtu.be/fOIAYSviHxg",
-	  "clip_label": "Ruff Interception Setup",
+          "clip_url": "https://youtu.be/fOIAYSviHxg",
+          "clip_label": "Ruff Interception Setup"
+        },
+ 	{
+          "key": "1987-G04-LP3c",
+          "q": "Q2",
+          "label": "Lou Galway TD-Saving Tackle",
+          "text": "Stopped Yorktown at the goal line after 1st-and-goal at the 6.",
+          "source_id": "NP-1987-1007-P27"
+        },        
+	 {
+          "key": "1987-G04-LP3d",
+          "q": "Q4",
+          "label": "J.P. Lurkin Red-Zone Sack",
+          "text": "Recorded a sack during Yorktown's 1st-and-goal threat at the 6 prior to Hicklin's blocked FG.",
+          "source_id": "NP-1987-1007-P27"
+        },	
+	{
+          "key": "1987-G04-LP3a",
+          "q": "Q4",
+          "label": "Jon Ruff Q4 Sack",
+          "text": "Jon Ruff recorded a sack during Yorktown's late Q4 drive.",
+          "source_id": "NP-1987-1007-P29"
         },
         {
-          "key": "1987-G04-LP2",
+          "key": "1987-G04-LP3b",
           "q": "Q4",
-          "label": "Hicklin Blocked FG & 80-Yd TD",
-          "text": "Jeff Hicklin blocked field goal and 80 yard return for a TD (screened by Young, Tuller PAT, 10:10 left, 14-7).",
-          "source_id": "NP-1987-1007-P27; NP-1987-1007-P29",
-	  "clip_url": "https://youtu.be/7fIWa_nyzEQ",
-	  "clip_label": "Hicklin Blocked FG & 80-Yd TD",
-        },
-        {
-          "key": "1987-G04-LP3",
-          "q": "Q4",
-          "label": "Defensive Stand & Shawn Holmes Sack",
-          "text": "Yorktown marched from own 42 (2:41 left) to 2nd-and-5 at the SL 20 (1:58 left) behind six straight completions by Moe Wright, before the SLHS defense clamped down with a Jon Ruff sack and a Shawn Holmes sack (2-yard loss on 4th-and-8) to seal it (video/firsthand verified).",
+          "label": "Shawn Holmes 4th-Down Sack",
+          "text": "Shawn Holmes sacked Moe Wright for a 2-yard loss on 4th-and-8 to seal the 14-7 win (video/firsthand verified).",
           "source_id": "NP-1987-1007-P29",
-	  "clip_url": "https://youtu.be/7fIWa_nyzEQ",
-	  "clip_label": "South Lakes Defense & Shawn Holmes"
+          "clip_url": "https://youtu.be/7fIWa_nyzEQ",
+          "clip_label": "South Lakes Defense & Shawn Holmes"
         }
-      ]
+       ]
     },
     {
       "season": "1987",
@@ -471,20 +530,41 @@ window.registerSeasonArchive && window.registerSeasonArchive("1987", {
       },
       "leverage_plays": [
         {
-          "key": "1987-G05-LP1",
+          "key": "1987-G05-LP1a",
           "q": "Q1",
-          "label": "Costner First-Play INT & Piland FR TD",
-          "text": "Jason Costner intercepted a pass on the game's first play from scrimmage and returned it to the Langley 22; two plays later Rick Piland recovered a SLHS fumble at the 8 and ran it in (7-0). After Terry Smith fumbled at the Langley 15 (giving SLHS 1st-and-goal at the 7), Steve Tuller added a 25-yd FG (10-0).",
+          "label": "Costner First-Play INT Return",
+          "text": "Jason Costner intercepted a pass on the game's first play from scrimmage and returned it to the Langley 22.",
           "source_id": "NP-1987-1014-B1",
-	  "clip_url": "https://youtu.be/MipcKJxXu8I", 
-	   "clip_label": "Costner First-Play INT & Piland FR TD",
+          "clip_url": "https://youtu.be/MipcKJxXu8I",
+          "clip_label": "Costner First-Play INT & Piland FR TD"
         },
         {
-          "key": "1987-G05-LP2",
-          "q": "Q3\u2013Q4",
-          "label": "15 Rushing Yds Allowed to Langley",
-          "text": "Erik Terhaar scored from 2 yds out (26-0) and 44 yds out (32-6) as the defense held Langley to 15 rushing yds.",
-          "source_id": "NP-1987-1014-B1"
+          "key": "1987-G05-LP1b",
+          "q": "Q1",
+          "label": "Terry Smith Fumble Recovered by Ed Muniak",
+          "text": "Terry Smith fumbled at the Langley 15 and Ed Muniak recovered it at the Langley 9, setting up Steve Tuller's FG.",
+          "source_id": "NP-1987-1014-P29"
+        },
+	{
+          "key": "1987-G05-LP1e",
+          "q": "Q3",
+          "label": "Brad Holden 24-Yd INT Return",
+          "text": "Brad Holden intercepted a hurried Blake Jones pass (pressure by Jon Ruff / Galvin Morris) and returned it 24 yards to the Langley 46-yard line (Times: 45-yard line).",
+          "source_id": "CON19871014.1.35.pdf; RESTIM 1987_25.PDF"
+        },
+        {
+          "key": "1987-G05-LP1c",
+          "q": "Q1\u2013Q4",
+          "label": "Galvin Morris Sacks (2)",
+          "text": "Galvin Morris sacked Langley QB Blake Jones twice.",
+          "source_id": "NP-1987-1014-P29"
+        },
+        {
+          "key": "1987-G05-LP1d",
+          "q": "Q1\u2013Q4",
+          "label": "Jeff Hicklin Sacks (2)",
+          "text": "Jeff Hicklin sacked Langley QB Blake Jones twice.",
+          "source_id": "NP-1987-1014-P29"
         }
       ]
     },
@@ -575,10 +655,31 @@ window.registerSeasonArchive && window.registerSeasonArchive("1987", {
           "source_id": "NP-1987-1021-B1"
         },
         {
-          "key": "1987-G06-LP2",
+          "key": "1987-G06-LP2a",
           "q": "Q2",
-          "label": "Galway INT & Terhaar 50-Yd Sprint",
-          "text": "Justin Anderson hit Jason Costner for 34 yds to the W-L 20, setting up Ed Muniak's 5-yd TD catch four plays later. After Lou Galway picked off a pass to the SL 46, Terhaar sprinted 50 yds to set up another score in a 21-pt Q2 blitz (28-0 halftime).",
+          "label": "Anderson 34-Yd Pass to Costner",
+          "text": "Justin Anderson hit Jason Costner for 34 yds to the W-L 20 to spark the Q2 blitz.",
+          "source_id": "NP-1987-1021-B1"
+        },
+        {
+          "key": "1987-G06-LP2b",
+          "q": "Q2",
+          "label": "Galway Interception to SL 46",
+          "text": "Lou Galway intercepted a Washington-Lee pass and returned it to the SL 46.",
+          "source_id": "NP-1987-1021-B1"
+        },
+	{
+          "key": "1987-G06-LP1b",
+          "q": "Q2",
+          "label": "Ed Muniak 30-Yd Punt Return",
+          "text": "Ed Muniak returned a punt 30 yards to set up a 54-yard TD drive.",
+          "source_id": "CON19871021.1.31.pdf"
+        },
+        {
+          "key": "1987-G06-LP2c",
+          "q": "Q2",
+          "label": "Terhaar 50-Yd Sprint",
+          "text": "Erik Terhaar sprinted 50 yds to set up another score in the 21-pt Q2 blitz.",
           "source_id": "NP-1987-1021-B1"
         },
         {
@@ -587,8 +688,8 @@ window.registerSeasonArchive && window.registerSeasonArchive("1987", {
           "label": "Costner 43-Yd Reverse Punt Return",
           "text": "Jason Costner returned a Washington-Lee punt 43 yards on a well-executed reverse, setting up Erik Terhaar's 1-yard TD plunge for a 28-0 halftime lead.",
           "source_id": "NP-1987-1021-B1",
-	  "clip_url": "https://youtu.be/-bpwlFsR07U", 
-	  "clip_label": "Costner 43-Yd Reverse Punt Return"
+          "clip_url": "https://youtu.be/-bpwlFsR07U",
+          "clip_label": "Costner 43-Yd Reverse Punt Return"
         }
       ]
     },
@@ -672,18 +773,36 @@ window.registerSeasonArchive && window.registerSeasonArchive("1987", {
       },
       "leverage_plays": [
         {
-          "key": "1987-G07-LP1",
-          "q": "1H Defense",
-          "label": "Ruff Goal-Line INT & End-Zone Stand",
-          "text": "Jon Ruff's goal-line interception at the 5 and an end-zone defensive stand preserved a 0-0 halftime deadlock.",
+          "key": "1987-G07-LP1a",
+          "q": "1H Def",
+          "label": "Ruff Goal-Line Interception",
+          "text": "Jon Ruff made a goal-line interception at the 5 to keep Madison off the board.",
+          "source_id": "NP-1987-1028-B1",
+          "clip_url": "https://youtu.be/YzF9Fw_DRlY",
+          "clip_label": "Ruff Goal-Line INT"
+        },
+	{
+          "key": "1987-G07-LP1ab",
+          "q": "All 22",
+          "label": "Ruff Goal-Line Interception",
+          "text": "J. Ruff INT - Coaches Film View",
+          "source_id": "NP-1987-1028-B1",
+          "clip_url": "https://youtu.be/Ag-BJSGLU8w",
+          "clip_label": "Ruff Goal-Line INT - Coaches Film"
+        },
+        {
+          "key": "1987-G07-LP1b",
+          "q": "1H Def",
+          "label": "End-Zone Defensive Stand",
+          "text": "The SLHS defense held on an end-zone stand to preserve a 0-0 halftime deadlock.",
           "source_id": "NP-1987-1028-B1"
         },
         {
-          "key": "1987-G07-LP2",
-          "q": "Q3\u2013Q4",
-          "label": "Tuller FGs & Defense Holds Firm",
-          "text": "Steve Tuller booted two FGs (answers Protiva's 26-yd FG for Madison) as the defense held firm for a 6-3 district win.",
-          "source_id": "NP-1987-1028-B1"
+          "key": "1987-G07-LP1c",
+          "q": "Q4",
+          "label": "Lou Galway Game-Sealing INT",
+          "text": "Lou Galway intercepted Jody Donaldson with 19 seconds remaining to preserve the 6-3 upset.",
+          "source_id": "NP-1987-1028-P42"
         }
       ]
     },
@@ -774,11 +893,18 @@ window.registerSeasonArchive && window.registerSeasonArchive("1987", {
           "source_id": "NP-1987-1104-A1"
         },
         {
-          "key": "1987-G08-LP2",
+          "key": "1987-G08-LP2a",
           "q": "Q2",
-          "label": "Injured Anderson & Terhaar 147 Yds",
-          "text": "Anderson (playing with an injured hand) threw a 22-yd TD pass to Lou Galway and Erik Terhaar broke a 64-yd straight-ahead TD run late in the 1H (147 rush yds) for a 21-0 lead.",
+          "label": "Terhaar 64-Yd Burst (147 Rush Yds)",
+          "text": "Erik Terhaar broke a 64-yd straight-ahead run late in the 1H as part of a 147-yd rushing day.",
           "source_id": "NP-1987-1104-A1"
+	},	
+	{
+          "key": "1987-G08-LP1b",
+          "q": "Q3",
+          "label": "Ed Muniak 2nd Interception",
+          "text": "Ed Muniak grabbed his second interception at the McLean 26-yard line after a Kemp Tinker pass bounced off Simon Heath.",
+          "source_id": "RESTIM 1987_33.PDF"
         }
       ]
     },
@@ -872,8 +998,22 @@ window.registerSeasonArchive && window.registerSeasonArchive("1987", {
           "key": "1987-G09-LP2",
           "q": "Q4",
           "label": "Allen Clinching INT at 0:20",
-          "text": "Brent Torgeson (7-14, 84 yds) hit TE Dennis Fisher on an 11-yd slant for the go-ahead TD (14-7); Jeff Allen picked off Anderson with 0:20 left to seal it for Robinson.",
+          "text": "Jeff Allen intercepted Anderson with 0:20 left to seal the game for Robinson.",
           "source_id": "NP-1987-1111-B1"
+	},	
+	{
+          "key": "1987-G09-LP1b",
+          "q": "NR",
+          "label": "Ed Muniak Blocked FG",
+          "text": "Ed Muniak blocked a second Robinson field goal attempt (separate from Hicklin's Q2 TD return).",
+          "source_id": "CON19871111.1.36.pdf"
+        },
+        {
+          "key": "1987-G09-LP1c",
+          "q": "NR",
+          "label": "Lou Galway Interception",
+          "text": "Lou Galway recorded an interception against Robinson.",
+          "source_id": "CON19871111.1.36.pdf; RESTIM 1987_36.PDF"
         }
       ]
     },
@@ -957,17 +1097,38 @@ window.registerSeasonArchive && window.registerSeasonArchive("1987", {
       },
       "leverage_plays": [
         {
-          "key": "1987-G10-LP1",
+          "key": "1987-G10-LP1a",
           "q": "Q1",
-          "label": "Prisby 27-Yd INT Return TD",
-          "text": "Prisby's 27-yd INT return TD was answered by Justin Anderson's 5-yd TD run (7-7).",
+          "label": "Prisby 27-Yd INT Return",
+          "text": "Warren Prisby intercepted Anderson at the SL 16 and returned it 27 yards.",
           "source_id": "NP-1987-1118-B1"
         },
         {
-          "key": "1987-G10-LP2",
+          "key": "1987-G10-LP1b",
+          "q": "Q1",
+          "label": "Costner 58-Yd Kickoff Return",
+          "text": "Returned kickoff 58 yards to set up Justin Anderson's 5-yd TD run.",
+          "source_id": "NP-1987-1118-B1"
+        },
+	{
+          "key": "1987-G10-LP1c",
+          "q": "Q2",
+          "label": "Ed Muniak Interception",
+          "text": "Ed Muniak Picked off Warren Prisby at the South Lakes 49-yard line.",
+          "source_id": "CON19871118.1.38.pdf; RESTIM 1987_38.PDF"
+        },
+        {
+          "key": "1987-G10-LP2a",
           "q": "Q4",
-          "label": "Mungro Goal-Line INT & Terhaar Fumble",
-          "text": "Tied 13-13 after Ray Mungro's goal-line INT (tipped by Chad Beagle, ret to 18) and a 45-yd Jimmy Dean punt pinned SLHS at own 21, Erik Terhaar fumbled on 2nd-and-4 at the 27 (forced by Dwight Walker, recovered by Chris Haas at the 26). One play after reaching the 15, Prisby scored untouched on an option right for the 20-13 win\u2014knocking SLHS (7-3, 5-2) out of the playoffs.",
+          "label": "Mungro Goal-Line INT",
+          "text": "Ray Mungro made a goal-line INT (tipped by Chad Beagle, returned to 18) with the game tied 13-13.",
+          "source_id": "NP-1987-1118-B1"
+        },
+        {
+          "key": "1987-G10-LP2b",
+          "q": "Q4",
+          "label": "Terhaar Fumble at 27",
+          "text": "Erik Terhaar fumbled on 2nd-and-4 at the 27 (forced by Dwight Walker, recovered by Chris Haas at the 26).",
           "source_id": "NP-1987-1118-B1"
         }
       ],
@@ -1231,7 +1392,7 @@ window.registerSeasonArchive && window.registerSeasonArchive("1987", {
       "q": "Q3",
       "team": "South Lakes",
       "pts": 7,
-      "text": "Holmes 13 fumble recovery (Tuller kick)",
+      "text": "Brad Holden stripped QB Matos; Holmes 13 fumble recovery (Tuller kick)",
       "clip_url": "https://youtu.be/oNb4AkCkokc"
     },
     {

@@ -816,6 +816,7 @@
     window.ARCHIVE.richSeasons[String(year)] = payload;
   };
 </script>
+<script src="data/1982.js"></script>
 <script src="data/1983.js"></script>
 <script src="data/1984.js"></script>
 <script src="data/1985.js"></script>
@@ -1292,7 +1293,7 @@ function renderRichBody(y, targetGameNum) {
  const hasVideo = g.videos && g.videos.length > 0;
  const isTarget = targetGameNum && g.game_num === targetGameNum;
  const shouldOpen = hasVideo || isTarget || richAllOpen || (idx === 0 && liveCount === 0);
- const recaps = data.narratives.filter(n => n.game_id === g.game_id && n.type === "Game Recap");
+ const recaps = data.narratives.filter(n => n.game_id === g.game_id && (n.type === "Game Recap" || /^Game Recap\s*\(/i.test(String(n.type || "").trim())));
  const srcOf = n => `${n.source_date || ""} ${n.citation || ""} ${n.subject || ""}`;
  const isPureExtra = n => /springfield\s+independent/i.test(srcOf(n)) && !/reston\s+times|\bthe\s+times\b|connection/i.test(srcOf(n));
  const isTimes = n => !isPureExtra(n) && /reston\s+times|\bthe\s+times\b/i.test(srcOf(n));
