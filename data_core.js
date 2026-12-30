@@ -3,6 +3,9 @@ window.ARCHIVE.meta = {
   "version": "v1.7.37-split",
   "updated": "2026-12-27",
   "richSeasons": [
+    "1979",    
+    "1980",
+    "1981",
     "1982",
     "1983",
     "1984",

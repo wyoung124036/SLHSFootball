@@ -216,7 +216,7 @@ window.registerSeasonArchive && window.registerSeasonArchive("1987", {
           "key": "1987-G02-LP1b",
           "q": "Q4",
           "label": "J.P. Lurkin 14-Yd Sack",
-          "text": "Recorded a 14-yard sack on Chantilly's final drive.",
+          "text": "J.P. Lurkin recorded a 14-yard sack on Chantilly's final drive.",
           "source_id": "NP-1987-0923-B1"
         }
       ]

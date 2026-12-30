@@ -816,6 +816,9 @@
     window.ARCHIVE.richSeasons[String(year)] = payload;
   };
 </script>
+<script src="data/1979.js"></script>
+<script src="data/1980.js"></script>
+<script src="data/1981.js"></script>
 <script src="data/1982.js"></script>
 <script src="data/1983.js"></script>
 <script src="data/1984.js"></script>
@@ -1212,12 +1215,25 @@ function renderRichSeason(y, targetGameNum) {
 
  const hasHighlights = data.video_highlights && data.video_highlights.length > 0;
  const hasRoster = data.roster && data.roster.length > 0;
- const pressLabel = y === "1979" ? "<em>The Reston Times</em>" : (y === "1980" ? "<em>The Reston Times</em> &amp; <em>The Springfield Independent</em>" : (y === "1983" ? "<em>The Reston Times</em>, <em>The Connection</em> &amp; <em>The Springfield Independent</em>" : (y === "1985" ? "<em>The Reston Times</em> &amp; <em>The Connection</em>" : "<em>The Connection</em> &amp; <em>The Washington Post</em>")));
+ const PRESS_LABELS = {
+  "1979": "<em>The Reston Times</em>",
+  "1980": "<em>The Reston Times</em> &amp; <em>The Springfield Independent</em>",
+  "1981": "<em>The Reston Times</em> &amp; <em>The Connection</em> (partial, late-season)",
+  "1982": "<em>The Reston Times</em> &amp; <em>The Connection</em>",
+  "1983": "<em>The Reston Times</em>, <em>The Connection</em> &amp; <em>The Springfield Independent</em>",
+  "1984": "<em>The Reston Times</em>",
+  "1985": "<em>The Reston Times</em> &amp; <em>The Connection</em>",
+  "1986": "<em>The Reston Times</em> &amp; <em>The Connection</em>",
+  "1987": "<em>The Reston Times</em> &amp; <em>The Connection</em>"
+};
+const pressLabel = data.press_label || PRESS_LABELS[y] || "<em>The Reston Times</em> &amp; <em>The Connection</em>";
+const introExtra = data.season_intro ? `<p class="mute">${data.season_intro}</p>` : "";
 
  $("v-rich").innerHTML = `
  <h1>${y} South Lakes Football</h1>
  <p class="lede">Reston, Virginia. Head coach <strong>${coach}</strong>. The Seahawks finished <strong>${rec(s)}</strong>, scoring ${pf} points and allowing ${pa} with ${s.sh} shutout${s.sh === 1 ? "" : "s"}.</p>
  <p class="mute">Integrated archive combining reconciled newspaper box scores (${pressLabel}), indexed press clippings, and game film logs.</p>
+ ${introExtra}
 
  <div class="strip" aria-label="${y} season results">${stripHtml}</div>
 
