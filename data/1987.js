@@ -417,33 +417,30 @@ window.registerSeasonArchive && window.registerSeasonArchive("1987", {
           "source_id": "NP-1987-1007-P27",
           "clip_url": "https://youtu.be/fOIAYSviHxg",
           "clip_label": "Ruff Interception Setup"
-        },
- 	{
-          "key": "1987-G04-LP3c",
-          "q": "Q2",
-          "label": "Lou Galway TD-Saving Tackle",
-          "text": "Stopped Yorktown at the goal line after 1st-and-goal at the 6.",
-          "source_id": "NP-1987-1007-P27"
-        },        
+        }, 	     
 	 {
           "key": "1987-G04-LP3d",
           "q": "Q4",
           "label": "J.P. Lurkin Red-Zone Sack",
-          "text": "Recorded a sack during Yorktown's 1st-and-goal threat at the 6 prior to Hicklin's blocked FG.",
-          "source_id": "NP-1987-1007-P27"
+          "text": "J.P. Lurkin recorded a sack during Yorktown's 1st-and-goal threat at the 6 prior to Hicklin's blocked FG.",
+          "source_id": "NP-1987-1007-P27",
+	  "clip_url": "https://youtu.be/Fe-TiP9y_Q8",
+          "clip_label": "J.P. Lurkin Red-Zone Sack"
         },	
 	{
           "key": "1987-G04-LP3a",
           "q": "Q4",
           "label": "Jon Ruff Q4 Sack",
-          "text": "Jon Ruff recorded a sack during Yorktown's late Q4 drive.",
-          "source_id": "NP-1987-1007-P29"
+          "text": "Jon Ruff dropped Moe Wright for a sack on second down during Yorktown's final drive, stalling the Patriots' momentum.",
+          "source_id": "NP-1987-1007-P29",
+          "clip_url": "https://youtu.be/cb64zVOl2e0",
+          "clip_label": "Jon Ruff Q4 Sack"
         },
         {
           "key": "1987-G04-LP3b",
           "q": "Q4",
           "label": "Shawn Holmes 4th-Down Sack",
-          "text": "Shawn Holmes sacked Moe Wright for a 2-yard loss on 4th-and-8 to seal the 14-7 win (video/firsthand verified).",
+          "text": "With 33 seconds left in the game, Shawn Holmes sacked Moe Wright for a 2-yard loss on 4th-and-8 on the same final drive to seal the 14–7 win (video/firsthand verified).",
           "source_id": "NP-1987-1007-P29",
           "clip_url": "https://youtu.be/7fIWa_nyzEQ",
           "clip_label": "South Lakes Defense & Shawn Holmes"
@@ -550,7 +547,9 @@ window.registerSeasonArchive && window.registerSeasonArchive("1987", {
           "q": "Q3",
           "label": "Brad Holden 24-Yd INT Return",
           "text": "Brad Holden intercepted a hurried Blake Jones pass (pressure by Jon Ruff / Galvin Morris) and returned it 24 yards to the Langley 46-yard line (Times: 45-yard line).",
-          "source_id": "CON19871014.1.35.pdf; RESTIM 1987_25.PDF"
+          "source_id": "CON19871014.1.35.pdf; RESTIM 1987_25.PDF",
+	  "clip_url": "https://youtu.be/0M1bCsap4PE",
+          "clip_label": "Brad Holden 24-Yd INT Return"
         },
         {
           "key": "1987-G05-LP1c",
@@ -659,14 +658,18 @@ window.registerSeasonArchive && window.registerSeasonArchive("1987", {
           "q": "Q2",
           "label": "Anderson 34-Yd Pass to Costner",
           "text": "Justin Anderson hit Jason Costner for 34 yds to the W-L 20 to spark the Q2 blitz.",
-          "source_id": "NP-1987-1021-B1"
+          "source_id": "NP-1987-1021-B1",
+	  "clip_url": "https://youtu.be/3ubnu1ff0j8",
+          "clip_label": "Anderson 34-Yd Pass to Costner"
         },
         {
           "key": "1987-G06-LP2b",
           "q": "Q2",
-          "label": "Galway Interception to SL 46",
-          "text": "Lou Galway intercepted a Washington-Lee pass and returned it to the SL 46.",
-          "source_id": "NP-1987-1021-B1"
+          "label": "Galway Interception to SL 26",
+          "text": "Lou Galway intercepted a Washington-Lee pass and returned it to the WL 26.",
+          "source_id": "NP-1987-1021-B1", 
+	  "clip_url": "https://youtu.be/SZO57DXXEOI",
+          "clip_label": "Galway Interception to SL 26"
         },
 	{
           "key": "1987-G06-LP1b",
@@ -802,7 +805,9 @@ window.registerSeasonArchive && window.registerSeasonArchive("1987", {
           "q": "Q4",
           "label": "Lou Galway Game-Sealing INT",
           "text": "Lou Galway intercepted Jody Donaldson with 19 seconds remaining to preserve the 6-3 upset.",
-          "source_id": "NP-1987-1028-P42"
+          "source_id": "NP-1987-1028-P42", 
+	  "clip_url": "https://youtu.be/-x1esdrarqc",
+          "clip_label": "Lou Galway Game-Sealing INT"
         }
       ]
     },
