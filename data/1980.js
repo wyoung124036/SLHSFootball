@@ -985,312 +985,40 @@ window.registerSeasonArchive && window.registerSeasonArchive("1980", {
     }
   ],
   "scoring_log": [
-    {
-      "play": 1,
-      "game_id": "1980-G01",
-      "q": "Q3",
-      "team": "South Lakes",
-      "pts": 3,
-      "text": "SL\u2014Jamie Grow 33 FG (drive: 15-yd Griffin-to-Grow pass, 10-yd Carpenter run, 17-yd Hill run)",
-      "clip_url": ""
-    },
-    {
-      "play": 2,
-      "game_id": "1980-G01",
-      "q": "Q4",
-      "team": "Chantilly",
-      "pts": 7,
-      "text": "CHA\u2014Ken Coates rushing TD (XP/FG not detailed in recap)",
-      "clip_url": ""
-    },
-    {
-      "play": 3,
-      "game_id": "1980-G02",
-      "q": "1H",
-      "team": "Robert E. Lee Springfield",
-      "pts": 7,
-      "text": "LEE\u2014Tom Estepp 66 pass from Fred Amicco",
-      "clip_url": ""
-    },
-    {
-      "play": 4,
-      "game_id": "1980-G02",
-      "q": "1H",
-      "team": "Robert E. Lee Springfield",
-      "pts": 3,
-      "text": "LEE\u2014FG (set up by Doug Dixon 70 run)",
-      "clip_url": ""
-    },
-    {
-      "play": 5,
-      "game_id": "1980-G02",
-      "q": "1H",
-      "team": "Robert E. Lee Springfield",
-      "pts": 7,
-      "text": "LEE\u2014Tom Estepp 15 pass from Fred Amicco",
-      "clip_url": ""
-    },
-    {
-      "play": 6,
-      "game_id": "1980-G02",
-      "q": "1H",
-      "team": "South Lakes",
-      "pts": 9,
-      "text": "SL\u20149 points before halftime (individual scorers NR)",
-      "clip_url": ""
-    },
-    {
-      "play": 7,
-      "game_id": "1980-G02",
-      "q": "2H",
-      "team": "Robert E. Lee Springfield",
-      "pts": 6,
-      "text": "LEE\u2014David Lesser TD run (after Doug Dixon 70 KR)",
-      "clip_url": ""
-    },
-    {
-      "play": 8,
-      "game_id": "1980-G02",
-      "q": "2H",
-      "team": "South Lakes",
-      "pts": 8,
-      "text": "SL\u20148 points late against Lee reserves",
-      "clip_url": ""
-    },
-    {
-      "play": 9,
-      "game_id": "1980-G03",
-      "q": "Q4",
-      "team": "South Lakes",
-      "pts": 3,
-      "text": "SL\u2014Mark Mullins 30 FG (0:12 left; Seabron Griffin holding)",
-      "clip_url": ""
-    },
-    {
-      "play": 10,
-      "game_id": "1980-G04",
-      "q": "Q1",
-      "team": "South Lakes",
-      "pts": 7,
-      "text": "SL\u2014Ted Carpenter 85 kickoff return (Jamie Grow kick)",
-      "clip_url": ""
-    },
-    {
-      "play": 11,
-      "game_id": "1980-G04",
-      "q": "Q1",
-      "team": "South Lakes",
-      "pts": 6,
-      "text": "SL\u2014Ted Carpenter 73 pitch from Seabron Griffin (Grow kick failed)",
-      "clip_url": ""
-    },
-    {
-      "play": 12,
-      "game_id": "1980-G04",
-      "q": "Q2",
-      "team": "Washington - Lee",
-      "pts": 7,
-      "text": "W-L\u2014Jamie Carrington pass from Jim Daly (Ramon Paredes kick; 10:42)",
-      "clip_url": ""
-    },
-    {
-      "play": 13,
-      "game_id": "1980-G04",
-      "q": "Q2",
-      "team": "Washington - Lee",
-      "pts": 7,
-      "text": "W-L\u2014Wayne Etheridge pass from Jim Daly (Ramon Paredes kick)",
-      "clip_url": ""
-    },
-    {
-      "play": 14,
-      "game_id": "1980-G04",
-      "q": "Q3",
-      "team": "South Lakes",
-      "pts": 6,
-      "text": "SL\u2014Ted Carpenter 38 pass from Seabron Griffin (conv. failed; 6:33)",
-      "clip_url": ""
-    },
-    {
-      "play": 15,
-      "game_id": "1980-G04",
-      "q": "Q3",
-      "team": "South Lakes",
-      "pts": 7,
-      "text": "SL\u2014Ed Hill 20 run (Jamie Grow kick)",
-      "clip_url": ""
-    },
-    {
-      "play": 16,
-      "game_id": "1980-G06",
-      "q": "Q2",
-      "team": "South Lakes",
-      "pts": 3,
-      "text": "SL\u2014Jamie Grow FG from Madison 25 (4:45 left)",
-      "clip_url": ""
-    },
-    {
-      "play": 17,
-      "game_id": "1980-G06",
-      "q": "Q2",
-      "team": "James Madison",
-      "pts": 6,
-      "text": "MAD\u2014Mike Bogdon pass from Mark Miller (kick failed; ~3:00 left)",
-      "clip_url": ""
-    },
-    {
-      "play": 18,
-      "game_id": "1980-G06",
-      "q": "Q2",
-      "team": "South Lakes",
-      "pts": 7,
-      "text": "SL\u2014Pat Brown 90 kickoff return (Jamie Grow kick)",
-      "clip_url": ""
-    },
-    {
-      "play": 19,
-      "game_id": "1980-G06",
-      "q": "Q2",
-      "team": "James Madison",
-      "pts": 8,
-      "text": "MAD\u2014Calvin Parker pitch TD (2PT good)",
-      "clip_url": ""
-    },
-    {
-      "play": 20,
-      "game_id": "1980-G07",
-      "q": "Q2",
-      "team": "South Lakes",
-      "pts": 6,
-      "text": "SL\u2014TD (5:56 left; XP unreported)",
-      "clip_url": ""
-    },
-    {
-      "play": 21,
-      "game_id": "1980-G07",
-      "q": "Q2",
-      "team": "George Marshall",
-      "pts": 6,
-      "text": "MAR\u2014Tom McGowan 10 pass from David Mills (4:30 left)",
-      "clip_url": ""
-    },
-    {
-      "play": 22,
-      "game_id": "1980-G07",
-      "q": "Q4",
-      "team": "George Marshall",
-      "pts": 6,
-      "text": "MAR\u201460 fumble return TD (2PT stopped; ~4:00 left)",
-      "clip_url": ""
-    },
-    {
-      "play": 23,
-      "game_id": "1980-G08",
-      "q": "Q2",
-      "team": "South Lakes",
-      "pts": 7,
-      "text": "SL\u2014Seabron Griffin TD pass (receiver NR; PAT good)",
-      "clip_url": ""
-    },
-    {
-      "play": 24,
-      "game_id": "1980-G08",
-      "q": "Q2",
-      "team": "McLean",
-      "pts": 8,
-      "text": "MCL\u20148 pts (scorer NR)",
-      "clip_url": ""
-    },
-    {
-      "play": 25,
-      "game_id": "1980-G08",
-      "q": "Q4",
-      "team": "McLean",
-      "pts": 8,
-      "text": "MCL\u20148 pts (scorer NR)",
-      "clip_url": ""
-    },
-    {
-      "play": 26,
-      "game_id": "1980-G09",
-      "q": "Q1",
-      "team": "Yorktown",
-      "pts": 7,
-      "text": "YKT\u2014Billy Reed pass from Kevin Brown (Joe Nolan kick)",
-      "clip_url": ""
-    },
-    {
-      "play": 27,
-      "game_id": "1980-G09",
-      "q": "Q1",
-      "team": "Yorktown",
-      "pts": 7,
-      "text": "YKT\u2014Glenn Larsen run (Joe Nolan kick)",
-      "clip_url": ""
-    },
-    {
-      "play": 28,
-      "game_id": "1980-G09",
-      "q": "Q2",
-      "team": "Yorktown",
-      "pts": 7,
-      "text": "YKT\u2014Glenn Larsen 8 run (Joe Nolan kick)",
-      "clip_url": ""
-    },
-    {
-      "play": 29,
-      "game_id": "1980-G09",
-      "q": "Q3",
-      "team": "Yorktown",
-      "pts": 6,
-      "text": "YKT\u2014Chris Stenholm pass from Herbie Mansinne (kick failed)",
-      "clip_url": ""
-    },
-    {
-      "play": 30,
-      "game_id": "1980-G09",
-      "q": "Q3",
-      "team": "South Lakes",
-      "pts": 7,
-      "text": "SL\u2014Danny Corum ~90 fumble return (Mark Mullins kick; ~2:00 left)",
-      "clip_url": ""
-    },
-    {
-      "play": 31,
-      "game_id": "1980-G10",
-      "q": "Q2",
-      "team": "Herndon",
-      "pts": 6,
-      "text": "HER\u2014Mark Brown 3 run (2PT run failed)",
-      "clip_url": ""
-    },
-    {
-      "play": 32,
-      "game_id": "1980-G10",
-      "q": "Q3",
-      "team": "Herndon",
-      "pts": 8,
-      "text": "HER\u2014Mark Brown 1-ft run (conv. good; 1:40)",
-      "clip_url": ""
-    },
-    {
-      "play": 33,
-      "game_id": "1980-G10",
-      "q": "Q3",
-      "team": "Herndon",
-      "pts": 7,
-      "text": "HER\u2014Mark Brown 8 run (Todd Whittaker kick; 6:37)",
-      "clip_url": ""
-    },
-    {
-      "play": 34,
-      "game_id": "1980-G10",
-      "q": "Q4",
-      "team": "Herndon",
-      "pts": 7,
-      "text": "HER\u2014Mark Brown 20 run (Todd Whittaker kick; 3:45)",
-      "clip_url": ""
-    }
+    { "play": 1, "game_id": "1980-G01", "q": "Q3", "team": "South Lakes", "type": "Field Goal", "scorer": "Jamie Grow", "passer": "", "yds": 33, "pts": 3, "text": "SL—Jamie Grow 33 FG (drive: 15-yd Griffin-to-Grow pass, 10-yd Carpenter run, 17-yd Hill run)", "clip_url": "" },
+    { "play": 2, "game_id": "1980-G01", "q": "Q4", "team": "Chantilly", "type": "Rushing TD", "scorer": "Ken Coates", "passer": "", "yds": "", "pts": 7, "text": "CHA—Ken Coates rushing TD (XP/FG not detailed in recap)", "clip_url": "" },
+    { "play": 3, "game_id": "1980-G02", "q": "1H", "team": "Robert E. Lee Springfield", "type": "Passing TD", "scorer": "Tom Estepp", "passer": "Fred Amicco", "yds": 66, "pts": 7, "text": "LEE—Tom Estepp 66 pass from Fred Amicco", "clip_url": "" },
+    { "play": 4, "game_id": "1980-G02", "q": "1H", "team": "Robert E. Lee Springfield", "type": "Field Goal", "scorer": "Unlisted", "passer": "", "yds": "", "pts": 3, "text": "LEE—FG (set up by Doug Dixon 70 run)", "clip_url": "" },
+    { "play": 5, "game_id": "1980-G02", "q": "1H", "team": "Robert E. Lee Springfield", "type": "Passing TD", "scorer": "Tom Estepp", "passer": "Fred Amicco", "yds": 15, "pts": 7, "text": "LEE—Tom Estepp 15 pass from Fred Amicco", "clip_url": "" },
+    { "play": 6, "game_id": "1980-G02", "q": "1H", "team": "South Lakes", "type": "Unlisted TD", "scorer": "Unlisted", "passer": "", "yds": "", "pts": 9, "text": "SL—9 points before halftime (individual scorers NR)", "clip_url": "" },
+    { "play": 7, "game_id": "1980-G02", "q": "2H", "team": "Robert E. Lee Springfield", "type": "Rushing TD", "scorer": "David Lesser", "passer": "", "yds": "", "pts": 6, "text": "LEE—David Lesser TD run (after Doug Dixon 70 KR)", "clip_url": "" },
+    { "play": 8, "game_id": "1980-G02", "q": "2H", "team": "South Lakes", "type": "Unlisted TD", "scorer": "Unlisted", "passer": "", "yds": "", "pts": 8, "text": "SL—8 points late against Lee reserves", "clip_url": "" },
+    { "play": 9, "game_id": "1980-G03", "q": "Q4", "team": "South Lakes", "type": "Field Goal", "scorer": "Mark Mullins", "passer": "", "yds": 30, "pts": 3, "text": "SL—Mark Mullins 30 FG (0:12 left; Seabron Griffin holding)", "clip_url": "" },
+    { "play": 10, "game_id": "1980-G04", "q": "Q1", "team": "South Lakes", "type": "Defensive/ST TD", "scorer": "Ted Carpenter", "passer": "", "yds": 85, "pts": 7, "text": "SL—Ted Carpenter 85 kickoff return (Jamie Grow kick)", "clip_url": "" },
+    { "play": 11, "game_id": "1980-G04", "q": "Q1", "team": "South Lakes", "type": "Passing TD", "scorer": "Ted Carpenter", "passer": "Seabron Griffin", "yds": 73, "pts": 6, "text": "SL—Ted Carpenter 73 pitch from Seabron Griffin (Grow kick failed)", "clip_url": "" },
+    { "play": 12, "game_id": "1980-G04", "q": "Q2", "team": "Washington - Lee", "type": "Passing TD", "scorer": "Jamie Carrington", "passer": "Jim Daly", "yds": "", "pts": 7, "text": "W-L—Jamie Carrington pass from Jim Daly (Ramon Paredes kick; 10:42)", "clip_url": "" },
+    { "play": 13, "game_id": "1980-G04", "q": "Q2", "team": "Washington - Lee", "type": "Passing TD", "scorer": "Wayne Etheridge", "passer": "Jim Daly", "yds": "", "pts": 7, "text": "W-L—Wayne Etheridge pass from Jim Daly (Ramon Paredes kick)", "clip_url": "" },
+    { "play": 14, "game_id": "1980-G04", "q": "Q3", "team": "South Lakes", "type": "Passing TD", "scorer": "Ted Carpenter", "passer": "Seabron Griffin", "yds": 38, "pts": 6, "text": "SL—Ted Carpenter 38 pass from Seabron Griffin (conv. failed; 6:33)", "clip_url": "" },
+    { "play": 15, "game_id": "1980-G04", "q": "Q3", "team": "South Lakes", "type": "Rushing TD", "scorer": "Ed Hill", "passer": "", "yds": 20, "pts": 7, "text": "SL—Ed Hill 20 run (Jamie Grow kick)", "clip_url": "" },
+    { "play": 16, "game_id": "1980-G06", "q": "Q2", "team": "South Lakes", "type": "Field Goal", "scorer": "Jamie Grow", "passer": "", "yds": "", "pts": 3, "text": "SL—Jamie Grow FG from Madison 25 (4:45 left)", "clip_url": "" },
+    { "play": 17, "game_id": "1980-G06", "q": "Q2", "team": "James Madison", "type": "Passing TD", "scorer": "Mike Bogdon", "passer": "Mark Miller", "yds": "", "pts": 6, "text": "MAD—Mike Bogdon pass from Mark Miller (kick failed; ~3:00 left)", "clip_url": "" },
+    { "play": 18, "game_id": "1980-G06", "q": "Q2", "team": "South Lakes", "type": "Defensive/ST TD", "scorer": "Pat Brown", "passer": "", "yds": 90, "pts": 7, "text": "SL—Pat Brown 90 kickoff return (Jamie Grow kick)", "clip_url": "" },
+    { "play": 19, "game_id": "1980-G06", "q": "Q2", "team": "James Madison", "type": "Rushing TD", "scorer": "Calvin Parker", "passer": "", "yds": "", "pts": 8, "text": "MAD—Calvin Parker pitch TD (2PT good)", "clip_url": "" },
+    { "play": 20, "game_id": "1980-G07", "q": "Q2", "team": "South Lakes", "type": "Unlisted TD", "scorer": "Unlisted", "passer": "", "yds": "", "pts": 6, "text": "SL—TD (5:56 left; XP unreported)", "clip_url": "" },
+    { "play": 21, "game_id": "1980-G07", "q": "Q2", "team": "George Marshall", "type": "Passing TD", "scorer": "Tom McGowan", "passer": "David Mills", "yds": 10, "pts": 6, "text": "MAR—Tom McGowan 10 pass from David Mills (4:30 left)", "clip_url": "" },
+    { "play": 22, "game_id": "1980-G07", "q": "Q4", "team": "George Marshall", "type": "Defensive/ST TD", "scorer": "Unlisted", "passer": "", "yds": 60, "pts": 6, "text": "MAR—60 fumble return TD (2PT stopped; ~4:00 left)", "clip_url": "" },
+    { "play": 23, "game_id": "1980-G08", "q": "Q2", "team": "South Lakes", "type": "Passing TD", "scorer": "Unlisted", "passer": "Seabron Griffin", "yds": "", "pts": 7, "text": "SL—Seabron Griffin TD pass (receiver NR; PAT good)", "clip_url": "" },
+    { "play": 24, "game_id": "1980-G08", "q": "Q2", "team": "McLean", "type": "Unlisted TD", "scorer": "Unlisted", "passer": "", "yds": "", "pts": 8, "text": "MCL—8 pts (scorer NR)", "clip_url": "" },
+    { "play": 25, "game_id": "1980-G08", "q": "Q4", "team": "McLean", "type": "Unlisted TD", "scorer": "Unlisted", "passer": "", "yds": "", "pts": 8, "text": "MCL—8 pts (scorer NR)", "clip_url": "" },
+    { "play": 26, "game_id": "1980-G09", "q": "Q1", "team": "Yorktown", "type": "Passing TD", "scorer": "Billy Reed", "passer": "Kevin Brown", "yds": "", "pts": 7, "text": "YKT—Billy Reed pass from Kevin Brown (Joe Nolan kick)", "clip_url": "" },
+    { "play": 27, "game_id": "1980-G09", "q": "Q1", "team": "Yorktown", "type": "Rushing TD", "scorer": "Glenn Larsen", "passer": "", "yds": "", "pts": 7, "text": "YKT—Glenn Larsen run (Joe Nolan kick)", "clip_url": "" },
+    { "play": 28, "game_id": "1980-G09", "q": "Q2", "team": "Yorktown", "type": "Rushing TD", "scorer": "Glenn Larsen", "passer": "", "yds": 8, "pts": 7, "text": "YKT—Glenn Larsen 8 run (Joe Nolan kick)", "clip_url": "" },
+    { "play": 29, "game_id": "1980-G09", "q": "Q3", "team": "Yorktown", "type": "Passing TD", "scorer": "Chris Stenholm", "passer": "Herbie Mansinne", "yds": "", "pts": 6, "text": "YKT—Chris Stenholm pass from Herbie Mansinne (kick failed)", "clip_url": "" },
+    { "play": 30, "game_id": "1980-G09", "q": "Q3", "team": "South Lakes", "type": "Defensive/ST TD", "scorer": "Danny Corum", "passer": "", "yds": 90, "pts": 7, "text": "SL—Danny Corum ~90 fumble return (Mark Mullins kick; ~2:00 left)", "clip_url": "" },
+    { "play": 31, "game_id": "1980-G10", "q": "Q2", "team": "Herndon", "type": "Rushing TD", "scorer": "Mark Brown", "passer": "", "yds": 3, "pts": 6, "text": "HER—Mark Brown 3 run (2PT run failed)", "clip_url": "" },
+    { "play": 32, "game_id": "1980-G10", "q": "Q3", "team": "Herndon", "type": "Rushing TD", "scorer": "Mark Brown", "passer": "", "yds": "1-ft", "pts": 8, "text": "HER—Mark Brown 1-ft run (conv. good; 1:40)", "clip_url": "" },
+    { "play": 33, "game_id": "1980-G10", "q": "Q3", "team": "Herndon", "type": "Rushing TD", "scorer": "Mark Brown", "passer": "", "yds": 8, "pts": 7, "text": "HER—Mark Brown 8 run (Todd Whittaker kick; 6:37)", "clip_url": "" },
+    { "play": 34, "game_id": "1980-G10", "q": "Q4", "team": "Herndon", "type": "Rushing TD", "scorer": "Mark Brown", "passer": "", "yds": 20, "pts": 7, "text": "HER—Mark Brown 20 run (Todd Whittaker kick; 3:45)", "clip_url": "" }
   ],
   "player_leaders": [
     {

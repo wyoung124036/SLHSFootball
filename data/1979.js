@@ -823,321 +823,41 @@ window.registerSeasonArchive && window.registerSeasonArchive("1979", {
     }
   ],
   "scoring_log": [
-    {
-      "play": 1,
-      "game_id": "1979-G01",
-      "q": "Q1",
-      "team": "Bullis, DC",
-      "pts": 6,
-      "text": "BUL\u2014Steve Mertz 34 run (PAT failed; 5:53 left in Q1)",
-      "clip_url": ""
-    },
-    {
-      "play": 2,
-      "game_id": "1979-G01",
-      "q": "1H",
-      "team": "South Lakes",
-      "pts": 6,
-      "text": "SL\u2014Greg Thomson 11 pass from Seabron Griffin (Elliott Gover kick failed; first varsity TD)",
-      "clip_url": ""
-    },
-    {
-      "play": 3,
-      "game_id": "1979-G01",
-      "q": "Q2",
-      "team": "Bullis, DC",
-      "pts": 6,
-      "text": "BUL\u2014Steve Mertz 25 run (conversion failed; 1:24 left in 1H)",
-      "clip_url": ""
-    },
-    {
-      "play": 4,
-      "game_id": "1979-G01",
-      "q": "Q3",
-      "team": "South Lakes",
-      "pts": 3,
-      "text": "SL\u2014FG Elliott Gover 35 (early Q3 after Hopkins FR & 32-yd Griffin-to-Thomson pass)",
-      "clip_url": ""
-    },
-    {
-      "play": 5,
-      "game_id": "1979-G01",
-      "q": "Q3",
-      "team": "Bullis, DC",
-      "pts": 6,
-      "text": "BUL\u2014Saney Valad 1 run (conversion failed; 2:27 left in Q3)",
-      "clip_url": ""
-    },
-    {
-      "play": 6,
-      "game_id": "1979-G02",
-      "q": "Q1",
-      "team": "St. Stephens",
-      "pts": 7,
-      "text": "STS\u2014David Berg 28 run (Jon Peterson kick; 1 play after Peterson INT)",
-      "clip_url": ""
-    },
-    {
-      "play": 7,
-      "game_id": "1979-G02",
-      "q": "Q1",
-      "team": "St. Stephens",
-      "pts": 7,
-      "text": "STS\u2014David Berg 1 run (Jon Peterson kick; 2:02 left in Q1)",
-      "clip_url": ""
-    },
-    {
-      "play": 8,
-      "game_id": "1979-G02",
-      "q": "Q3",
-      "team": "St. Stephens",
-      "pts": 7,
-      "text": "STS\u2014David Berg 6 run (Jon Peterson kick; 8:50 left in Q3)",
-      "clip_url": ""
-    },
-    {
-      "play": 9,
-      "game_id": "1979-G02",
-      "q": "Q4",
-      "team": "South Lakes",
-      "pts": 7,
-      "text": "SL\u2014Eddie Hill 4 run (Elliott Gover kick; 8:08 left in Q4)",
-      "clip_url": ""
-    },
-    {
-      "play": 10,
-      "game_id": "1979-G02",
-      "q": "Q4",
-      "team": "South Lakes",
-      "pts": 7,
-      "text": "SL\u2014Eddie Hill 2 run (Elliott Gover kick; 3:50 left in Q4)",
-      "clip_url": ""
-    },
-    {
-      "play": 11,
-      "game_id": "1979-G03",
-      "q": "Q2",
-      "team": "Culpeper County",
-      "pts": 6,
-      "text": "CUL\u2014George Robinson 3 run (PAT kick wide; 9:00 before half)",
-      "clip_url": ""
-    },
-    {
-      "play": 12,
-      "game_id": "1979-G04",
-      "q": "Q2",
-      "team": "Our Lady of Good Counsel, MD",
-      "pts": 6,
-      "text": "GC\u2014Deryl Green 10 run (Joe Leither kick wide; 9:41 left in 1H)",
-      "clip_url": ""
-    },
-    {
-      "play": 13,
-      "game_id": "1979-G04",
-      "q": "Q2",
-      "team": "Our Lady of Good Counsel, MD",
-      "pts": 6,
-      "text": "GC\u2014Randy School 14 pass from Bill Nolan (2PT pass broken up by Tom Weldon; 5:43 left)",
-      "clip_url": ""
-    },
-    {
-      "play": 14,
-      "game_id": "1979-G04",
-      "q": "Q3",
-      "team": "South Lakes",
-      "pts": 6,
-      "text": "SL\u2014Seabron Griffin 4 sneak (2PT failed; late Q3)",
-      "clip_url": ""
-    },
-    {
-      "play": 15,
-      "game_id": "1979-G04",
-      "q": "2H",
-      "team": "Our Lady of Good Counsel, MD",
-      "pts": 8,
-      "text": "GC\u2014Jim Cardaci 4 run (Leitner 2PT run; 10:10 left in Q4)",
-      "clip_url": ""
-    },
-    {
-      "play": 16,
-      "game_id": "1979-G05",
-      "q": "Q1",
-      "team": "James Monroe",
-      "pts": 7,
-      "text": "JM\u2014Larry Boxley 59 run (Keith Lee kick)",
-      "clip_url": ""
-    },
-    {
-      "play": 17,
-      "game_id": "1979-G05",
-      "q": "Q1",
-      "team": "James Monroe",
-      "pts": 7,
-      "text": "JM\u2014Larry Boxley 17 pass from Kevin Poole (Keith Lee kick)",
-      "clip_url": ""
-    },
-    {
-      "play": 18,
-      "game_id": "1979-G05",
-      "q": "Q1",
-      "team": "James Monroe",
-      "pts": 8,
-      "text": "JM\u2014Charles McDaniel 21 run (Kevin Poole 2PT run; 9:36 left in Q1)",
-      "clip_url": ""
-    },
-    {
-      "play": 19,
-      "game_id": "1979-G05",
-      "q": "Q2",
-      "team": "South Lakes",
-      "pts": 7,
-      "text": "SL\u2014Tyrone Briscoe 20 pass from Seabron Griffin (Elliott Gover kick; 8:47 left)",
-      "clip_url": ""
-    },
-    {
-      "play": 20,
-      "game_id": "1979-G05",
-      "q": "Q2",
-      "team": "James Monroe",
-      "pts": 6,
-      "text": "JM\u2014Larry Boxley 75 run (Keith Lee kick off; 6:05 left)",
-      "clip_url": ""
-    },
-    {
-      "play": 21,
-      "game_id": "1979-G05",
-      "q": "Q2",
-      "team": "James Monroe",
-      "pts": 3,
-      "text": "JM\u2014FG Keith Lee 35 (0:33 left in 1H)",
-      "clip_url": ""
-    },
-    {
-      "play": 22,
-      "game_id": "1979-G05",
-      "q": "Q4",
-      "team": "South Lakes",
-      "pts": 6,
-      "text": "SL\u2014Eddie Hill 1 leap (Elliott Gover kick missed; 10:33 left)",
-      "clip_url": ""
-    },
-    {
-      "play": 23,
-      "game_id": "1979-G06",
-      "q": "Q3",
-      "team": "South Lakes",
-      "pts": 7,
-      "text": "SL\u2014Darren Hays 8 run (Elliott Gover kick; 1:59 left in Q3)",
-      "clip_url": ""
-    },
-    {
-      "play": 24,
-      "game_id": "1979-G06",
-      "q": "Q4",
-      "team": "Gonzaga, DC",
-      "pts": 6,
-      "text": "GON\u2014Frank Leonard 15 run (2PT pitch stopped; 5:49 left)",
-      "clip_url": ""
-    },
-    {
-      "play": 25,
-      "game_id": "1979-G06",
-      "q": "Q4",
-      "team": "Gonzaga, DC",
-      "pts": 8,
-      "text": "GON\u2014Frank Leonard 8 run (Chris McMahon 2PT run; 3:51 left)",
-      "clip_url": ""
-    },
-    {
-      "play": 26,
-      "game_id": "1979-G07",
-      "q": "Q1",
-      "team": "South Lakes",
-      "pts": 7,
-      "text": "SL\u2014Darren Hays 65 run (Elliott Gover kick; first play from scrimmage)",
-      "clip_url": ""
-    },
-    {
-      "play": 27,
-      "game_id": "1979-G07",
-      "q": "Q2",
-      "team": "South Lakes",
-      "pts": 3,
-      "text": "SL\u2014FG Elliott Gover 25",
-      "clip_url": ""
-    },
-    {
-      "play": 28,
-      "game_id": "1979-G07",
-      "q": "Q3",
-      "team": "Caroline",
-      "pts": 8,
-      "text": "CAR\u201420 pass on 3rd-and-8 (2PT good; scorer/passer unconfirmed)",
-      "clip_url": ""
-    },
-    {
-      "play": 29,
-      "game_id": "1979-G07",
-      "q": "Q4",
-      "team": "Caroline",
-      "pts": 6,
-      "text": "CAR\u20141 run on 4th down (PAT failed; scorer unconfirmed)",
-      "clip_url": ""
-    },
-    {
-      "play": 30,
-      "game_id": "1979-G08",
-      "q": "Q1",
-      "team": "South Lakes",
-      "pts": 7,
-      "text": "SL\u2014Pat Brown 11 run (Jamie Grow kick; 0:04 left in Q1)",
-      "clip_url": ""
-    },
-    {
-      "play": 31,
-      "game_id": "1979-G08",
-      "q": "Q2",
-      "team": "South Lakes",
-      "pts": 6,
-      "text": "SL\u2014Darren Hays 4 run (Jamie Grow kick missed; 3:40 left in Q2)",
-      "clip_url": ""
-    },
-    {
-      "play": 32,
-      "game_id": "1979-G08",
-      "q": "Q3",
-      "team": "South Lakes",
-      "pts": 7,
-      "text": "SL\u2014Darren Hays TD run [Inferred Q3] (Jamie Grow kick)",
-      "clip_url": ""
-    },
-    {
-      "play": 33,
-      "game_id": "1979-G08",
-      "q": "Q3",
-      "team": "South Lakes",
-      "pts": 7,
-      "text": "SL\u2014Pat Brown TD run [Inferred Q3] (Jamie Grow kick)",
-      "clip_url": ""
-    },
-    {
-      "play": 34,
-      "game_id": "1979-G08",
-      "q": "Q3",
-      "team": "South Lakes",
-      "pts": 7,
-      "text": "SL\u2014Eddie Hill 11 run (Jamie Grow kick; 1:45 left in Q3)",
-      "clip_url": ""
-    },
-    {
-      "play": 35,
-      "game_id": "1979-G08",
-      "q": "Q4",
-      "team": "South Lakes",
-      "pts": 7,
-      "text": "SL\u2014John Houston 65 pitchout run (Jamie Grow kick; 0:11 left in Q4)",
-      "clip_url": ""
-    }
+    { "play": 1, "game_id": "1979-G01", "q": "Q1", "team": "Bullis, DC", "type": "Rushing TD", "scorer": "Steve Mertz", "passer": "", "yds": 34, "pts": 6, "text": "BUL—Steve Mertz 34 run (PAT failed; 5:53 left in Q1)", "clip_url": "" },
+    { "play": 2, "game_id": "1979-G01", "q": "1H", "team": "South Lakes", "type": "Passing TD", "scorer": "Greg Thomson", "passer": "Seabron Griffin", "yds": 11, "pts": 6, "text": "SL—Greg Thomson 11 pass from Seabron Griffin (Elliott Gover kick failed; first varsity TD)", "clip_url": "" },
+    { "play": 3, "game_id": "1979-G01", "q": "Q2", "team": "Bullis, DC", "type": "Rushing TD", "scorer": "Steve Mertz", "passer": "", "yds": 25, "pts": 6, "text": "BUL—Steve Mertz 25 run (conversion failed; 1:24 left in 1H)", "clip_url": "" },
+    { "play": 4, "game_id": "1979-G01", "q": "Q3", "team": "South Lakes", "type": "Field Goal", "scorer": "Elliott Gover", "passer": "", "yds": 35, "pts": 3, "text": "SL—FG Elliott Gover 35 (early Q3 after Hopkins FR & 32-yd Griffin-to-Thomson pass)", "clip_url": "" },
+    { "play": 5, "game_id": "1979-G01", "q": "Q3", "team": "Bullis, DC", "type": "Rushing TD", "scorer": "Saney Valad", "passer": "", "yds": 1, "pts": 6, "text": "BUL—Saney Valad 1 run (conversion failed; 2:27 left in Q3)", "clip_url": "" },
+    { "play": 6, "game_id": "1979-G02", "q": "Q1", "team": "St. Stephens", "type": "Rushing TD", "scorer": "David Berg", "passer": "", "yds": 28, "pts": 7, "text": "STS—David Berg 28 run (Jon Peterson kick; 1 play after Peterson INT)", "clip_url": "" },
+    { "play": 7, "game_id": "1979-G02", "q": "Q1", "team": "St. Stephens", "type": "Rushing TD", "scorer": "David Berg", "passer": "", "yds": 1, "pts": 7, "text": "STS—David Berg 1 run (Jon Peterson kick; 2:02 left in Q1)", "clip_url": "" },
+    { "play": 8, "game_id": "1979-G02", "q": "Q3", "team": "St. Stephens", "type": "Rushing TD", "scorer": "David Berg", "passer": "", "yds": 6, "pts": 7, "text": "STS—David Berg 6 run (Jon Peterson kick; 8:50 left in Q3)", "clip_url": "" },
+    { "play": 9, "game_id": "1979-G02", "q": "Q4", "team": "South Lakes", "type": "Rushing TD", "scorer": "Eddie Hill", "passer": "", "yds": 4, "pts": 7, "text": "SL—Eddie Hill 4 run (Elliott Gover kick; 8:08 left in Q4)", "clip_url": "" },
+    { "play": 10, "game_id": "1979-G02", "q": "Q4", "team": "South Lakes", "type": "Rushing TD", "scorer": "Eddie Hill", "passer": "", "yds": 2, "pts": 7, "text": "SL—Eddie Hill 2 run (Elliott Gover kick; 3:50 left in Q4)", "clip_url": "" },
+    { "play": 11, "game_id": "1979-G03", "q": "Q2", "team": "Culpeper County", "type": "Rushing TD", "scorer": "George Robinson", "passer": "", "yds": 3, "pts": 6, "text": "CUL—George Robinson 3 run (PAT kick wide; 9:00 before half)", "clip_url": "" },
+    { "play": 12, "game_id": "1979-G04", "q": "Q2", "team": "Our Lady of Good Counsel, MD", "type": "Rushing TD", "scorer": "Deryl Green", "passer": "", "yds": 10, "pts": 6, "text": "GC—Deryl Green 10 run (Joe Leither kick wide; 9:41 left in 1H)", "clip_url": "" },
+    { "play": 13, "game_id": "1979-G04", "q": "Q2", "team": "Our Lady of Good Counsel, MD", "type": "Passing TD", "scorer": "Randy School", "passer": "Bill Nolan", "yds": 14, "pts": 6, "text": "GC—Randy School 14 pass from Bill Nolan (2PT pass broken up by Tom Weldon; 5:43 left)", "clip_url": "" },
+    { "play": 14, "game_id": "1979-G04", "q": "Q3", "team": "South Lakes", "type": "Rushing TD", "scorer": "Seabron Griffin", "passer": "", "yds": 4, "pts": 6, "text": "SL—Seabron Griffin 4 sneak (2PT failed; late Q3)", "clip_url": "" },
+    { "play": 15, "game_id": "1979-G04", "q": "2H", "team": "Our Lady of Good Counsel, MD", "type": "Rushing TD", "scorer": "Jim Cardaci", "passer": "", "yds": 4, "pts": 8, "text": "GC—Jim Cardaci 4 run (Leitner 2PT run; 10:10 left in Q4)", "clip_url": "" },
+    { "play": 16, "game_id": "1979-G05", "q": "Q1", "team": "James Monroe", "type": "Rushing TD", "scorer": "Larry Boxley", "passer": "", "yds": 59, "pts": 7, "text": "JM—Larry Boxley 59 run (Keith Lee kick)", "clip_url": "" },
+    { "play": 17, "game_id": "1979-G05", "q": "Q1", "team": "James Monroe", "type": "Passing TD", "scorer": "Larry Boxley", "passer": "Kevin Poole", "yds": 17, "pts": 7, "text": "JM—Larry Boxley 17 pass from Kevin Poole (Keith Lee kick)", "clip_url": "" },
+    { "play": 18, "game_id": "1979-G05", "q": "Q1", "team": "James Monroe", "type": "Rushing TD", "scorer": "Charles McDaniel", "passer": "", "yds": 21, "pts": 8, "text": "JM—Charles McDaniel 21 run (Kevin Poole 2PT run; 9:36 left in Q1)", "clip_url": "" },
+    { "play": 19, "game_id": "1979-G05", "q": "Q2", "team": "South Lakes", "type": "Passing TD", "scorer": "Tyrone Briscoe", "passer": "Seabron Griffin", "yds": 20, "pts": 7, "text": "SL—Tyrone Briscoe 20 pass from Seabron Griffin (Elliott Gover kick; 8:47 left)", "clip_url": "" },
+    { "play": 20, "game_id": "1979-G05", "q": "Q2", "team": "James Monroe", "type": "Rushing TD", "scorer": "Larry Boxley", "passer": "", "yds": 75, "pts": 6, "text": "JM—Larry Boxley 75 run (Keith Lee kick off; 6:05 left)", "clip_url": "" },
+    { "play": 21, "game_id": "1979-G05", "q": "Q2", "team": "James Monroe", "type": "Field Goal", "scorer": "Keith Lee", "passer": "", "yds": 35, "pts": 3, "text": "JM—FG Keith Lee 35 (0:33 left in 1H)", "clip_url": "" },
+    { "play": 22, "game_id": "1979-G05", "q": "Q4", "team": "South Lakes", "type": "Rushing TD", "scorer": "Eddie Hill", "passer": "", "yds": 1, "pts": 6, "text": "SL—Eddie Hill 1 leap (Elliott Gover kick missed; 10:33 left)", "clip_url": "" },
+    { "play": 23, "game_id": "1979-G06", "q": "Q3", "team": "South Lakes", "type": "Rushing TD", "scorer": "Darren Hays", "passer": "", "yds": 8, "pts": 7, "text": "SL—Darren Hays 8 run (Elliott Gover kick; 1:59 left in Q3)", "clip_url": "" },
+    { "play": 24, "game_id": "1979-G06", "q": "Q4", "team": "Gonzaga, DC", "type": "Rushing TD", "scorer": "Frank Leonard", "passer": "", "yds": 15, "pts": 6, "text": "GON—Frank Leonard 15 run (2PT pitch stopped; 5:49 left)", "clip_url": "" },
+    { "play": 25, "game_id": "1979-G06", "q": "Q4", "team": "Gonzaga, DC", "type": "Rushing TD", "scorer": "Frank Leonard", "passer": "", "yds": 8, "pts": 8, "text": "GON—Frank Leonard 8 run (Chris McMahon 2PT run; 3:51 left)", "clip_url": "" },
+    { "play": 26, "game_id": "1979-G07", "q": "Q1", "team": "South Lakes", "type": "Rushing TD", "scorer": "Darren Hays", "passer": "", "yds": 65, "pts": 7, "text": "SL—Darren Hays 65 run (Elliott Gover kick; first play from scrimmage)", "clip_url": "" },
+    { "play": 27, "game_id": "1979-G07", "q": "Q2", "team": "South Lakes", "type": "Field Goal", "scorer": "Elliott Gover", "passer": "", "yds": 25, "pts": 3, "text": "SL—FG Elliott Gover 25", "clip_url": "" },
+    { "play": 28, "game_id": "1979-G07", "q": "Q3", "team": "Caroline", "type": "Passing TD", "scorer": "Unconfirmed", "passer": "", "yds": 20, "pts": 8, "text": "CAR—20 pass on 3rd-and-8 (2PT good; scorer/passer unconfirmed)", "clip_url": "" },
+    { "play": 29, "game_id": "1979-G07", "q": "Q4", "team": "Caroline", "type": "Rushing TD", "scorer": "Unconfirmed", "passer": "", "yds": 1, "pts": 6, "text": "CAR—1 run on 4th down (PAT failed; scorer unconfirmed)", "clip_url": "" },
+    { "play": 30, "game_id": "1979-G08", "q": "Q1", "team": "South Lakes", "type": "Rushing TD", "scorer": "Pat Brown", "passer": "", "yds": 11, "pts": 7, "text": "SL—Pat Brown 11 run (Jamie Grow kick; 0:04 left in Q1)", "clip_url": "" },
+    { "play": 31, "game_id": "1979-G08", "q": "Q2", "team": "South Lakes", "type": "Rushing TD", "scorer": "Darren Hays", "passer": "", "yds": 4, "pts": 6, "text": "SL—Darren Hays 4 run (Jamie Grow kick missed; 3:40 left in Q2)", "clip_url": "" },
+    { "play": 32, "game_id": "1979-G08", "q": "Q3", "team": "South Lakes", "type": "Rushing TD", "scorer": "Darren Hays", "passer": "", "yds": "", "pts": 7, "text": "SL—Darren Hays TD run [Inferred Q3] (Jamie Grow kick)", "clip_url": "" },
+    { "play": 33, "game_id": "1979-G08", "q": "Q3", "team": "South Lakes", "type": "Rushing TD", "scorer": "Pat Brown", "passer": "", "yds": "", "pts": 7, "text": "SL—Pat Brown TD run [Inferred Q3] (Jamie Grow kick)", "clip_url": "" },
+    { "play": 34, "game_id": "1979-G08", "q": "Q3", "team": "South Lakes", "type": "Rushing TD", "scorer": "Eddie Hill", "passer": "", "yds": 11, "pts": 7, "text": "SL—Eddie Hill 11 run (Jamie Grow kick; 1:45 left in Q3)", "clip_url": "" },
+    { "play": 35, "game_id": "1979-G08", "q": "Q4", "team": "South Lakes", "type": "Rushing TD", "scorer": "John Houston", "passer": "", "yds": 65, "pts": 7, "text": "SL—John Houston 65 pitchout run (Jamie Grow kick; 0:11 left in Q4)", "clip_url": "" }
   ],
   "player_leaders": [
     {

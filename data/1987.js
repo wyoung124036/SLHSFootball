@@ -895,21 +895,18 @@ window.registerSeasonArchive && window.registerSeasonArchive("1987", {
           "q": "Q1",
           "label": "Muniak 35-Yd INT Return Setup",
           "text": "Ed Muniak's 35-yd INT return sparked Justin Anderson's 25-yd TD pass to Jason Costner (7-0).",
-          "source_id": "NP-1987-1104-A1"
+          "source_id": "NP-1987-1104-A1",
+	  "clip_url": "https://youtu.be/_Re1Z7UNc10",
+          "clip_label": "Muniak 35-Yd INT Return Setup"
         },
         {
-          "key": "1987-G08-LP2a",
-          "q": "Q2",
-          "label": "Terhaar 64-Yd Burst (147 Rush Yds)",
-          "text": "Erik Terhaar broke a 64-yd straight-ahead run late in the 1H as part of a 147-yd rushing day.",
-          "source_id": "NP-1987-1104-A1"
-	},	
-	{
           "key": "1987-G08-LP1b",
           "q": "Q3",
           "label": "Ed Muniak 2nd Interception",
           "text": "Ed Muniak grabbed his second interception at the McLean 26-yard line after a Kemp Tinker pass bounced off Simon Heath.",
-          "source_id": "RESTIM 1987_33.PDF"
+          "source_id": "RESTIM 1987_33.PDF",
+	  "clip_url": "https://youtu.be/XDQ-GfQIb0w",
+          "clip_label": "Ed Muniak 2nd Interception"
         }
       ]
     },
@@ -992,11 +989,21 @@ window.registerSeasonArchive && window.registerSeasonArchive("1987", {
         }
       },
       "leverage_plays": [
-        {
+        
+ 	{
+          "key": "1987-G09-LP1c",
+          "q": "Q2",
+          "label": "Lou Galway Interception",
+          "text": "Lou Galway recorded a second quarter interception against Robinson.",
+          "source_id": "CON19871111.1.36.pdf; RESTIM 1987_36.PDF", 
+	  "clip_url": "https://youtu.be/OcZ3KVBpkqA",
+          "clip_label": "Lou Galway Interception"
+        },
+	{
           "key": "1987-G09-LP1",
           "q": "Q2",
-          "label": "Hicklin 72/74-Yd Blocked FG TD",
-          "text": "Jeff Hicklin blocked a Robinson FG and returned it 72/74 yds for a TD (Tuller PAT, 7-0), answered by Tracy Johnson's 3-yd TD run (7-7).",
+          "label": "Ruff-Hicklin 74-Yd Blocked FG TD",
+          "text": "Jon Ruff blocked a Robinson FG and Jeff Hicklin scooped it up and returned it 74 yds for a TD (Tuller PAT, 7-0).",
           "source_id": "NP-1987-1111-B1"
         },
         {
@@ -1008,18 +1015,14 @@ window.registerSeasonArchive && window.registerSeasonArchive("1987", {
 	},	
 	{
           "key": "1987-G09-LP1b",
-          "q": "NR",
+          "q": "Q4",
           "label": "Ed Muniak Blocked FG",
-          "text": "Ed Muniak blocked a second Robinson field goal attempt (separate from Hicklin's Q2 TD return).",
-          "source_id": "CON19871111.1.36.pdf"
-        },
-        {
-          "key": "1987-G09-LP1c",
-          "q": "NR",
-          "label": "Lou Galway Interception",
-          "text": "Lou Galway recorded an interception against Robinson.",
-          "source_id": "CON19871111.1.36.pdf; RESTIM 1987_36.PDF"
+          "text": "Ed Muniak blocked a second Robinson field goal attempt.",
+          "source_id": "CON19871111.1.36.pdf",
+	  "clip_url": "https://youtu.be/7xkG2JTd22Q",
+          "clip_label": "Ed Muniak Blocked FG"
         }
+       
       ]
     },
     {
@@ -1148,411 +1151,51 @@ window.registerSeasonArchive && window.registerSeasonArchive("1987", {
     }
   ],
   "scoring_log": [
-    {
-      "play": 1,
-      "game_id": "1987-G01",
-      "q": "Q1",
-      "team": "South Lakes",
-      "pts": 6,
-      "text": "SL\u2014Terhaar 1 run (kick failed)",
-      "clip_url": ""
-    },
-    {
-      "play": 2,
-      "game_id": "1987-G02",
-      "q": "Q2",
-      "team": "Chantilly",
-      "pts": 6,
-      "text": "CH\u2014Riley 12 pass from Ryckert (kick failed)",
-      "clip_url": "https://youtu.be/i5haSrQEvbM"
-    },
-    {
-      "play": 3,
-      "game_id": "1987-G02",
-      "q": "Q2",
-      "team": "South Lakes",
-      "pts": 7,
-      "text": "SL\u2014Muniak 34 pass from Anderson (Tuller kick)",
-      "clip_url": "https://youtu.be/132ri8NM-14"
-    },
-    {
-      "play": 4,
-      "game_id": "1987-G02",
-      "q": "Q3",
-      "team": "South Lakes",
-      "pts": 7,
-      "text": "SL\u2014Galway 27 pass from Anderson (Tuller kick)",
-      "clip_url": "https://youtu.be/Qnp1rYH5Kzs"
-    },
-    {
-      "play": 5,
-      "game_id": "1987-G02",
-      "q": "Q3",
-      "team": "South Lakes",
-      "pts": 7,
-      "text": "SL - Muniak 65 run (Tuller Kick) [Omitted in print; verified via game film Clip 19]",
-      "clip_url": "https://youtu.be/aOX3heHPfDI"
-    },
-    {
-      "play": 6,
-      "game_id": "1987-G02",
-      "q": "Q4",
-      "team": "South Lakes",
-      "pts": 7,
-      "text": "SL\u2014Bryant 10 run (Tuller kick)",
-      "clip_url": "https://youtu.be/NyUot5lMuJA"
-    },
-    {
-      "play": 7,
-      "game_id": "1987-G03",
-      "q": "Q1",
-      "team": "Marshall",
-      "pts": 6,
-      "text": "MAR\u2014Swarm 2 run (kick failed)",
-      "clip_url": ""
-    },
-    {
-      "play": 8,
-      "game_id": "1987-G03",
-      "q": "Q1",
-      "team": "Marshall",
-      "pts": 2,
-      "text": "MAR\u2014Safety, ball snapped out of end zone",
-      "clip_url": ""
-    },
-    {
-      "play": 9,
-      "game_id": "1987-G03",
-      "q": "Q2",
-      "team": "Marshall",
-      "pts": 7,
-      "text": "MAR\u2014Froelke 9 pass from Goldberg (7 pts in Q2)",
-      "clip_url": ""
-    },
-    {
-      "play": 10,
-      "game_id": "1987-G03",
-      "q": "Q3",
-      "team": "Marshall",
-      "pts": 3,
-      "text": "MAR\u2014FG Grande 26",
-      "clip_url": ""
-    },
-    {
-      "play": 11,
-      "game_id": "1987-G03",
-      "q": "Q3",
-      "team": "South Lakes",
-      "pts": 7,
-      "text": "SL\u2014Troger 14 pass from Piland (Tuller kick)",
-      "clip_url": ""
-    },
-    {
-      "play": 12,
-      "game_id": "1987-G03",
-      "q": "Q4",
-      "team": "Marshall",
-      "pts": 7,
-      "text": "MAR\u2014Smith 38 run (Grande kick)",
-      "clip_url": ""
-    },
-    {
-      "play": 13,
-      "game_id": "1987-G04",
-      "q": "Q1",
-      "team": "South Lakes",
-      "pts": 7,
-      "text": "SL\u2014Terhaar 7 run (Tuller kick)",
-      "clip_url": "https://youtu.be/Tkb9_HGOsJI"
-    },
-    {
-      "play": 14,
-      "game_id": "1987-G04",
-      "q": "Q2",
-      "team": "Yorktown",
-      "pts": 7,
-      "text": "YKT\u2014Graham 2 run (Trible kick)",
-      "clip_url": "https://youtu.be/yu2OdNgPPrM"
-    },
-    {
-      "play": 15,
-      "game_id": "1987-G04",
-      "q": "Q4",
-      "team": "South Lakes",
-      "pts": 7,
-      "text": "SL\u2014Hicklin 80 blocked field goal return (Tuller kick)",
-      "clip_url": "https://youtu.be/E0gAeLz8hV0"
-    },
-    {
-      "play": 16,
-      "game_id": "1987-G05",
-      "q": "Q1",
-      "team": "South Lakes",
-      "pts": 7,
-      "text": "SL\u2014Piland 5 fumble recovery (Tuller kick)",
-      "clip_url": "https://youtu.be/JektnwKgmUc"
-    },
-    {
-      "play": 17,
-      "game_id": "1987-G05",
-      "q": "Q1",
-      "team": "South Lakes",
-      "pts": 3,
-      "text": "SL\u2014FG Tuller 26",
-      "clip_url": "https://youtu.be/AWA2Be-Vcd8"
-    },
-    {
-      "play": 18,
-      "game_id": "1987-G05",
-      "q": "Q2",
-      "team": "South Lakes",
-      "pts": 3,
-      "text": "SL\u2014FG Tuller 27",
-      "clip_url": "https://youtu.be/cUWqKdSnRH4"
-    },
-    {
-      "play": 19,
-      "game_id": "1987-G05",
-      "q": "Q2",
-      "team": "South Lakes",
-      "pts": 7,
-      "text": "SL\u2014Galway 8 pass from Anderson (Tuller kick)",
-      "clip_url": "https://youtu.be/-HgGgSnqCr0"
-    },
-    {
-      "play": 20,
-      "game_id": "1987-G05",
-      "q": "Q3",
-      "team": "South Lakes",
-      "pts": 6,
-      "text": "SL\u2014Terhaar 1 run (kick failed)",
-      "clip_url": "https://youtu.be/WOqGGy-7AJo"
-    },
-    {
-      "play": 21,
-      "game_id": "1987-G05",
-      "q": "Q3",
-      "team": "Langley",
-      "pts": 6,
-      "text": "LAN\u2014Atta 57 pass from Jones (run failed)",
-      "clip_url": "https://youtu.be/WlnCZ_Wyuzc"
-    },
-    {
-      "play": 22,
-      "game_id": "1987-G05",
-      "q": "Q4",
-      "team": "South Lakes",
-      "pts": 6,
-      "text": "SL\u2014Terhaar 43 run (kick failed)",
-      "clip_url": "https://youtu.be/nssUDt7REx8"
-    },
-    {
-      "play": 23,
-      "game_id": "1987-G05",
-      "q": "Q4",
-      "team": "Langley",
-      "pts": 6,
-      "text": "LAN\u2014Atta 16 pass from Jones (pass failed)",
-      "clip_url": "https://youtu.be/k9Hc9EChrO8"
-    },
-    {
-      "play": 24,
-      "game_id": "1987-G06",
-      "q": "Q1",
-      "team": "South Lakes",
-      "pts": 7,
-      "text": "SL\u2014Terhaar 4 run (Tuller kick)",
-      "clip_url": "https://youtu.be/aa0EoQCQ3G4"
-    },
-    {
-      "play": 25,
-      "game_id": "1987-G06",
-      "q": "Q2",
-      "team": "South Lakes",
-      "pts": 7,
-      "text": "SL\u2014Muniak 6 pass from Anderson (Tuller kick)",
-      "clip_url": "https://youtu.be/hufYjz3pz7s"
-    },
-    {
-      "play": 26,
-      "game_id": "1987-G06",
-      "q": "Q2",
-      "team": "South Lakes",
-      "pts": 7,
-      "text": "SL\u2014Piland 4 run (Tuller kick)",
-      "clip_url": "https://youtu.be/SdalMKUQ4cs"
-    },
-    {
-      "play": 27,
-      "game_id": "1987-G06",
-      "q": "Q2",
-      "team": "South Lakes",
-      "pts": 7,
-      "text": "SL\u2014Terhaar 1 run (Tuller kick)",
-      "clip_url": "https://youtu.be/-bpwlFsR07U"
-    },
-    {
-      "play": 28,
-      "game_id": "1987-G06",
-      "q": "Q3",
-      "team": "South Lakes",
-      "pts": 7,
-      "text": "Brad Holden stripped QB Matos; Holmes 13 fumble recovery (Tuller kick)",
-      "clip_url": "https://youtu.be/oNb4AkCkokc"
-    },
-    {
-      "play": 29,
-      "game_id": "1987-G06",
-      "q": "Q3",
-      "team": "South Lakes",
-      "pts": 3,
-      "text": "FG Tuller 30",
-      "clip_url": "https://youtu.be/b_igZLIzxHw"
-    },
-    {
-      "play": 30,
-      "game_id": "1987-G07",
-      "q": "Q3",
-      "team": "Madison",
-      "pts": 3,
-      "text": "MAD\u2014FG Protiva 26",
-      "clip_url": ""
-    },
-    {
-      "play": 31,
-      "game_id": "1987-G07",
-      "q": "Q3",
-      "team": "South Lakes",
-      "pts": 3,
-      "text": "SL\u2014FG Tuller 37",
-      "clip_url": ""
-    },
-    {
-      "play": 32,
-      "game_id": "1987-G07",
-      "q": "Q4",
-      "team": "South Lakes",
-      "pts": 3,
-      "text": "SL\u2014FG Tuller 37",
-      "clip_url": ""
-    },
-    {
-      "play": 33,
-      "game_id": "1987-G08",
-      "q": "Q1",
-      "team": "South Lakes",
-      "pts": 7,
-      "text": "SL\u2014Costner 20 pass from Anderson (Tuller kick)",
-      "clip_url": ""
-    },
-    {
-      "play": 34,
-      "game_id": "1987-G08",
-      "q": "Q2",
-      "team": "South Lakes",
-      "pts": 7,
-      "text": "SL\u2014Galway 19 pass from Anderson (Tuller kick)",
-      "clip_url": ""
-    },
-    {
-      "play": 35,
-      "game_id": "1987-G08",
-      "q": "Q2",
-      "team": "South Lakes",
-      "pts": 7,
-      "text": "SL\u2014TerHaar 63 run (Tuller kick)",
-      "clip_url": ""
-    },
-    {
-      "play": 36,
-      "game_id": "1987-G08",
-      "q": "Q3",
-      "team": "South Lakes",
-      "pts": 7,
-      "text": "SL\u2014Troger 9 pass from Anderson (Tuller kick)",
-      "clip_url": ""
-    },
-    {
-      "play": 37,
-      "game_id": "1987-G08",
-      "q": "Q3",
-      "team": "South Lakes",
-      "pts": 3,
-      "text": "SL\u2014FG Broad 41",
-      "clip_url": ""
-    },
-    {
-      "play": 38,
-      "game_id": "1987-G09",
-      "q": "Q2",
-      "team": "South Lakes",
-      "pts": 7,
-      "text": "SL\u2014Hicklin 74 blocked FG return (Tuller kick)",
-      "clip_url": ""
-    },
-    {
-      "play": 39,
-      "game_id": "1987-G09",
-      "q": "Q2",
-      "team": "Robinson",
-      "pts": 7,
-      "text": "ROB\u2014Johnson 3 run (Steen kick)",
-      "clip_url": ""
-    },
-    {
-      "play": 40,
-      "game_id": "1987-G09",
-      "q": "Q4",
-      "team": "Robinson",
-      "pts": 7,
-      "text": "ROB\u2014Fisher 11 pass from Torgeson (Steen kick)",
-      "clip_url": ""
-    },
-    {
-      "play": 41,
-      "game_id": "1987-G10",
-      "q": "Q1",
-      "team": "Herndon",
-      "pts": 7,
-      "text": "HER\u2014Prisby 27 interception return (Wade kick)",
-      "clip_url": ""
-    },
-    {
-      "play": 42,
-      "game_id": "1987-G10",
-      "q": "Q1",
-      "team": "South Lakes",
-      "pts": 7,
-      "text": "SL\u2014Anderson 5 run (Tuller kick)",
-      "clip_url": ""
-    },
-    {
-      "play": 43,
-      "game_id": "1987-G10",
-      "q": "Q1",
-      "team": "Herndon",
-      "pts": 6,
-      "text": "HER\u2014Smith 36 pass from Prisby (kick failed)",
-      "clip_url": ""
-    },
-    {
-      "play": 44,
-      "game_id": "1987-G10",
-      "q": "Q2",
-      "team": "South Lakes",
-      "pts": 6,
-      "text": "SL\u2014Costner 32 pass from Anderson (kick failed)",
-      "clip_url": ""
-    },
-    {
-      "play": 45,
-      "game_id": "1987-G10",
-      "q": "Q4",
-      "team": "Herndon",
-      "pts": 7,
-      "text": "HER\u2014Prisby 15 run (Wade kick)",
-      "clip_url": ""
-    }
+    {"play": 1, "game_id": "1987-G01", "q": "Q1", "team": "South Lakes", "type": "Rushing TD", "scorer": "Terhaar", "passer": "", "yds": 1, "pts": 6, "text": "SL—Terhaar 1 run (kick failed)", "clip_url": ""},
+    {"play": 2, "game_id": "1987-G02", "q": "Q2", "team": "Chantilly", "type": "Passing TD", "scorer": "Riley", "passer": "Ryckert", "yds": 12, "pts": 6, "text": "CH—Riley 12 pass from Ryckert (kick failed)", "clip_url": "https://youtu.be/i5haSrQEvbM"},
+    {"play": 3, "game_id": "1987-G02", "q": "Q2", "team": "South Lakes", "type": "Passing TD", "scorer": "Muniak", "passer": "Anderson", "yds": 34, "pts": 7, "text": "SL—Muniak 34 pass from Anderson (Tuller kick)", "clip_url": "https://youtu.be/132ri8NM-14"},
+    {"play": 4, "game_id": "1987-G02", "q": "Q3", "team": "South Lakes", "type": "Passing TD", "scorer": "Galway", "passer": "Anderson", "yds": 27, "pts": 7, "text": "SL—Galway 27 pass from Anderson (Tuller kick)", "clip_url": "https://youtu.be/Qnp1rYH5Kzs"},
+    {"play": 5, "game_id": "1987-G02", "q": "Q3", "team": "South Lakes", "type": "Rushing TD", "scorer": "Muniak", "passer": "", "yds": 65, "pts": 7, "text": "SL - Muniak 65 run (Tuller Kick) [Omitted in print; verified via game film Clip 19]", "clip_url": "https://youtu.be/aOX3heHPfDI"},
+    {"play": 6, "game_id": "1987-G02", "q": "Q4", "team": "South Lakes", "type": "Rushing TD", "scorer": "Bryant", "passer": "", "yds": 10, "pts": 7, "text": "SL—Bryant 10 run (Tuller kick)", "clip_url": "https://youtu.be/NyUot5lMuJA"},
+    {"play": 7, "game_id": "1987-G03", "q": "Q1", "team": "Marshall", "type": "Rushing TD", "scorer": "Swarm", "passer": "", "yds": 2, "pts": 6, "text": "MAR—Swarm 2 run (kick failed)", "clip_url": ""},
+    {"play": 8, "game_id": "1987-G03", "q": "Q1", "team": "Marshall", "type": "Safety", "scorer": "Team (Safety)", "passer": "", "yds": "", "pts": 2, "text": "MAR—Safety, ball snapped out of end zone", "clip_url": ""},
+    {"play": 9, "game_id": "1987-G03", "q": "Q2", "team": "Marshall", "type": "Passing TD", "scorer": "Froelke", "passer": "Goldberg", "yds": 9, "pts": 7, "text": "MAR—Froelke 9 pass from Goldberg (7 pts in Q2)", "clip_url": ""},
+    {"play": 10, "game_id": "1987-G03", "q": "Q3", "team": "Marshall", "type": "Field Goal", "scorer": "Grande", "passer": "", "yds": 26, "pts": 3, "text": "MAR—FG Grande 26", "clip_url": ""},
+    {"play": 11, "game_id": "1987-G03", "q": "Q3", "team": "South Lakes", "type": "Passing TD", "scorer": "Troger", "passer": "Piland", "yds": 14, "pts": 7, "text": "SL—Troger 14 pass from Piland (Tuller kick)", "clip_url": ""},
+    {"play": 12, "game_id": "1987-G03", "q": "Q4", "team": "Marshall", "type": "Rushing TD", "scorer": "Smith", "passer": "", "yds": 38, "pts": 7, "text": "MAR—Smith 38 run (Grande kick)", "clip_url": ""},
+    {"play": 13, "game_id": "1987-G04", "q": "Q1", "team": "South Lakes", "type": "Rushing TD", "scorer": "Terhaar", "passer": "", "yds": 7, "pts": 7, "text": "SL—Terhaar 7 run (Tuller kick)", "clip_url": "https://youtu.be/Tkb9_HGOsJI"},
+    {"play": 14, "game_id": "1987-G04", "q": "Q2", "team": "Yorktown", "type": "Rushing TD", "scorer": "Graham", "passer": "", "yds": 2, "pts": 7, "text": "YKT—Graham 2 run (Trible kick)", "clip_url": "https://youtu.be/yu2OdNgPPrM"},
+    {"play": 15, "game_id": "1987-G04", "q": "Q4", "team": "South Lakes", "type": "Defensive/ST TD", "scorer": "Hicklin", "passer": "", "yds": 80, "pts": 7, "text": "SL—Hicklin 80 blocked field goal return (Tuller kick)", "clip_url": "https://youtu.be/E0gAeLz8hV0"},
+    {"play": 16, "game_id": "1987-G05", "q": "Q1", "team": "South Lakes", "type": "Defensive/ST TD", "scorer": "Piland", "passer": "", "yds": 5, "pts": 7, "text": "SL—Piland 5 fumble recovery (Tuller kick)", "clip_url": "https://youtu.be/JektnwKgmUc"},
+    {"play": 17, "game_id": "1987-G05", "q": "Q1", "team": "South Lakes", "type": "Field Goal", "scorer": "Tuller", "passer": "", "yds": 26, "pts": 3, "text": "SL—FG Tuller 26", "clip_url": "https://youtu.be/AWA2Be-Vcd8"},
+    {"play": 18, "game_id": "1987-G05", "q": "Q2", "team": "South Lakes", "type": "Field Goal", "scorer": "Tuller", "passer": "", "yds": 27, "pts": 3, "text": "SL—FG Tuller 27", "clip_url": "https://youtu.be/cUWqKdSnRH4"},
+    {"play": 19, "game_id": "1987-G05", "q": "Q2", "team": "South Lakes", "type": "Passing TD", "scorer": "Galway", "passer": "Anderson", "yds": 8, "pts": 7, "text": "SL—Galway 8 pass from Anderson (Tuller kick)", "clip_url": "https://youtu.be/-HgGgSnqCr0"},
+    {"play": 20, "game_id": "1987-G05", "q": "Q3", "team": "South Lakes", "type": "Rushing TD", "scorer": "Terhaar", "passer": "", "yds": 1, "pts": 6, "text": "SL—Terhaar 1 run (kick failed)", "clip_url": "https://youtu.be/WOqGGy-7AJo"},
+    {"play": 21, "game_id": "1987-G05", "q": "Q3", "team": "Langley", "type": "Passing TD", "scorer": "Atta", "passer": "Jones", "yds": 57, "pts": 6, "text": "LAN—Atta 57 pass from Jones (run failed)", "clip_url": "https://youtu.be/WlnCZ_Wyuzc"},
+    {"play": 22, "game_id": "1987-G05", "q": "Q4", "team": "South Lakes", "type": "Rushing TD", "scorer": "Terhaar", "passer": "", "yds": 43, "pts": 6, "text": "SL—Terhaar 43 run (kick failed)", "clip_url": "https://youtu.be/nssUDt7REx8"},
+    {"play": 23, "game_id": "1987-G05", "q": "Q4", "team": "Langley", "type": "Passing TD", "scorer": "Atta", "passer": "Jones", "yds": 16, "pts": 6, "text": "LAN—Atta 16 pass from Jones (pass failed)", "clip_url": "https://youtu.be/k9Hc9EChrO8"},
+    {"play": 24, "game_id": "1987-G06", "q": "Q1", "team": "South Lakes", "type": "Rushing TD", "scorer": "Terhaar", "passer": "", "yds": 4, "pts": 7, "text": "SL—Terhaar 4 run (Tuller kick)", "clip_url": "https://youtu.be/aa0EoQCQ3G4"},
+    {"play": 25, "game_id": "1987-G06", "q": "Q2", "team": "South Lakes", "type": "Passing TD", "scorer": "Muniak", "passer": "Anderson", "yds": 6, "pts": 7, "text": "SL—Muniak 6 pass from Anderson (Tuller kick)", "clip_url": "https://youtu.be/hufYjz3pz7s"},
+    {"play": 26, "game_id": "1987-G06", "q": "Q2", "team": "South Lakes", "type": "Rushing TD", "scorer": "Piland", "passer": "", "yds": 4, "pts": 7, "text": "SL—Piland 4 run (Tuller kick)", "clip_url": "https://youtu.be/SdalMKUQ4cs"},
+    {"play": 27, "game_id": "1987-G06", "q": "Q2", "team": "South Lakes", "type": "Rushing TD", "scorer": "Terhaar", "passer": "", "yds": 1, "pts": 7, "text": "SL—Terhaar 1 run (Tuller kick)", "clip_url": "https://youtu.be/-bpwlFsR07U"},
+    {"play": 28, "game_id": "1987-G06", "q": "Q3", "team": "South Lakes", "type": "Defensive/ST TD", "scorer": "Holmes", "passer": "", "yds": 13, "pts": 7, "text": "Brad Holden stripped QB Matos; Holmes 13 fumble recovery (Tuller kick)", "clip_url": "https://youtu.be/oNb4AkCkokc"},
+    {"play": 29, "game_id": "1987-G06", "q": "Q3", "team": "South Lakes", "type": "Field Goal", "scorer": "Tuller", "passer": "", "yds": 30, "pts": 3, "text": "FG Tuller 30", "clip_url": "https://youtu.be/b_igZLIzxHw"},
+    {"play": 30, "game_id": "1987-G07", "q": "Q3", "team": "Madison", "type": "Field Goal", "scorer": "Protiva", "passer": "", "yds": 26, "pts": 3, "text": "MAD—FG Protiva 26", "clip_url": "https://youtu.be/a3vqhWyt6M0"},
+    {"play": 31, "game_id": "1987-G07", "q": "Q3", "team": "South Lakes", "type": "Field Goal", "scorer": "Tuller", "passer": "", "yds": 37, "pts": 3, "text": "SL—FG Tuller 37", "clip_url": "https://youtu.be/u6ltqoN37OY"},
+    {"play": 32, "game_id": "1987-G07", "q": "Q4", "team": "South Lakes", "type": "Field Goal", "scorer": "Tuller", "passer": "", "yds": 37, "pts": 3, "text": "SL—FG Tuller 37", "clip_url": "https://youtu.be/pFmWRLIqVoc"},
+    {"play": 33, "game_id": "1987-G08", "q": "Q1", "team": "South Lakes", "type": "Passing TD", "scorer": "Costner", "passer": "Anderson", "yds": 20, "pts": 7, "text": "SL—Costner 20 pass from Anderson (Tuller kick)", "clip_url": "https://youtu.be/_5RP4avao_k"},
+    {"play": 34, "game_id": "1987-G08", "q": "Q2", "team": "South Lakes", "type": "Passing TD", "scorer": "Galway", "passer": "Anderson", "yds": 19, "pts": 7, "text": "SL—Galway 19 pass from Anderson (Tuller kick)", "clip_url": "https://youtu.be/SDRUsUwdajg"},
+    {"play": 35, "game_id": "1987-G08", "q": "Q2", "team": "South Lakes", "type": "Rushing TD", "scorer": "Terhaar", "passer": "", "yds": 63, "pts": 7, "text": "SL—TerHaar 63 run (Tuller kick)", "clip_url": "https://youtu.be/213ckRTvR2Y"},
+    {"play": 36, "game_id": "1987-G08", "q": "Q3", "team": "South Lakes", "type": "Passing TD", "scorer": "Troger", "passer": "Anderson", "yds": 9, "pts": 7, "text": "SL—Troger 9 pass from Anderson (Tuller kick)", "clip_url": "https://youtu.be/YPZf9LHD1ak"},
+    {"play": 37, "game_id": "1987-G08", "q": "Q3", "team": "South Lakes", "type": "Field Goal", "scorer": "Broad", "passer": "", "yds": 41, "pts": 3, "text": "SL—FG Broad 41", "clip_url": "https://youtu.be/RcD-E_inXJc"},
+    {"play": 38, "game_id": "1987-G09", "q": "Q2", "team": "South Lakes", "type": "Defensive/ST TD", "scorer": "Hicklin", "passer": "", "yds": 74, "pts": 7, "text": "SL—Hicklin 74 blocked FG return (Tuller kick)", "clip_url": "https://youtu.be/TWU3aSpWnrQ"},
+    {"play": 39, "game_id": "1987-G09", "q": "Q2", "team": "Robinson", "type": "Rushing TD", "scorer": "Johnson", "passer": "", "yds": 3, "pts": 7, "text": "ROB—Johnson 3 run (Steen kick)", "clip_url": "https://youtu.be/PVLJirS0SQk"},
+    {"play": 40, "game_id": "1987-G09", "q": "Q4", "team": "Robinson", "type": "Passing TD", "scorer": "Fisher", "passer": "Torgeson", "yds": 11, "pts": 7, "text": "ROB—Fisher 11 pass from Torgeson (Steen kick)", "clip_url": "https://youtu.be/JeMLeIzo3MU"},
+    {"play": 41, "game_id": "1987-G10", "q": "Q1", "team": "Herndon", "type": "Defensive/ST TD", "scorer": "Prisby", "passer": "", "yds": 27, "pts": 7, "text": "HER—Prisby 27 interception return (Wade kick)", "clip_url": ""},
+    {"play": 42, "game_id": "1987-G10", "q": "Q1", "team": "South Lakes", "type": "Rushing TD", "scorer": "Anderson", "passer": "", "yds": 5, "pts": 7, "text": "SL—Anderson 5 run (Tuller kick)", "clip_url": ""},
+    {"play": 43, "game_id": "1987-G10", "q": "Q1", "team": "Herndon", "type": "Passing TD", "scorer": "Smith", "passer": "Prisby", "yds": 36, "pts": 6, "text": "HER—Smith 36 pass from Prisby (kick failed)", "clip_url": ""},
+    {"play": 44, "game_id": "1987-G10", "q": "Q2", "team": "South Lakes", "type": "Passing TD", "scorer": "Costner", "passer": "Anderson", "yds": 32, "pts": 6, "text": "SL—Costner 32 pass from Anderson (kick failed)", "clip_url": ""},
+    {"play": 45, "game_id": "1987-G10", "q": "Q4", "team": "Herndon", "type": "Rushing TD", "scorer": "Prisby", "passer": "", "yds": 15, "pts": 7, "text": "HER—Prisby 15 run (Wade kick)", "clip_url": ""}
   ],
   "player_leaders": [
     {

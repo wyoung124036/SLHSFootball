@@ -1030,277 +1030,91 @@ window.registerSeasonArchive && window.registerSeasonArchive("1986", {
     }
   ],
   "scoring_log": [
-    {
-      "play": 1,
-      "game_id": "1986-G01",
-      "q": "Q2",
-      "team": "James Robinson",
-      "pts": 3,
-      "text": "ROB—FG Kuzemka 25",
-      "clip_url": ""
-    },
-    {
-      "play": 2,
-      "game_id": "1986-G01",
-      "q": "Q2",
-      "team": "James Robinson",
-      "pts": 6,
-      "text": "ROB—Zophy 17 pass from Torgenson (kick failed)",
-      "clip_url": ""
-    },
-    {
-      "play": 3,
-      "game_id": "1986-G01",
-      "q": "Q2",
-      "team": "James Robinson",
-      "pts": 7,
-      "text": "ROB—Munera fumble recovery in end zone (Kuzemka kick)",
-      "clip_url": ""
-    },
-    {
-      "play": 4,
-      "game_id": "1986-G01",
-      "q": "Q3",
-      "team": "South Lakes",
-      "pts": 7,
-      "text": "SL—McKenna 9 pass from Holden (Wallace kick)",
-      "clip_url": ""
-    },
-    {
-      "play": 5,
-      "game_id": "1986-G01",
-      "q": "Q4",
-      "team": "South Lakes",
-      "pts": 3,
-      "text": "SL—FG Wallace 21",
-      "clip_url": ""
-    },
-    {
-      "play": 6,
-      "game_id": "1986-G02",
-      "q": "Q1",
-      "team": "W.T. Woodson",
-      "pts": 6,
-      "text": "WTW—Sydnor 20 run (kick failed)",
-      "clip_url": ""
-    },
-    {
-      "play": 7,
-      "game_id": "1986-G02",
-      "q": "Q2",
-      "team": "W.T. Woodson",
-      "pts": 3,
-      "text": "WTW—FG Slaby 32",
-      "clip_url": ""
-    },
-    {
-      "play": 8,
-      "game_id": "1986-G02",
-      "q": "Q3",
-      "team": "W.T. Woodson",
-      "pts": 7,
-      "text": "WTW—Perrigo 82 pass from Phillips (Slaby kick)",
-      "clip_url": ""
-    },
-    {
-      "play": 9,
-      "game_id": "1986-G02",
-      "q": "Q3",
-      "team": "W.T. Woodson",
-      "pts": 7,
-      "text": "WTW—Phillips 2 run (Slaby kick)",
-      "clip_url": ""
-    },
-    {
-      "play": 10,
-      "game_id": "1986-G03",
-      "q": "Q3",
-      "team": "Chantilly",
-      "pts": 7,
-      "text": "CH—Warren 1 run (Burgess kick)",
-      "clip_url": ""
-    },
-    {
-      "play": 11,
-      "game_id": "1986-G04",
-      "q": "Q1",
-      "team": "George Marshall",
-      "pts": 7,
-      "text": "MAR—Robb 2 run (Shea kick)",
-      "clip_url": ""
-    },
-    {
-      "play": 12,
-      "game_id": "1986-G04",
-      "q": "Q2",
-      "team": "George Marshall",
-      "pts": 6,
-      "text": "MAR—Smith 64 run (kick failed)",
-      "clip_url": ""
-    },
-    {
-      "play": 13,
-      "game_id": "1986-G04",
-      "q": "Q4",
-      "team": "George Marshall",
-      "pts": 8,
-      "text": "MAR—Bageant 1 run (Robb pass from Goldberg 2PT)",
-      "clip_url": ""
-    },
-    {
-      "play": 14,
-      "game_id": "1986-G04",
-      "q": "Q4",
-      "team": "George Marshall",
-      "pts": 6,
-      "text": "MAR—Kinsman 14 run (kick failed)",
-      "clip_url": ""
-    },
-    {
-      "play": 15,
-      "game_id": "1986-G05",
-      "q": "Q1",
-      "team": "South Lakes",
-      "pts": 7,
-      "text": "SL—Terhaar 4 run (Tuller kick)",
-      "clip_url": ""
-    },
-    {
-      "play": 16,
-      "game_id": "1986-G05",
-      "q": "Q3",
-      "team": "South Lakes",
-      "pts": 3,
-      "text": "SL—FG Tuller 34",
-      "clip_url": ""
-    },
-    {
-      "play": 17,
-      "game_id": "1986-G06",
-      "q": "Q1",
-      "team": "Langley",
-      "pts": 7,
-      "text": "LAN—Antonio 24 pass from Hahne (Halveland kick)",
-      "clip_url": ""
-    },
-    {
-      "play": 18,
-      "game_id": "1986-G06",
-      "q": "Q2",
-      "team": "South Lakes",
-      "pts": 3,
-      "text": "SL—FG Wallace 37",
-      "clip_url": ""
-    },
-    {
-      "play": 19,
-      "game_id": "1986-G07",
-      "q": "Q1",
-      "team": "South Lakes",
-      "pts": 3,
-      "text": "SL—FG Tuller 31",
-      "clip_url": ""
-    },
-    {
-      "play": 20,
-      "game_id": "1986-G07",
-      "q": "Q1",
-      "team": "South Lakes",
-      "pts": 3,
-      "text": "SL—FG Tuller 25",
-      "clip_url": ""
-    },
-    {
-      "play": 21,
-      "game_id": "1986-G07",
-      "q": "Q3",
-      "team": "South Lakes",
-      "pts": 6,
-      "text": "SL—Boughner 40 interception return (pass failed)",
-      "clip_url": ""
-    },
-    {
-      "play": 22,
-      "game_id": "1986-G07",
-      "q": "Q3",
-      "team": "South Lakes",
-      "pts": 2,
-      "text": "SL—Safety, ball snapped out of end zone",
-      "clip_url": ""
-    },
-    {
-      "play": 23,
-      "game_id": "1986-G07",
-      "q": "Q4",
-      "team": "South Lakes",
-      "pts": 7,
-      "text": "SL—Muniak 41 run (Tuller kick)",
-      "clip_url": ""
-    },
-    {
-      "play": 24,
-      "game_id": "1986-G08",
-      "q": "Q1",
-      "team": "James Madison",
-      "pts": 6,
-      "text": "MAD—Jauch 39 pass from Crane (kick failed)",
-      "clip_url": ""
-    },
-    {
-      "play": 25,
-      "game_id": "1986-G08",
-      "q": "Q2",
-      "team": "James Madison",
-      "pts": 7,
-      "text": "MAD—Hughes 1 run (Flynn kick)",
-      "clip_url": ""
-    },
-    {
-      "play": 26,
-      "game_id": "1986-G08",
-      "q": "Q3",
-      "team": "James Madison",
-      "pts": 7,
-      "text": "MAD—Jauch 70 punt return (Flynn kick)",
-      "clip_url": ""
-    },
-    {
-      "play": 27,
-      "game_id": "1986-G08",
-      "q": "Q4",
-      "team": "James Madison",
-      "pts": 6,
-      "text": "MAD—Johnson 5 run (kick failed)",
-      "clip_url": ""
-    },
-    {
-      "play": 28,
-      "game_id": "1986-G09",
-      "q": "Q2",
-      "team": "McLean",
-      "pts": 3,
-      "text": "McL—FG Davis 27",
-      "clip_url": ""
-    },
-    {
-      "play": 29,
-      "game_id": "1986-G09",
-      "q": "Q4",
-      "team": "South Lakes",
-      "pts": 7,
-      "text": "SL—Boughner 6 pass from Holden (Tuller kick)",
-      "clip_url": ""
-    },
-    {
-      "play": 30,
-      "game_id": "1986-G10",
-      "q": "Q4",
-      "team": "South Lakes",
-      "pts": 3,
-      "text": "SL—FG Tuller 30 yds, Q4 game-winner in rain/mud",
-      "clip_url": ""
-    }
+    {"play": 1, "game_id": "1986-G01", "q": "Q2", "team": "James Robinson", "type": "Field Goal", "scorer": "Kuzemka", "passer": "", "yds": 25, "pts": 3, "text": "ROB—FG Kuzemka 25", "clip_url": ""},
+    {"play": 2, "game_id": "1986-G01", "q": "Q2", "team": "James Robinson", "type": "Passing TD", "scorer": "Zophy", "passer": "Torgenson", "yds": 17, "pts": 6, "text": "ROB—Zophy 17 pass from Torgenson (kick failed)", "clip_url": ""},
+    {"play": 3, "game_id": "1986-G01", "q": "Q2", "team": "James Robinson", "type": "Defensive/ST TD", "scorer": "Munera", "passer": "", "yds": 0, "pts": 7, "text": "ROB—Munera fumble recovery in end zone (Kuzemka kick)", "clip_url": ""},
+    {"play": 4, "game_id": "1986-G01", "q": "Q3", "team": "South Lakes", "type": "Passing TD", "scorer": "McKenna", "passer": "Holden", "yds": 9, "pts": 7, "text": "SL—McKenna 9 pass from Holden (Wallace kick)", "clip_url": ""},
+    {"play": 5, "game_id": "1986-G01", "q": "Q4", "team": "South Lakes", "type": "Field Goal", "scorer": "Wallace", "passer": "", "yds": 21, "pts": 3, "text": "SL—FG Wallace 21", "clip_url": ""},
+    {"play": 6, "game_id": "1986-G02", "q": "Q1", "team": "W.T. Woodson", "type": "Rushing TD", "scorer": "Sydnor", "passer": "", "yds": 20, "pts": 6, "text": "WTW—Sydnor 20 run (kick failed)", "clip_url": ""},
+    {"play": 7, "game_id": "1986-G02", "q": "Q2", "team": "W.T. Woodson", "type": "Field Goal", "scorer": "Slaby", "passer": "", "yds": 32, "pts": 3, "text": "WTW—FG Slaby 32", "clip_url": ""},
+    {"play": 8, "game_id": "1986-G02", "q": "Q3", "team": "W.T. Woodson", "type": "Passing TD", "scorer": "Perrigo", "passer": "Phillips", "yds": 82, "pts": 7, "text": "WTW—Perrigo 82 pass from Phillips (Slaby kick)", "clip_url": ""},
+    {"play": 9, "game_id": "1986-G02", "q": "Q3", "team": "W.T. Woodson", "type": "Rushing TD", "scorer": "Phillips", "passer": "", "yds": 2, "pts": 7, "text": "WTW—Phillips 2 run (Slaby kick)", "clip_url": ""},
+    {"play": 10, "game_id": "1986-G03", "q": "Q3", "team": "Chantilly", "type": "Rushing TD", "scorer": "Warren", "passer": "", "yds": 1, "pts": 7, "text": "CH—Warren 1 run (Burgess kick)", "clip_url": ""},
+    {"play": 11, "game_id": "1986-G04", "q": "Q1", "team": "George Marshall", "type": "Rushing TD", "scorer": "Robb", "passer": "", "yds": 2, "pts": 7, "text": "MAR—Robb 2 run (Shea kick)", "clip_url": ""},
+    {"play": 12, "game_id": "1986-G04", "q": "Q2", "team": "George Marshall", "type": "Rushing TD", "scorer": "Smith", "passer": "", "yds": 64, "pts": 6, "text": "MAR—Smith 64 run (kick failed)", "clip_url": ""},
+    {"play": 13, "game_id": "1986-G04", "q": "Q4", "team": "George Marshall", "type": "Rushing TD", "scorer": "Bageant", "passer": "", "yds": 1, "pts": 8, "text": "MAR—Bageant 1 run (Robb pass from Goldberg 2PT)", "clip_url": ""},
+    {"play": 14, "game_id": "1986-G04", "q": "Q4", "team": "George Marshall", "type": "Rushing TD", "scorer": "Kinsman", "passer": "", "yds": 14, "pts": 6, "text": "MAR—Kinsman 14 run (kick failed)", "clip_url": ""},
+    {"play": 15, "game_id": "1986-G05", "q": "Q1", "team": "South Lakes", "type": "Rushing TD", "scorer": "Terhaar", "passer": "", "yds": 4, "pts": 7, "text": "SL—Terhaar 4 run (Tuller kick)", "clip_url": ""},
+    {"play": 16, "game_id": "1986-G05", "q": "Q3", "team": "South Lakes", "type": "Field Goal", "scorer": "Tuller", "passer": "", "yds": 34, "pts": 3, "text": "SL—FG Tuller 34", "clip_url": ""},
+    {"play": 17, "game_id": "1986-G06", "q": "Q1", "team": "Langley", "type": "Passing TD", "scorer": "Antonio", "passer": "Hahne", "yds": 24, "pts": 7, "text": "LAN—Antonio 24 pass from Hahne (Halveland kick)", "clip_url": ""},
+    {"play": 18, "game_id": "1986-G06", "q": "Q2", "team": "South Lakes", "type": "Field Goal", "scorer": "Wallace", "passer": "", "yds": 37, "pts": 3, "text": "SL—FG Wallace 37", "clip_url": ""},
+    {"play": 19, "game_id": "1986-G07", "q": "Q1", "team": "South Lakes", "type": "Field Goal", "scorer": "Tuller", "passer": "", "yds": 31, "pts": 3, "text": "SL—FG Tuller 31", "clip_url": ""},
+    {"play": 20, "game_id": "1986-G07", "q": "Q1", "team": "South Lakes", "type": "Field Goal", "scorer": "Tuller", "passer": "", "yds": 25, "pts": 3, "text": "SL—FG Tuller 25", "clip_url": ""},
+    {"play": 21, "game_id": "1986-G07", "q": "Q3", "team": "South Lakes", "type": "Defensive/ST TD", "scorer": "Boughner", "passer": "", "yds": 40, "pts": 6, "text": "SL—Boughner 40 interception return (pass failed)", "clip_url": ""},
+    {"play": 22, "game_id": "1986-G07", "q": "Q3", "team": "South Lakes", "type": "Safety", "scorer": "Team (Safety)", "passer": "", "yds": 0, "pts": 2, "text": "SL—Safety, ball snapped out of end zone", "clip_url": ""},
+    {"play": 23, "game_id": "1986-G07", "q": "Q4", "team": "South Lakes", "type": "Rushing TD", "scorer": "Muniak", "passer": "", "yds": 41, "pts": 7, "text": "SL—Muniak 41 run (Tuller kick)", "clip_url": ""},
+    {"play": 24, "game_id": "1986-G08", "q": "Q1", "team": "James Madison", "type": "Passing TD", "scorer": "Jauch", "passer": "Crane", "yds": 39, "pts": 6, "text": "MAD—Jauch 39 pass from Crane (kick failed)", "clip_url": ""},
+    {"play": 25, "game_id": "1986-G08", "q": "Q2", "team": "James Madison", "type": "Rushing TD", "scorer": "Hughes", "passer": "", "yds": 1, "pts": 7, "text": "MAD—Hughes 1 run (Flynn kick)", "clip_url": ""},
+    {"play": 26, "game_id": "1986-G08", "q": "Q3", "team": "James Madison", "type": "Defensive/ST TD", "scorer": "Jauch", "passer": "", "yds": 70, "pts": 7, "text": "MAD—Jauch 70 punt return (Flynn kick)", "clip_url": ""},
+    {"play": 27, "game_id": "1986-G08", "q": "Q4", "team": "James Madison", "type": "Rushing TD", "scorer": "Johnson", "passer": "", "yds": 5, "pts": 6, "text": "MAD—Johnson 5 run (kick failed)", "clip_url": ""},
+    {"play": 28, "game_id": "1986-G09", "q": "Q2", "team": "McLean", "type": "Field Goal", "scorer": "Davis", "passer": "", "yds": 27, "pts": 3, "text": "McL—FG Davis 27", "clip_url": ""},
+    {"play": 29, "game_id": "1986-G09", "q": "Q4", "team": "South Lakes", "type": "Passing TD", "scorer": "Boughner", "passer": "Holden", "yds": 6, "pts": 7, "text": "SL—Boughner 6 pass from Holden (Tuller kick)", "clip_url": ""},
+    {"play": 30, "game_id": "1986-G10", "q": "Q4", "team": "South Lakes", "type": "Field Goal", "scorer": "Tuller", "passer": "", "yds": 30, "pts": 3, "text": "SL—FG Tuller 30 yds, Q4 game-winner in rain/mud", "clip_url": ""}
   ],
-  "player_leaders": [],
-  "roster": []
+  "player_leaders": [
+    {"season": "1986", "player": "Tuller", "rush_td": 0, "rec_td": 0, "def_td": 0, "tot_td": 0, "fg": 4, "pat": 3, "pts": 15, "pass_td": 0},
+    {"season": "1986", "player": "Boughner", "rush_td": 0, "rec_td": 1, "def_td": 1, "tot_td": 2, "fg": 0, "pat": 0, "pts": 12, "pass_td": 0},
+    {"season": "1986", "player": "Wallace", "rush_td": 0, "rec_td": 0, "def_td": 0, "tot_td": 0, "fg": 2, "pat": 1, "pts": 7, "pass_td": 0},
+    {"season": "1986", "player": "Terhaar", "rush_td": 1, "rec_td": 0, "def_td": 0, "tot_td": 1, "fg": 0, "pat": 0, "pts": 6, "pass_td": 0},
+    {"season": "1986", "player": "Muniak", "rush_td": 1, "rec_td": 0, "def_td": 0, "tot_td": 1, "fg": 0, "pat": 0, "pts": 6, "pass_td": 0},
+    {"season": "1986", "player": "McKenna", "rush_td": 0, "rec_td": 1, "def_td": 0, "tot_td": 1, "fg": 0, "pat": 0, "pts": 6, "pass_td": 0},
+    {"season": "1986", "player": "Holden", "rush_td": 0, "rec_td": 0, "def_td": 0, "tot_td": 0, "fg": 0, "pat": 0, "pts": 0, "pass_td": 2}
+  ],
+  "roster": [
+    {"season": "1986", "num": 10, "last": "FRANCIS", "first": "CHRIS", "pos": "WR", "ht": "", "wt": "", "cls": ""},
+    {"season": "1986", "num": 11, "last": "TULLER", "first": "STEVE", "pos": "P/K", "ht": "", "wt": "", "cls": ""},
+    {"season": "1986", "num": 12, "last": "ANDERSON", "first": "JUSTIN", "pos": "QB", "ht": "", "wt": "", "cls": ""},
+    {"season": "1986", "num": 14, "last": "PILAND", "first": "RICKIE", "pos": "", "ht": "", "wt": "", "cls": ""},
+    {"season": "1986", "num": 15, "last": "HOLDEN", "first": "BRAD", "pos": "QB", "ht": "", "wt": "", "cls": ""},
+    {"season": "1986", "num": 20, "last": "STEPHENSON", "first": "SCOTT", "pos": "DB", "ht": "", "wt": "", "cls": ""},
+    {"season": "1986", "num": 22, "last": "ARNOLD", "first": "JAMIE", "pos": "DB", "ht": "", "wt": "", "cls": ""},
+    {"season": "1986", "num": 23, "last": "MUNIAK", "first": "ED", "pos": "RB/DB", "ht": "", "wt": "", "cls": ""},
+    {"season": "1986", "num": 24, "last": "GALWAY", "first": "LOU", "pos": "DB", "ht": "", "wt": "", "cls": ""},
+    {"season": "1986", "num": 30, "last": "WALLACE", "first": "TOMMY", "pos": "K", "ht": "", "wt": "", "cls": ""},
+    {"season": "1986", "num": 32, "last": "RUFF", "first": "JON", "pos": "RB/LB", "ht": "", "wt": "", "cls": ""},
+    {"season": "1986", "num": 33, "last": "TERHAAR", "first": "ERIK", "pos": "RB", "ht": "", "wt": "", "cls": ""},
+    {"season": "1986", "num": 34, "last": "HELMICH", "first": "HARRY", "pos": "RB", "ht": "", "wt": "", "cls": ""},
+    {"season": "1986", "num": 40, "last": "YOUNG", "first": "BILLY", "pos": "DB", "ht": "", "wt": "", "cls": ""},
+    {"season": "1986", "num": 41, "last": "LAWSON", "first": "DAVE", "pos": "", "ht": "", "wt": "", "cls": ""},
+    {"season": "1986", "num": 42, "last": "JACQUES", "first": "MARK", "pos": "", "ht": "", "wt": "", "cls": ""},
+    {"season": "1986", "num": 43, "last": "COSTNER", "first": "JASON", "pos": "WR/DB", "ht": "", "wt": "", "cls": ""},
+    {"season": "1986", "num": 44, "last": "WOOD", "first": "NAT", "pos": "RB", "ht": "", "wt": "", "cls": ""},
+    {"season": "1986", "num": 50, "last": "HICKLIN", "first": "JEFF", "pos": "LB", "ht": "", "wt": "", "cls": ""},
+    {"season": "1986", "num": 51, "last": "HILL", "first": "DAVID", "pos": "", "ht": "", "wt": "", "cls": ""},
+    {"season": "1986", "num": 52, "last": "TERHAAR", "first": "BILL", "pos": "DE", "ht": "", "wt": "", "cls": ""},
+    {"season": "1986", "num": 53, "last": "GRIFFIN", "first": "HASSAN", "pos": "", "ht": "", "wt": "", "cls": ""},
+    {"season": "1986", "num": 54, "last": "MERTZ", "first": "WALT", "pos": "", "ht": "", "wt": "", "cls": ""},
+    {"season": "1986", "num": 55, "last": "PETERSON", "first": "JEFF", "pos": "DE", "ht": "", "wt": "", "cls": ""},
+    {"season": "1986", "num": 60, "last": "ROBISON", "first": "JEFF", "pos": "", "ht": "", "wt": "", "cls": ""},
+    {"season": "1986", "num": 61, "last": "TILGHMAN", "first": "ERIC", "pos": "OL", "ht": "", "wt": "", "cls": ""},
+    {"season": "1986", "num": 62, "last": "KINZER", "first": "KARSTEN", "pos": "OL", "ht": "", "wt": "", "cls": ""},
+    {"season": "1986", "num": 63, "last": "KERLIN", "first": "BRET", "pos": "", "ht": "", "wt": "", "cls": ""},
+    {"season": "1986", "num": 64, "last": "COATES", "first": "WILLIAM", "pos": "NT", "ht": "", "wt": "", "cls": ""},
+    {"season": "1986", "num": 65, "last": "GEISSLER", "first": "DREW", "pos": "OL", "ht": "", "wt": "", "cls": ""},
+    {"season": "1986", "num": 66, "last": "GRIFFITH", "first": "CURTIS", "pos": "", "ht": "", "wt": "", "cls": ""},
+    {"season": "1986", "num": 71, "last": "DAY", "first": "CHRIS", "pos": "", "wt": "", "ht": "", "cls": ""},
+    {"season": "1986", "num": 72, "last": "SCHNEIDER", "first": "CARL", "pos": "OL", "ht": "", "wt": "", "cls": ""},
+    {"season": "1986", "num": 73, "last": "JEFFERSON", "first": "GREG", "pos": "OL/DL", "ht": "", "wt": "", "cls": ""},
+    {"season": "1986", "num": 74, "last": "DENNIS", "first": "CHRIS", "pos": "OL", "ht": "", "wt": "", "cls": ""},
+    {"season": "1986", "num": 75, "last": "SCHUMACHER", "first": "ERIC", "pos": "OL", "ht": "", "wt": "", "cls": ""},
+    {"season": "1986", "num": 77, "last": "KUHLBERG", "first": "JASON", "pos": "", "ht": "", "wt": "", "cls": ""},
+    {"season": "1986", "num": 78, "last": "HOLMES", "first": "SHAWN", "pos": "DL", "ht": "", "wt": "", "cls": ""},
+    {"season": "1986", "num": 80, "last": "HANCOCK", "first": "DERRICK", "pos": "", "ht": "", "wt": "", "cls": ""},
+    {"season": "1986", "num": 81, "last": "PHEIFFER", "first": "SCOTT", "pos": "WR", "ht": "", "wt": "", "cls": ""},
+    {"season": "1986", "num": 82, "last": "CRAWFORD", "first": "SCOTT", "pos": "", "ht": "", "wt": "", "cls": ""},
+    {"season": "1986", "num": 83, "last": "HODELL", "first": "JASON", "pos": "", "ht": "", "wt": "", "cls": ""},
+    {"season": "1986", "num": 84, "last": "MCKENNA", "first": "SCOTT", "pos": "TE", "ht": "", "wt": "", "cls": ""},
+    {"season": "1986", "num": 86, "last": "BOUGHNER", "first": "TOM", "pos": "WR/DB", "ht": "", "wt": "", "cls": ""},
+    {"season": "1986", "num": 87, "last": "BULLARD", "first": "MIKE", "pos": "", "ht": "", "wt": "", "cls": ""}
+  ]
 });
