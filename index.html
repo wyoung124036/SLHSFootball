@@ -1068,7 +1068,8 @@ function buildTheaterState(g, scores) {
      q: s.q || "—",
      label: s.hook || s.text || `${s.scorer || "Score"}`,
      url: String(s.clip_url).trim(),
-     featured: !!s.featured
+     featured: !!s.featured,
+     order: Number.isFinite(Number(s.featured_order)) ? Number(s.featured_order) : 999
    }));
 
  const leverageClips = (Array.isArray(g.leverage_plays) ? g.leverage_plays : [])
@@ -1078,13 +1079,16 @@ function buildTheaterState(g, scores) {
      q: lp.q || "—",
      label: lp.hook || lp.clip_label || lp.label || lp.text || "Key Leverage Play",
      url: String(lp.clip_url).trim(),
-     featured: !!lp.featured
+     featured: !!lp.featured,
+     order: Number.isFinite(Number(lp.featured_order)) ? Number(lp.featured_order) : 999
    }));
 
  if (!fullEntry && !scoringClips.length && !leverageClips.length) return null;
 
  // Collect ALL featured plays (leverage first, then scoring)
- const featuredClips = [...leverageClips, ...scoringClips].filter(c => c.featured);
+ const featuredClips = [...leverageClips, ...scoringClips]
+   .filter(c => c.featured)
+   .sort((a, b) => (a.order ?? 999) - (b.order ?? 999));
 
  // Fallback to a single default clip if none are explicitly marked featured
  const featured = featuredClips[0]

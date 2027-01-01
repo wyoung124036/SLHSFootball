@@ -436,6 +436,8 @@ window.registerSeasonArchive && window.registerSeasonArchive("1987", {
           "label": "Shawn Holmes 4th-Down Sack",
           "text": "With 33 seconds left in the game, Shawn Holmes sacked Moe Wright for a 2-yard loss on 4th-and-8 on the same final drive to seal the 14–7 win (video/firsthand verified).",
           "source_id": "NP-1987-1007-P29",
+	  "featured": true, 
+	  "featured_order": 2,
           "clip_url": "https://youtu.be/7fIWa_nyzEQ",
           "clip_label": "South Lakes Defense & Shawn Holmes"
         }
@@ -1127,7 +1129,7 @@ window.registerSeasonArchive && window.registerSeasonArchive("1987", {
     {"play": 12, "game_id": "1987-G03", "q": "Q4", "team": "Marshall", "type": "Rushing TD", "scorer": "Smith", "passer": "", "yds": 38, "pts": 7, "text": "MAR—Smith 38 run (Grande kick)", "clip_url": ""},
     {"play": 13, "game_id": "1987-G04", "q": "Q1", "team": "South Lakes", "type": "Rushing TD", "scorer": "Terhaar", "passer": "", "yds": 7, "pts": 7, "text": "SL—Terhaar 7 run (Tuller kick)", "clip_url": "https://youtu.be/Tkb9_HGOsJI"},
     {"play": 14, "game_id": "1987-G04", "q": "Q2", "team": "Yorktown", "type": "Rushing TD", "scorer": "Graham", "passer": "", "yds": 2, "pts": 7, "text": "YKT—Graham 2 run (Trible kick)", "clip_url": "https://youtu.be/yu2OdNgPPrM"},
-    {"play": 15, "game_id": "1987-G04", "q": "Q4", "team": "South Lakes", "type": "Defensive/ST TD", "scorer": "Hicklin", "passer": "", "yds": 80, "pts": 7, "text": "SL—Hicklin 80 blocked field goal return (Tuller kick)", "featured":true, "clip_url": "https://youtu.be/E0gAeLz8hV0"},
+    {"play": 15, "game_id": "1987-G04", "q": "Q4", "team": "South Lakes", "type": "Defensive/ST TD", "scorer": "Hicklin", "passer": "", "yds": 80, "pts": 7, "text": "SL—Hicklin 80 blocked field goal return (Tuller kick)", "featured":true,"featured_order": 1, "clip_url": "https://youtu.be/E0gAeLz8hV0"},
     {"play": 16, "game_id": "1987-G05", "q": "Q1", "team": "South Lakes", "type": "Defensive/ST TD", "scorer": "Piland", "passer": "", "yds": 5, "pts": 7, "text": "SL—Piland 5 fumble recovery (Tuller kick)", "clip_url": "https://youtu.be/JektnwKgmUc"},
     {"play": 17, "game_id": "1987-G05", "q": "Q1", "team": "South Lakes", "type": "Field Goal", "scorer": "Tuller", "passer": "", "yds": 26, "pts": 3, "text": "SL—FG Tuller 26", "clip_url": "https://youtu.be/AWA2Be-Vcd8"},
     {"play": 18, "game_id": "1987-G05", "q": "Q2", "team": "South Lakes", "type": "Field Goal", "scorer": "Tuller", "passer": "", "yds": 27, "pts": 3, "text": "SL—FG Tuller 27", "clip_url": "https://youtu.be/cUWqKdSnRH4"},
