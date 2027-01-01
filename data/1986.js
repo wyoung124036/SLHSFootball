@@ -80,27 +80,8 @@ window.registerSeasonArchive && window.registerSeasonArchive("1986", {
         }
       },
       "leverage_plays": [
-        {
-          "key": "1986-G01-LP1",
-          "q": "Q2",
-          "label": "Munera End-Zone FR TD",
-          "text": "Robinson scored all 16 points—Kuzemka's 25-yard FG (3–0), Torgenson's 17-yard TD pass to Zophy (kick failed, 9–0), and Andy Munera's end-zone fumble recovery after a botched exchange (Kuzemka kick, 16–0).",
-          "source_id": "NP-1986-0910-P22"
-        },
-        {
-          "key": "1986-G01-LP2",
-          "q": "Q3",
-          "label": "Peterson FR at Robinson 25",
-          "text": "Jeff Peterson's fumble recovery at the Robinson 25 fueled Brad Holden's 9-yard slant TD to Scott McKenna (Tommy Wallace kick, 16–7).",
-          "source_id": "NP-1986-0910-P22"
-        },
-        {
-          "key": "1986-G01-LP3",
-          "q": "Q4",
-          "label": "Arnold Punt-FR & Onside Kick",
-          "text": "Jamie Arnold's punt-fumble recovery at the Robinson 38 and two Jon Ruff conversions set up Tommy Wallace's field goal (16–10), but Robinson covered the late onside kick.",
-          "source_id": "NP-1986-0910-P22"
-        }
+        { "id": "1986-G01-LP1", "q": "Q3", "label": "Jeff Peterson Fumble Recovery", "text": "Jeff Peterson recovered a Robinson fumble at the Ram 25-yard line to give South Lakes possession in scoring territory.", "clip_url": "", "clip_label": "" },
+        { "id": "1986-G01-LP2", "q": "Q4", "label": "Jamie Arnold Muffed-Punt Recovery", "text": "Jamie Arnold recovered a muffed Robinson punt at the Ram 38-yard line to extend South Lakes' late comeback bid.", "clip_url": "", "clip_label": "" }
       ]
     },
     {
@@ -182,20 +163,7 @@ window.registerSeasonArchive && window.registerSeasonArchive("1986", {
         }
       },
       "leverage_plays": [
-        {
-          "key": "1986-G02-LP1",
-          "q": "Q2",
-          "label": "Hite Dropped for 7-Yd Loss",
-          "text": "South Lakes' defense dropped Mark Hite for a 7-yard loss on 3rd-and-4 to hold Woodson to Bryan Slaby's 32-yard FG (9–0 half).",
-          "source_id": "NP-1986-0917-P25"
-        },
-        {
-          "key": "1986-G02-LP2",
-          "q": "Q4",
-          "label": "Terhaar March & Turnover on Downs",
-          "text": "Erik Terhaar (11–56/58) keyed South Lakes' deepest march to the Woodson 30 before a turnover on downs at 6:30.",
-          "source_id": "NP-1986-0917-P25"
-        }
+        { "id": "1986-G02-LP1", "q": "Q2", "label": "3rd-and-4 Tackle for Loss", "text": "The South Lakes defense dropped Mark Hite for a 7-yard loss on 3rd-and-4 to stall Woodson's drive and force a field-goal attempt.", "clip_url": "", "clip_label": "" }
       ]
     },
     {
@@ -277,34 +245,11 @@ window.registerSeasonArchive && window.registerSeasonArchive("1986", {
         }
       },
       "leverage_plays": [
-        {
-          "key": "1986-G03-LP1",
-          "q": "Q1",
-          "label": "Costner 36-Yd KR & Defensive Duel",
-          "text": "Jason Costner returned the opening kick 36 yards, followed by a scoreless defensive duel (6 punts, 1 INT).",
-          "source_id": "NP-1986-0924-P37"
-        },
-        {
-          "key": "1986-G03-LP2",
-          "q": "Q2",
-          "label": "Piland INT, Terhaar Sack & 4th-and-10 Stop",
-          "text": "After Jeff Hicklin's INT at the SL 45 was wiped out by a missed handoff, Rickie Piland intercepted Terry Warren at the SL 10 on 3rd-and-4; Bill Terhaar's sack and Mark Jacques' 4th-and-10 stop kept it scoreless.",
-          "source_id": "NP-1986-0924-P37"
-        },
-        {
-          "key": "1986-G03-LP3",
-          "q": "Q3",
-          "label": "Punt Downed at 4 & McDonough INT",
-          "text": "A punt downed at the SL 4 pinned South Lakes deep; Scott McDonough intercepted Brad Holden at the SL 15 on 3rd-and-12, setting up Warren's 1-yard sneak five plays later (7–0).",
-          "source_id": "NP-1986-0924-P37"
-        },
-        {
-          "key": "1986-G03-LP4",
-          "q": "Q4",
-          "label": "Sack, Motion Penalty & Galway INT",
-          "text": "A sack on 3rd-and-6 and a motion penalty stalled South Lakes' comeback despite Lou Galway's late INT.",
-          "source_id": "NP-1986-0924-P37"
-        }
+        { "id": "1986-G03-LP1", "q": "Q1", "label": "Jason Costner 36-Yard Kickoff Return", "text": "Jason Costner returned the opening kickoff 36 yards to jump-start South Lakes' initial field position.", "clip_url": "", "clip_label": "" },
+        { "id": "1986-G03-LP2a", "q": "Q2", "label": "Rickie Piland Red-Zone Interception", "text": "Rickie Piland intercepted Terry Warren at the South Lakes 10-yard line on 3rd-and-4 to halt a Chantilly scoring threat.", "clip_url": "", "clip_label": "" },
+        { "id": "1986-G03-LP2b", "q": "Q2", "label": "Bill Terhaar Sack", "text": "Bill Terhaar sacked Terry Warren during the scoreless second quarter to push Chantilly back.", "clip_url": "", "clip_label": "" },
+        { "id": "1986-G03-LP2c", "q": "Q2", "label": "Mark Jacques 4th-and-10 Stop", "text": "Mark Jacques stopped Chantilly on 4th-and-10 to keep the game scoreless before halftime.", "clip_url": "", "clip_label": "" },
+        { "id": "1986-G03-LP3", "q": "Q4", "label": "Lou Galway Interception", "text": "Lou Galway intercepted a late Chantilly pass to give South Lakes possession for a final comeback push.", "clip_url": "", "clip_label": "" }
       ]
     },
     {
@@ -385,28 +330,8 @@ window.registerSeasonArchive && window.registerSeasonArchive("1986", {
           "citation": "The Connection (1986-10-01; p. p. 29; byline: Frank Carulli) [NP-1986-1001-P29]"
         }
       },
-      "leverage_plays": [
-        {
-          "key": "1986-G04-LP1",
-          "q": "Q1",
-          "label": "Sack & Overthrow Stall Drives",
-          "text": "South Lakes drove to the Marshall 41 before an overthrow on 3rd-and-4; Marshall answered with a 12-play drive for John Robb's TD (7–0). A second SL march reached the Marshall 15 before a loss and sack pushed them out of FG range.",
-          "source_id": "NP-1986-1001-P29"
-        },
-        {
-          "key": "1986-G04-LP2",
-          "q": "Q2",
-          "label": "Terhaar FR at SL 17",
-          "text": "Bill Terhaar's fumble recovery at the SL 17 halted a Marshall red-zone threat, but Carroll Smith broke a 64-yard trap TD after a 47-yard Steve Tuller punt (13–0, PAT failed/blocked).",
-          "source_id": "NP-1986-1001-P29"
-        },
-        {
-          "key": "1986-G04-LP3",
-          "q": "2H",
-          "label": "Held to 13 Yds & Kinsman INT",
-          "text": "South Lakes was held to 13 yards; a Richard Kinsman INT ended SL's deepest threat, and Marshall added two Q4 TDs (27–0).",
-          "source_id": "NP-1986-1001-P29"
-        }
+     "leverage_plays": [
+        { "id": "1986-G04-LP1", "q": "Q2", "label": "Bill Terhaar Fumble Recovery", "text": "Bill Terhaar recovered a Marshall fumble at the South Lakes 17-yard line (12-yard line per The Reston Times) to stop a red-zone threat.", "clip_url": "", "clip_label": "" }
       ]
     },
     {
@@ -488,34 +413,10 @@ window.registerSeasonArchive && window.registerSeasonArchive("1986", {
         }
       },
       "leverage_plays": [
-        {
-          "key": "1986-G05-LP1",
-          "q": "Q1",
-          "label": "Muniak PR & 3rd-Down DPI",
-          "text": "Ed Muniak's long punt return and a 3rd-down DPI set up Erik Terhaar's opening TD run (7–0, Steve Tuller PAT).",
-          "source_id": "NP-1986-1008-P30"
-        },
-        {
-          "key": "1986-G05-LP2",
-          "q": "1H Defense",
-          "label": "3 Sacks & -6 Net Pass Yds Allowed",
-          "text": "Jeff Hicklin, Jeff Peterson, and Shawn Holmes combined for 3 sacks, holding Yorktown to -6 net passing yds and 42 total yds; a late Q2 pass fell off Tim Fritts' fingertips inside the SL 10.",
-          "source_id": "NP-1986-1008-P30"
-        },
-        {
-          "key": "1986-G05-LP3",
-          "q": "Q3",
-          "label": "Ruff Errant-Pitch FR at YKT 25",
-          "text": "Jon Ruff recovered an errant pitch at the YKT 25; Justin Anderson's 10-yard completion and 11-yard run set up Tuller's 34-yard FG (10–0).",
-          "source_id": "NP-1986-1008-P30"
-        },
-        {
-          "key": "1986-G05-LP4",
-          "q": "Q4",
-          "label": "Tuller Coffin-Corner Punt & Hicklin Block",
-          "text": "Tuller's coffin-corner punt pinned Yorktown at the 4, and Hicklin blocked a kick to seal Comerford's first win.",
-          "source_id": "NP-1986-1008-P30"
-        }
+        { "id": "1986-G05-LP1", "q": "Q1", "label": "Ed Muniak Punt Return", "text": "Ed Muniak returned Chris Alcott's punt 35 yards (27 yards per The Reston Times) to the Patriot 24-yard line to flip field position early.", "clip_url": "", "clip_label": "" },
+        { "id": "1986-G05-LP2", "q": "Q3", "label": "Jon Ruff Fumble Recovery", "text": "Jon Ruff recovered an errant Yorktown option pitch at the Patriot 25-yard line to give South Lakes possession in scoring territory.", "clip_url": "", "clip_label": "" },
+        { "id": "1986-G05-LP3a", "q": "Q4", "label": "Steve Tuller Coffin-Corner Punt", "text": "Steve Tuller pinned Yorktown at its own 4-yard line with a coffin-corner punt to preserve the shutout field position.", "clip_url": "", "clip_label": "" },
+        { "id": "1986-G05-LP3b", "q": "Q4", "label": "Jeff Hicklin Blocked Kick", "text": "Jeff Hicklin blocked a Yorktown kick in the fourth quarter to protect South Lakes' 10-0 shutout.", "clip_url": "", "clip_label": "" }
       ]
     },
     {
@@ -597,34 +498,10 @@ window.registerSeasonArchive && window.registerSeasonArchive("1986", {
         }
       },
       "leverage_plays": [
-        {
-          "key": "1986-G06-LP1",
-          "q": "Q1",
-          "label": "Opening-Snap Fumble & Helmich Fake Punt",
-          "text": "An early fumble on the opening snap led to Langley's 59-yard scoring drive (aided by a 4th-and-2 offside) and Robby Hahne's 24-yard TD pass to Mike Antonio (7–0). South Lakes answered with a 15-play, 78-yard drive featuring Harry Helmich's fake punt on 4th-and-10, but was stopped on 4th-and-1 at the LAN 8.",
-          "source_id": "NP-1986-1015-P23"
-        },
-        {
-          "key": "1986-G06-LP2",
-          "q": "Q2",
-          "label": "Traded INTs & Arnold Muffed-Punt FR",
-          "text": "After traded interceptions and a missed Langley FG, Jamie Arnold recovered a muffed punt at the LAN 28 to set up Tommy Wallace's 37-yard FG (7–3).",
-          "source_id": "NP-1986-1015-P23"
-        },
-        {
-          "key": "1986-G06-LP3",
-          "q": "2H",
-          "label": "Missed FGs in Q3 & Q4",
-          "text": "Wallace missed wide right from 40 yards in Q3 and Langley missed from 22 in Q4.",
-          "source_id": "NP-1986-1015-P23"
-        },
-        {
-          "key": "1986-G06-LP4",
-          "q": "Q4",
-          "label": "Piland INT, OPI Nullified TD & Gettier INT",
-          "text": "Rickie Piland's INT at 3:46 gave South Lakes the ball at the LAN 36; an apparent go-ahead TD pass to Tom Boughner (1:58/1:44) was wiped out by OPI, and Scott Gettier sealed the win with a 4th-and-25 INT at 1:30.",
-          "source_id": "NP-1986-1015-P23"
-        }
+        { "id": "1986-G06-LP1", "q": "Q1", "label": "Harry Helmich Fake Punt Conversion", "text": "On 4th-and-10, Harry Helmich ran a fake punt for 25 yards (27 yards per The Reston Times) to extend South Lakes' answering drive.", "clip_url": "", "clip_label": "" },
+        { "id": "1986-G06-LP2", "q": "Q2", "label": "Jamie Arnold Muffed-Punt Recovery", "text": "Jamie Arnold recovered a muffed Langley punt at the Saxon 28-yard line to put South Lakes in scoring range.", "clip_url": "", "clip_label": "" },
+        { "id": "1986-G06-LP3a", "q": "Q4", "label": "Rickie Piland Interception", "text": "Rickie Piland intercepted Robby Hahne with 3:46 remaining, giving South Lakes the ball at the Langley 36-yard line.", "clip_url": "", "clip_label": "" },
+        { "id": "1986-G06-LP3b", "q": "Q4", "label": "Nullified Go-Ahead TD (OPI Flag)", "text": "An offensive pass interference flag wiped out Justin Anderson's apparent 23-yard go-ahead touchdown pass to Tom Boughner with 1:44 left (1:58 per The Reston Times).", "clip_url": "", "clip_label": "" }
       ]
     },
     {
@@ -706,20 +583,11 @@ window.registerSeasonArchive && window.registerSeasonArchive("1986", {
         }
       },
       "leverage_plays": [
-        {
-          "key": "1986-G07-LP1",
-          "q": "Q1",
-          "label": "Young INT & Muniak Blocked 48-Yd FG",
-          "text": "Billy Young's INT on the 3rd play set up Steve Tuller's 31-yard FG (3–0); Ed Muniak blocked a 48-yard FG, and Justin Anderson's 4th-down completion to Scott McKenna set up Tuller's 25-yard FG (6–0).",
-          "source_id": "NP-1986-1022-P24"
-        },
-        {
-          "key": "1986-G07-LP2",
-          "q": "Q3",
-          "label": "Boughner 40-Yd INT TD & End-Zone Safety",
-          "text": "Tom Boughner returned a deflected pass 40 yards for a TD (12–0, 2PT failed); sacks and a personal foul pinned W-L deep before a high snap went out of the end zone for a safety (14–0).",
-          "source_id": "NP-1986-1022-P24"
-        }
+        { "id": "1986-G07-LP1a", "q": "Q1", "label": "Billy Young Interception", "text": "Billy Young intercepted William Rozo on the third play of the game and returned it 25 yards to flip field position immediately.", "clip_url": "", "clip_label": "" },
+        { "id": "1986-G07-LP1b", "q": "Q1", "label": "Ed Muniak Blocked Field Goal", "text": "Ed Muniak blocked a 48-yard Washington-Lee field-goal attempt to keep the Generals off the board.", "clip_url": "", "clip_label": "" },
+        { "id": "1986-G07-LP1c", "q": "Q1", "label": "4th-Down Pass to Scott McKenna", "text": "Justin Anderson completed a fourth-down pass to Scott McKenna to extend South Lakes' scoring drive.", "clip_url": "", "clip_label": "" },
+        { "id": "1986-G07-LP1d", "q": "Q1-Q4", "label": "Jamie Arnold TD-Saving Tackle", "text": "Jamie Arnold made a touchdown-saving tackle after a 66-yard Washington-Lee kickoff return to prevent a Generals score and preserve the shutout.", "clip_url": "", "clip_label": "" },
+        { "id": "1986-G07-LP2", "q": "Full Game", "label": "Defensive Highlights Reel (11 Sacks & Turnovers)", "text": "Overall South Lakes defensive highlights compilation covering the 11-sack blitzing performance (led by Bill Terhaar with 4.5, plus William Coates, Shawn Holmes, Jeff Peterson, Jeff Hicklin, Jon Ruff, and Mark Jacques), interceptions, and key stops in the 21-0 shutout of Washington-Lee.", "clip_url": "", "clip_label": "" }
       ]
     },
     {
@@ -801,27 +669,8 @@ window.registerSeasonArchive && window.registerSeasonArchive("1986", {
         }
       },
       "leverage_plays": [
-        {
-          "key": "1986-G08-LP1",
-          "q": "Q2",
-          "label": "Kick-Catch Interference & Hicklin FR",
-          "text": "Kick-catch interference negated a South Lakes punt recovery inside the MAD 40 and gave Madison the ball at the SL 39, leading to Jim Hughes' 1-yard TD run (Flynn kick, 13–0); Jeff Hicklin recovered a late fumble at the MAD 42, but a sack expired the half.",
-          "source_id": "NP-1986-1029-P37"
-        },
-        {
-          "key": "1986-G08-LP2",
-          "q": "Q3",
-          "label": "Jauch INT Halts Midfield Drive",
-          "text": "Jauch opened the half with a 70-yard punt return TD (Flynn kick, 20–0); his INT halted South Lakes' midfield drive.",
-          "source_id": "NP-1986-1029-P37"
-        },
-        {
-          "key": "1986-G08-LP3",
-          "q": "Q4",
-          "label": "Galway INT & Hazlett Interception Back",
-          "text": "Lou Galway's INT at the SL 8 was immediately thrown back to John Hazlett, setting up Tracy Johnson's 5-yard TD run (kick failed, 26–0).",
-          "source_id": "NP-1986-1029-P37"
-        }
+        { "id": "1986-G08-LP1", "q": "Q2", "label": "Jeff Hicklin Fumble Recovery", "text": "Jeff Hicklin recovered a late first-half Madison fumble at the Warhawk 42-yard line (forced by Lou Galway).", "clip_url": "", "clip_label": "" },
+        { "id": "1986-G08-LP2", "q": "Q4", "label": "Lou Galway Interception", "text": "Lou Galway intercepted a Madison pass at the South Lakes 8-yard line to briefly turn back a fourth-quarter threat.", "clip_url": "", "clip_label": "" }
       ]
     },
     {
@@ -903,27 +752,9 @@ window.registerSeasonArchive && window.registerSeasonArchive("1986", {
         }
       },
       "leverage_plays": [
-        {
-          "key": "1986-G09-LP1",
-          "q": "Q2",
-          "label": "McLaughlin 4th-Down INT & Coates Sack",
-          "text": "Trip McLaughlin's 4th-down INT sparked a 10-play, 65-yard drive for Scott Davis' 27-yard FG (3–0); William Coates' sack blunted a McLean follow-up threat after a fumble recovery at the SL 32.",
-          "source_id": "NP-1986-1105-P34"
-        },
-        {
-          "key": "1986-G09-LP2",
-          "q": "2H Defense",
-          "label": "4-Sack Rush for -34 Yds",
-          "text": "Coates (2 sacks) and Jeff Peterson (1 sack) powered a 4-sack rush for -34 yards, holding Billy Fedora to 2 of his last 10 passes.",
-          "source_id": "NP-1986-1105-P34"
-        },
-        {
-          "key": "1986-G09-LP3",
-          "q": "Q4",
-          "label": "15-Yd Punt PF & 3rd-and-11 Catch",
-          "text": "A 15-yard personal foul on McLean's punt gave SL prime field position; Justin Anderson hit Ed Muniak on 3rd-and-11 for 30 yds (28 per The Reston Times), setting up Brad Holden's game-winning TD pass to Tom Boughner at 4:12 (7–3).",
-          "source_id": "NP-1986-1105-P34"
-        }
+        { "id": "1986-G09-LP1", "q": "Q2", "label": "William Coates Sack", "text": "William Coates sacked Billy Fedora to blunt a McLean scoring threat after a South Lakes fumble at the 32-yard line.", "clip_url": "", "clip_label": "" },
+        { "id": "1986-G09-LP2", "q": "Q4", "label": "15-Yard Punt Personal Foul", "text": "A 15-yard personal foul on McLean's punt gave South Lakes prime field position to begin its game-winning drive.", "clip_url": "", "clip_label": "" },
+        { "id": "1986-G09-LP3", "q": "Q4", "label": "3rd-and-11 Catch-and-Run by Ed Muniak", "text": "On 3rd-and-11, Justin Anderson hit Ed Muniak in the flat for 30 yards (28 yards per The Reston Times) to move South Lakes into scoring range on the winning drive.", "clip_url": "", "clip_label": "" }
       ]
     },
     {
@@ -1005,27 +836,11 @@ window.registerSeasonArchive && window.registerSeasonArchive("1986", {
         }
       },
       "leverage_plays": [
-        {
-          "key": "1986-G10-LP1",
-          "q": "Q1",
-          "label": "Muniak 2 Blocked FGs",
-          "text": "Roughing-the-passer wiped out a Lou Galway INT, but Ed Muniak blocked Mark McKinley's FG attempt; after a blocked punt put Herndon in scoring range, clipping pushed them back and Muniak blocked a second FG.",
-          "source_id": "NP-1986-1105-P34"
-        },
-        {
-          "key": "1986-G10-LP2",
-          "q": "Q3",
-          "label": "Piland FR & 4th-Down Stop at SL 28",
-          "text": "Ricky Piland recovered a fumble at the SL 30 before Herndon's lone completion of the game set up a Q4 4th-down stop at the SL 28.",
-          "source_id": "NP-1986-1105-P34"
-        },
-        {
-          "key": "1986-G10-LP3",
-          "q": "Q4",
-          "label": "Galway INT/FR, Holmes FF & Tuller Winner",
-          "text": "Galway's INT with 4:05 left (28-yard return) led to a short 42-yard FG try at 1:37; on the next play, Shawn Holmes forced a fumble recovered by Galway at the HER 23 with 0:53 left, and two Muniak runs set up Steve Tuller's 30-yard game-winner with 0:03 remaining (3–0).",
-          "source_id": "NP-1986-1105-P34"
-        }
+        { "id": "1986-G10-LP1a", "q": "Q1", "label": "Ed Muniak First Blocked Field Goal", "text": "Ed Muniak blocked Mark McKinley's first field-goal attempt (32 yards per The Connection; 29 yards per The Reston Times) to keep the game scoreless.", "clip_url": "https://youtu.be/jKsaYgbWhgc", "clip_label": "Ed Muniak First Blocked Field Goal" },
+        { "id": "1986-G10-LP1b", "q": "Q2", "label": "Ed Muniak Second Blocked Field Goal", "text": "After a blocked punt and clipping penalty pushed Herndon back, Ed Muniak blocked a second field-goal attempt (33 yards per The Connection; 31 yards per The Reston Times).", "clip_url": "https://youtu.be/tHKHsJSA06w", "clip_label": "Ed Muniak Second Blocked Field Goal" },
+        { "id": "1986-G10-LP2a", "q": "Q3", "label": "Rickie Piland Fumble Recovery", "text": "Rickie Piland recovered a Herndon fumble at the South Lakes 30-yard line to halt a Hornet drive.", "clip_url": "https://youtu.be/zox1xtEUlhY", "clip_label": "Rickie Piland Fumble Recovery" },
+        { "id": "1986-G10-LP3a", "q": "Q4", "label": "Lou Galway 28-Yard Interception Return", "text": "Lou Galway intercepted Rock Reiser with 4:05 remaining and returned it 28 yards to flip field position late.", "featured": true, "featured_order": 1, "clip_url": "https://youtu.be/KLgE_b3FUFk", "clip_label": "Lou Galway 28-Yard Interception Return" },
+        { "id": "1986-G10-LP3b", "q": "Q4", "label": "Shawn Holmes Forced Fumble - Lou Galway Recovers", "text": "On the play immediately after South Lakes' short 42-yard field-goal attempt (1:37 left), Shawn Holmes forced a Herndon fumble and Lou Galway recovered in field goal territory.", "clip_url": "https://youtu.be/2t3kfU_V0xE", "clip_label": "Shawn Holmes Forced Fumble - Lou Galway Recovers" }
       ]
     }
   ],
@@ -1059,7 +874,7 @@ window.registerSeasonArchive && window.registerSeasonArchive("1986", {
     {"play": 27, "game_id": "1986-G08", "q": "Q4", "team": "James Madison", "type": "Rushing TD", "scorer": "Johnson", "passer": "", "yds": 5, "pts": 6, "text": "MAD—Johnson 5 run (kick failed)", "clip_url": ""},
     {"play": 28, "game_id": "1986-G09", "q": "Q2", "team": "McLean", "type": "Field Goal", "scorer": "Davis", "passer": "", "yds": 27, "pts": 3, "text": "McL—FG Davis 27", "clip_url": ""},
     {"play": 29, "game_id": "1986-G09", "q": "Q4", "team": "South Lakes", "type": "Passing TD", "scorer": "Boughner", "passer": "Holden", "yds": 6, "pts": 7, "text": "SL—Boughner 6 pass from Holden (Tuller kick)", "clip_url": ""},
-    {"play": 30, "game_id": "1986-G10", "q": "Q4", "team": "South Lakes", "type": "Field Goal", "scorer": "Tuller", "passer": "", "yds": 30, "pts": 3, "text": "SL—FG Tuller 30 yds, Q4 game-winner in rain/mud", "clip_url": ""}
+    {"play": 30, "game_id": "1986-G10", "q": "Q4", "team": "South Lakes", "type": "Field Goal", "scorer": "Tuller", "passer": "", "yds": 30, "pts": 3, "text": "SL—FG Tuller 30 yds, Q4 game-winner in rain/mud", "featured": true, "featured_order": 2,"clip_url": "https://youtu.be/FOsyd6N6EV8"}
   ],
   "player_leaders": [
     {"season": "1986", "player": "Tuller", "rush_td": 0, "rec_td": 0, "def_td": 0, "tot_td": 0, "fg": 4, "pat": 3, "pts": 15, "pass_td": 0},
