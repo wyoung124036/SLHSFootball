@@ -1049,9 +1049,9 @@ function toYouTubeEmbedUrl(rawUrl) {
  const listMatch = u.match(/[?&]list=([a-zA-Z0-9_-]+)/);
  const shortMatch = u.match(/youtu\.be\/([a-zA-Z0-9_-]{6,})/);
  const watchMatch = u.match(/[?&]v=([a-zA-Z0-9_-]{6,})/);
- if (shortMatch) return `https://www.youtube.com/embed/${shortMatch[1]}?rel=0`;
- if (watchMatch) return `https://www.youtube.com/embed/${watchMatch[1]}?rel=0`;
- if (listMatch) return `https://www.youtube.com/embed/videoseries?list=${listMatch[1]}&rel=0`;
+ if (shortMatch) return `https://www.youtube.com/embed/${shortMatch[1]}?rel=0&cc_load_policy=0`;
+ if (watchMatch) return `https://www.youtube.com/embed/${watchMatch[1]}?rel=0&cc_load_policy=0`;
+ if (listMatch) return `https://www.youtube.com/embed/videoseries?list=${listMatch[1]}&rel=0&cc_load_policy=0`;
  return u;
 }
 
@@ -1083,13 +1083,16 @@ function buildTheaterState(g, scores) {
 
  if (!fullEntry && !scoringClips.length && !leverageClips.length) return null;
 
- const featured = leverageClips.find(c => c.featured)
-   || scoringClips.find(c => c.featured)
+ // Collect ALL featured plays (leverage first, then scoring)
+ const featuredClips = [...leverageClips, ...scoringClips].filter(c => c.featured);
+
+ // Fallback to a single default clip if none are explicitly marked featured
+ const featured = featuredClips[0]
    || leverageClips[0]
    || scoringClips[0]
    || (fullEntry ? { id: `${g.game_id}-FULL`, q: "FULL", label: fullEntry.title, url: fullEntry.url, isFull: true } : null);
 
- return { fullEntry, scoringClips, leverageClips, featured };
+ return { fullEntry, scoringClips, leverageClips, featuredClips, featured };
 }
 
 function renderTheaterHtml(gameId, state) {
@@ -1097,6 +1100,11 @@ function renderTheaterHtml(gameId, state) {
  const feat = state.featured;
  const featBadge = feat.isFull ? "Full Game" : "Must-Watch Play";
  const featBadgeCls = feat.isFull ? "full" : "";
+ const multiCount = state.featuredClips.length;
+ const featBtnLabel = multiCount > 1
+   ? `&#128293; Must-Watch (${multiCount})`
+   : `&#128293; Must-Watch Play`;
+
  return `
  <div class="slhs-theater" id="theater-${gameId}">
    <div class="slhs-theater-banner">
@@ -1110,7 +1118,7 @@ function renderTheaterHtml(gameId, state) {
      <iframe id="th-frame-${gameId}" src="${toYouTubeEmbedUrl(feat.url)}" title="SLHS Game Video – ${gameId}" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
    </div>
    <div class="slhs-switchboard" id="th-sw-${gameId}">
-     <button type="button" class="slhs-sw-btn active" data-mode="featured" onclick="event.stopPropagation(); slhsSwitchTheater('${gameId}','featured')">&#128293; Must-Watch Play</button>
+     <button type="button" class="slhs-sw-btn active" data-mode="featured" onclick="event.stopPropagation(); slhsSwitchTheater('${gameId}','featured')">${featBtnLabel}</button>
      ${state.fullEntry ? `<button type="button" class="slhs-sw-btn" data-mode="full" onclick="event.stopPropagation(); slhsSwitchTheater('${gameId}','full')">&#128250; Full Game</button>` : ""}
      ${state.scoringClips.length ? `<button type="button" class="slhs-sw-btn" data-mode="scoring" onclick="event.stopPropagation(); slhsSwitchTheater('${gameId}','scoring')">&#9201; Scoring Clips (${state.scoringClips.length})</button>` : ""}
      ${state.leverageClips.length ? `<button type="button" class="slhs-sw-btn" data-mode="leverage" onclick="event.stopPropagation(); slhsSwitchTheater('${gameId}','leverage')">&#128737; Key Leverage (${state.leverageClips.length})</button>` : ""}
@@ -1151,8 +1159,27 @@ function slhsSwitchTheater(gameId, mode) {
  const trayList = $(`th-tray-list-${gameId}`);
 
  if (mode === "featured") {
-   if (tray) tray.classList.remove("open");
    slhsSetTheaterMedia(gameId, state.featured, state.featured.isFull ? "Full Game" : "Must-Watch Play", state.featured.isFull ? "full" : "");
+   // Show the quick tray only when there are 2+ featured plays
+   if (state.featuredClips.length > 1 && tray && trayList) {
+     trayLabel.textContent = `Must-Watch Plays (${state.featuredClips.length})`;
+     trayList.innerHTML = "";
+     state.featuredClips.forEach((c, idx) => {
+       const b = document.createElement("button");
+       b.type = "button";
+       b.className = "slhs-clip-chip" + (c.url === state.featured.url ? " playing" : "");
+       b.dataset.url = c.url;
+       b.innerHTML = `<span class="q-tag">${idx + 1} / ${state.featuredClips.length} &bull; ${c.q}</span><span class="c-desc">${c.label}</span>`;
+       b.onclick = ev => {
+         ev.stopPropagation();
+         slhsSetTheaterMedia(gameId, c, "Must-Watch Play", "");
+       };
+       trayList.appendChild(b);
+     });
+     tray.classList.add("open");
+   } else if (tray) {
+     tray.classList.remove("open");
+   }
  } else if (mode === "full" && state.fullEntry) {
    if (tray) tray.classList.remove("open");
    slhsSetTheaterMedia(gameId, { label: state.fullEntry.title, url: state.fullEntry.url }, "Full Game", "full");
