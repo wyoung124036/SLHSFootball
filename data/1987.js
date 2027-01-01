@@ -209,6 +209,7 @@ window.registerSeasonArchive && window.registerSeasonArchive("1987", {
           "label": "Holmes Fumble Recovery",
           "text": "Shawn Holmes forced/recovered a fumble to fuel the 14-pt Q3 surge (including Muniak's 65-yd TD run omitted in print, verified on film).",
           "source_id": "NP-1987-0923-B1",
+	  "featured": Ture, 
           "clip_url": "https://youtu.be/bmZP61-T1HY",
           "clip_label": "Holmes Fumble Recovery"
         },
@@ -1155,7 +1156,7 @@ window.registerSeasonArchive && window.registerSeasonArchive("1987", {
     {"play": 2, "game_id": "1987-G02", "q": "Q2", "team": "Chantilly", "type": "Passing TD", "scorer": "Riley", "passer": "Ryckert", "yds": 12, "pts": 6, "text": "CH—Riley 12 pass from Ryckert (kick failed)", "clip_url": "https://youtu.be/i5haSrQEvbM"},
     {"play": 3, "game_id": "1987-G02", "q": "Q2", "team": "South Lakes", "type": "Passing TD", "scorer": "Muniak", "passer": "Anderson", "yds": 34, "pts": 7, "text": "SL—Muniak 34 pass from Anderson (Tuller kick)", "clip_url": "https://youtu.be/132ri8NM-14"},
     {"play": 4, "game_id": "1987-G02", "q": "Q3", "team": "South Lakes", "type": "Passing TD", "scorer": "Galway", "passer": "Anderson", "yds": 27, "pts": 7, "text": "SL—Galway 27 pass from Anderson (Tuller kick)", "clip_url": "https://youtu.be/Qnp1rYH5Kzs"},
-    {"play": 5, "game_id": "1987-G02", "q": "Q3", "team": "South Lakes", "type": "Rushing TD", "scorer": "Muniak", "passer": "", "yds": 65, "pts": 7, "text": "SL - Muniak 65 run (Tuller Kick) [Omitted in print; verified via game film Clip 19]", "clip_url": "https://youtu.be/aOX3heHPfDI"},
+    {"play": 5, "game_id": "1987-G02", "q": "Q3", "team": "South Lakes", "type": "Rushing TD", "scorer": "Muniak", "passer": "", "yds": 65, "pts": 7, "text": "SL - Muniak 65 run (Tuller Kick) [Omitted in print; verified via game film Clip 19]", Featured:True, "clip_url": "https://youtu.be/aOX3heHPfDI"},
     {"play": 6, "game_id": "1987-G02", "q": "Q4", "team": "South Lakes", "type": "Rushing TD", "scorer": "Bryant", "passer": "", "yds": 10, "pts": 7, "text": "SL—Bryant 10 run (Tuller kick)", "clip_url": "https://youtu.be/NyUot5lMuJA"},
     {"play": 7, "game_id": "1987-G03", "q": "Q1", "team": "Marshall", "type": "Rushing TD", "scorer": "Swarm", "passer": "", "yds": 2, "pts": 6, "text": "MAR—Swarm 2 run (kick failed)", "clip_url": ""},
     {"play": 8, "game_id": "1987-G03", "q": "Q1", "team": "Marshall", "type": "Safety", "scorer": "Team (Safety)", "passer": "", "yds": "", "pts": 2, "text": "MAR—Safety, ball snapped out of end zone", "clip_url": ""},
